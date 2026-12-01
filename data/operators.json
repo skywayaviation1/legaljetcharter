@@ -1237,7 +1237,7 @@
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "7",
         "repairmen": "0",
-        "totalEmployees": "57"
+        "totalEmployees": "58"
       },
       "source": "air-operator"
     },
@@ -7007,7 +7007,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "JACKSON, MARK ALAN",
+      "value": "PETRIE, TODD M.",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -7015,7 +7015,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "MCCULLEY, KIT",
+      "value": "JACKSON, MARK",
       "source": "air-operator"
     },
     "country": {
@@ -18661,7 +18661,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1992-06-01",
+      "value": "1992-05-31",
       "source": "air-operator"
     },
     "address": {
@@ -18722,29 +18722,13 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "ROHL, LAWRENCE",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "DAVEY, MICHAEL THOMAS",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "ROHL, BRADLEY SCOTT",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "ROHL, LAURENCE E.",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
     },
     "staff": {
       "value": {
-        "picCaptains": "2",
+        "picCaptains": "1",
         "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -36747,7 +36731,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2017-07-14",
+      "value": "2017-07-13",
       "source": "air-operator"
     },
     "address": {
@@ -42083,7 +42067,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1974-03-19",
+      "value": "1974-03-18",
       "source": "air-operator"
     },
     "address": {
@@ -42159,13 +42143,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "8",
+        "picCaptains": "2",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "4",
         "repairmen": "0",
-        "totalEmployees": "17"
+        "totalEmployees": "8"
       },
       "source": "air-operator"
     },
@@ -45635,14 +45619,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "KLAES, LYNDA KAY",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "LARSEN, DAVID",
-      "source": "air-operator"
-    },
     "phone": {
       "value": "9075901127",
       "source": "air-operator"
@@ -56132,7 +56108,7 @@
       "source": "air-operator"
     },
     "phone": {
-      "value": "9419076810",
+      "value": "8438060527",
       "source": "air-operator"
     },
     "country": {
@@ -61274,11 +61250,11 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "227 MT. OLIVE AIRPORT ROAD",
+      "value": "7900 AIR CARE DRIVE",
       "source": "air-operator"
     },
     "city": {
-      "value": "MT. OLIVE",
+      "value": "ELM CITY",
       "source": "air-operator"
     },
     "state": {
@@ -61286,7 +61262,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "28365",
+      "value": "27922",
       "source": "air-operator"
     },
     "fsdo": {
@@ -62340,7 +62316,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1993-06-15",
+      "value": "1993-06-14",
       "source": "air-operator"
     },
     "address": {
@@ -63019,7 +62995,7 @@
       "source": "part135-list"
     },
     "airOperatorName": {
-      "value": "CHICAGO JET GROUP, LLC",
+      "value": "STRATEGIC JET CHARTER, LLC",
       "source": "air-operator"
     },
     "designator": {
@@ -63098,7 +63074,14 @@
         "source": "part135-list"
       }
     ],
-    "conflicts": [],
+    "conflicts": [
+      {
+        "field": "legalName",
+        "designator": "X42A",
+        "part135List": "Chicago Jet Group, LLC",
+        "airOperator": "STRATEGIC JET CHARTER, LLC"
+      }
+    ],
     "ceo": {
       "value": "MITERA, MICHAEL",
       "source": "air-operator"
@@ -72145,7 +72128,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "BURRUEL, JOHN",
+      "value": "BURRUEL, JOHN ANTHONY",
       "source": "air-operator"
     },
     "country": {
@@ -78155,7 +78138,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "STANLEY, JONES H",
+      "value": "LILLY, MARK",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -80193,7 +80176,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2009-02-20",
+      "value": "2009-02-19",
       "source": "air-operator"
     },
     "address": {
@@ -104778,7 +104761,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "CROWL, RYAN D.",
+      "value": "CROWL, RYAN",
       "source": "air-operator"
     },
     "country": {
@@ -106817,15 +106800,15 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "MAZZONE, JASON",
+      "value": "MAZZONE, JASON ESAU",
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "TURNER, STEVEN",
+      "value": "MAZZONE, JASON ESAU",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "LEE, SCOTT",
+      "value": "LEE, SCOTT DAVID",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -110654,7 +110637,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2025-01-13",
+      "value": "2025-01-11",
       "source": "air-operator"
     },
     "address": {
@@ -110721,7 +110704,7 @@
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "0",
         "repairmen": "0",
-        "totalEmployees": "1"
+        "totalEmployees": "2"
       },
       "source": "air-operator"
     },
@@ -113250,22 +113233,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "SCOTTO, JOHN",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "CASILLAS, FERNANDO",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "NAIL, MICHAEL SHANE",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "SANZO, JOHN",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -113440,11 +113407,11 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "4400 SH HWY 121, SUITE 700",
+      "value": "2200 WEST COURT ROAD",
       "source": "air-operator"
     },
     "city": {
-      "value": "LEWISVILLE",
+      "value": "DENTON",
       "source": "air-operator"
     },
     "state": {
@@ -113452,7 +113419,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "75056",
+      "value": "76207",
       "source": "air-operator"
     },
     "fsdo": {
@@ -115959,6 +115926,22 @@
       "value": "2016-12-22",
       "source": "air-operator"
     },
+    "address": {
+      "value": "LEHIGH VALLEY AIRPORT - HANGAR 11, 601 HAYDEN CIRCLE, SUITE 117",
+      "source": "air-operator"
+    },
+    "city": {
+      "value": "ALLENTOWN",
+      "source": "air-operator"
+    },
+    "state": {
+      "value": "PA",
+      "source": "air-operator"
+    },
+    "postalCode": {
+      "value": "18109",
+      "source": "air-operator"
+    },
     "fsdo": {
       "value": [
         "WP19"
@@ -115994,6 +115977,10 @@
       }
     ],
     "conflicts": [],
+    "country": {
+      "value": "US",
+      "source": "air-operator"
+    },
     "staff": {
       "value": {
         "picCaptains": "2",
@@ -116231,13 +116218,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "5",
+        "picCaptains": "8",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "7"
+        "totalEmployees": "20"
       },
       "source": "air-operator"
     },
@@ -128809,7 +128796,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "STACEY, MICHAEL L.",
+      "value": "LUNA, MICHAEL R.",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -130345,7 +130332,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2018-05-17",
+      "value": "2018-05-16",
       "source": "air-operator"
     },
     "address": {
@@ -130394,10 +130381,6 @@
     "conflicts": [],
     "ceo": {
       "value": "LAMBA, MANOJ K",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "LAMBA, MANOJ KUMAR",
       "source": "air-operator"
     },
     "phone": {
@@ -133717,7 +133700,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "CURRY, STEVEN",
+      "value": "RUFE, PRESTON FREDERICK",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -136462,7 +136445,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2005-10-14",
+      "value": "2005-10-13",
       "source": "air-operator"
     },
     "address": {
@@ -138596,11 +138579,11 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "CLOSI, PETER",
+      "value": "BONGIOVANNI, SAMUEL",
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "GALLOWAY, ROBERT KING",
+      "value": "LINDSAY, PAUL",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -143006,9 +142989,9 @@
         "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "2",
+        "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "9"
+        "totalEmployees": "4"
       },
       "source": "air-operator"
     },
@@ -152451,7 +152434,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "TOLEDO, JORGE A.",
+      "value": "MARTINEZ, ELIZARDO",
       "source": "air-operator"
     },
     "chiefPilot": {
@@ -157885,22 +157868,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "PRIESTER, ANDY",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "FANTINI, TROY R",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "COOLEY, MARC",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "STEIN, MARVIN R. II",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -179539,7 +179506,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2010-11-16",
+      "value": "2010-11-15",
       "source": "air-operator"
     },
     "address": {
@@ -183228,13 +183195,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "2",
+        "picCaptains": "4",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "4"
+        "totalEmployees": "5"
       },
       "source": "air-operator"
     },
@@ -188551,7 +188518,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2005-01-03",
+      "value": "2005-06-02",
       "source": "air-operator"
     },
     "address": {
@@ -208244,15 +208211,19 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "FROST, RYAN",
+      "value": "FROST, RYAN ALLYN",
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "FROST, RYAN A.",
+      "value": "DEMELLO, JOEL ANTHONY",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "SHILLING, TRAVIS L.",
+      "value": "BOATENREITER, BRETT MICHAEL",
+      "source": "air-operator"
+    },
+    "directorOfOperations": {
+      "value": "FROST, RYAN ALLYN",
       "source": "air-operator"
     },
     "country": {
@@ -220383,6 +220354,10 @@
     },
     "chiefPilot": {
       "value": "CZYZEWSKI, JUSTIN PAUL",
+      "source": "air-operator"
+    },
+    "directorOfMaintenance": {
+      "value": "DOWNES, KURT SPENCER",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -236005,7 +235980,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2024-07-18",
+      "value": "2024-07-17",
       "source": "air-operator"
     },
     "address": {
@@ -242667,6 +242642,10 @@
       }
     ],
     "conflicts": [],
+    "phone": {
+      "value": "7136491919",
+      "source": "air-operator"
+    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -256791,7 +256770,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "SZAWRANSKYJ, PETER",
+      "value": "SZAWRANSKYJ, PETER WILLIAM",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -263718,7 +263697,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "OWENS, CORNELIUS",
+      "value": "SQUIRES, SCOTT A.",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -264184,10 +264163,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "VARCO, JOHN MEAD",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"

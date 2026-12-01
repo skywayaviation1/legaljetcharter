@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-29T20:35:43Z",
+  "lastChecked": "2026-12-01T02:14:24Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1822,
@@ -33,19 +33,19 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-11-29T20:37:16Z",
+    "extractedAt": "2026-12-01T02:16:03Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
-    "contentHash": "a28bc29208c303ea5c47564df4303505fd874017f05c4307bf5b4046dcc9c650",
+    "contentHash": "250448cdf2c37d91727a347af97d9db21dd4453c595e2bf1bac9ccd1a8271367",
     "operatorCount": 1815
   },
   "reconciliation": {
     "inBoth": 1787,
     "onlyPart135List": 7,
     "onlyAirOperator": 28,
-    "conflictCount": 1,
+    "conflictCount": 2,
     "conflictFields": {
-      "legalName": 1
+      "legalName": 2
     },
     "ambiguousCount": 0
   },
@@ -205,5 +205,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "d11471a001fad2b72f7c326ec220246f9449f6024897e198bfee6319790d2e4b"
+  "datasetHash": "e7077d7dce20d5c1f84fc38d1f9908dcdd0c6ccc48f6a7cdf46f29d6719266c4"
 }
