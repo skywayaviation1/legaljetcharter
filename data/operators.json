@@ -4345,28 +4345,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "name match - verify",
-          "date": "2026-11-08",
-          "eventType": "Accident",
-          "city": "Holdenville",
-          "state": "OK",
-          "highestInjury": "none",
-          "ntsbNumber": "CEN27LA039",
-          "url": "https://my.ntsb.gov/report?ev_id=20261109204146",
-          "aircraft": [
-            {
-              "registration": "N921K",
-              "make": "FLIGHT DESIGN GMBH",
-              "model": "CTLS"
-            }
-          ],
-          "sourceOperator": "ADVENTURE AIR LLC",
-          "sourceDesignators": [],
-          "farPart": "091"
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 0
@@ -11471,26 +11450,6 @@
     "safety": {
       "ntsb": [
         {
-          "match": "registration match",
-          "date": "2026-10-10",
-          "eventType": "Accident",
-          "city": "Riverton",
-          "state": "IL",
-          "highestInjury": "serious",
-          "ntsbNumber": "CEN27LA015",
-          "url": "https://my.ntsb.gov/report?ev_id=20261013204000",
-          "aircraft": [
-            {
-              "registration": "N426AE",
-              "make": "BELL HELICOPTER TEXTRON CANADA",
-              "model": "206L-4"
-            }
-          ],
-          "sourceOperator": "AIR EVAC EMS INC",
-          "sourceDesignators": [],
-          "farPart": "091"
-        },
-        {
           "match": "certificate match",
           "date": "2026-07-29",
           "eventType": "Accident",
@@ -14239,7 +14198,7 @@
         "source": "part135-list"
       },
       {
-        "registration": "N88YJ",
+        "registration": "N852LN",
         "model": "BHT-407-407",
         "serial": "54970",
         "cfr": "135",
@@ -15030,16 +14989,16 @@
         "source": "part135-list"
       },
       {
-        "registration": "N917AC",
+        "registration": "N935AC",
         "model": "ECD-EC135-P2",
-        "serial": "0351",
+        "serial": "0346",
         "cfr": "135",
         "source": "part135-list"
       },
       {
-        "registration": "N935AC",
+        "registration": "N996AM",
         "model": "ECD-EC135-P2",
-        "serial": "0346",
+        "serial": "0351",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -15072,9 +15031,9 @@
         "source": "part135-list"
       },
       {
-        "registration": "N136HN",
+        "registration": "N138HN",
         "model": "ECD-EC135-P2+",
-        "serial": "1119",
+        "serial": "0288",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -15186,7 +15145,7 @@
       {
         "registration": "N800HN",
         "model": "ECD-EC135-P2+",
-        "serial": "0288",
+        "serial": "1119",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -24892,28 +24851,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "registration match",
-          "date": "2026-05-19",
-          "eventType": "Accident",
-          "city": "Tyonek",
-          "state": "AK",
-          "highestInjury": "none",
-          "ntsbNumber": "ANC26LA043",
-          "url": "https://my.ntsb.gov/report?ev_id=20260521203029",
-          "aircraft": [
-            {
-              "registration": "N9250D",
-              "make": "PIPER",
-              "model": "PA-18A 150"
-            }
-          ],
-          "sourceOperator": "",
-          "sourceDesignators": [],
-          "farPart": "091"
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 2
@@ -36684,28 +36622,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "name match - verify",
-          "date": "2026-11-01",
-          "eventType": "Accident",
-          "city": "Greenacres",
-          "state": "FL",
-          "highestInjury": "",
-          "ntsbNumber": "ERA27MA026",
-          "url": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx",
-          "aircraft": [
-            {
-              "registration": "",
-              "make": "Learjet",
-              "model": "60"
-            }
-          ],
-          "sourceOperator": "Aurora Aviation DBA Upper Jet",
-          "sourceDesignators": [],
-          "preliminary": true
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 7
@@ -37303,13 +37220,6 @@
     },
     "aircraft": [
       {
-        "registration": "N3672P",
-        "model": "PA-18-A150",
-        "serial": "18-4571",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N7921C",
         "model": "R-44-II",
         "serial": "11363",
@@ -37342,7 +37252,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:AVEA",
@@ -48720,6 +48630,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N392BD",
+        "model": "BD-100-1A10",
+        "serial": "20522",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N799GS",
         "model": "BD-700-1A11",
         "serial": "9192",
@@ -48759,7 +48676,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 3
+    "aircraftCount": 4
   },
   {
     "id": "dsgn:OBGA",
@@ -52503,13 +52420,6 @@
     },
     "aircraft": [
       {
-        "registration": "N600AL",
-        "model": "CE-525-525",
-        "serial": "525-0383",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N785MT",
         "model": "CE-525-525A",
         "serial": "525A-0419",
@@ -52561,7 +52471,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 3
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:5BMA",
@@ -56860,6 +56770,13 @@
         "serial": "2213",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N604DH",
+        "model": "G-500",
+        "serial": "72057",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -56899,7 +56816,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 3
   },
   {
     "id": "dsgn:I26A",
@@ -60842,6 +60759,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N703RM",
+        "model": "BE-200-B200GT",
+        "serial": "BY74",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N949MC",
         "model": "CL-600-2B16 (CL-604)",
         "serial": "5829",
@@ -60886,7 +60810,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 3
+    "aircraftCount": 4
   },
   {
     "id": "dsgn:CQVA",
@@ -62985,154 +62909,6 @@
       "enforcement": []
     },
     "aircraftCount": 15
-  },
-  {
-    "id": "dsgn:X42A",
-    "presence": "both",
-    "match": "designator",
-    "legalName": {
-      "value": "Chicago Jet Group, LLC",
-      "source": "part135-list"
-    },
-    "airOperatorName": {
-      "value": "STRATEGIC JET CHARTER, LLC",
-      "source": "air-operator"
-    },
-    "designator": {
-      "value": "X42A",
-      "source": "both"
-    },
-    "certificateNumber": {
-      "value": "X42A211L",
-      "source": "air-operator"
-    },
-    "issueDate": {
-      "value": "2005-04-20",
-      "source": "air-operator"
-    },
-    "address": {
-      "value": "43W522 ROUTE 30",
-      "source": "air-operator"
-    },
-    "city": {
-      "value": "SUGAR GROVE",
-      "source": "air-operator"
-    },
-    "state": {
-      "value": "IL",
-      "source": "air-operator"
-    },
-    "postalCode": {
-      "value": "60554",
-      "source": "air-operator"
-    },
-    "fsdo": {
-      "value": [
-        "GL03"
-      ],
-      "source": "part135-list"
-    },
-    "cfrOnList": {
-      "value": [
-        "135"
-      ],
-      "source": "part135-list"
-    },
-    "cfrOnSearch": {
-      "value": [
-        "135"
-      ],
-      "source": "air-operator"
-    },
-    "aircraft": [
-      {
-        "registration": "N108PH",
-        "model": "DASSAULT-FALCON-900B",
-        "serial": "87",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N314SJ",
-        "model": "DASSAULT-FALCON-900B",
-        "serial": "115",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N636SJ",
-        "model": "DASSAULT-FALCON-900B",
-        "serial": "104",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N670JD",
-        "model": "DASSAULT-FALCON-900B",
-        "serial": "45",
-        "cfr": "135",
-        "source": "part135-list"
-      }
-    ],
-    "conflicts": [
-      {
-        "field": "legalName",
-        "designator": "X42A",
-        "part135List": "Chicago Jet Group, LLC",
-        "airOperator": "STRATEGIC JET CHARTER, LLC"
-      }
-    ],
-    "ceo": {
-      "value": "MITERA, MICHAEL",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "SHOW, ROBERT",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "OWEN, JASON",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "STROMATT, JEFF",
-      "source": "air-operator"
-    },
-    "country": {
-      "value": "US",
-      "source": "air-operator"
-    },
-    "staff": {
-      "value": {
-        "picCaptains": "5",
-        "inspectors": "0",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "8",
-        "repairmen": "0",
-        "totalEmployees": "30"
-      },
-      "source": "air-operator"
-    },
-    "safety": {
-      "ntsb": [],
-      "enforcement": [
-        {
-          "match": "name match - verify",
-          "caseNumber": "2024SW910013",
-          "name": "CHICAGO JET GROUP LLC",
-          "action": "ORD ASSESS CIVIL PENALTY",
-          "amount": "8000",
-          "sanction": "DOLLARS",
-          "caseType": "DRUG TESTING",
-          "closedDate": "2024-11-25",
-          "knownDate": "2023-05-11",
-          "quarter": "10/1/2024-12/31/2024",
-          "url": "https://www.faa.gov/media/91076"
-        }
-      ]
-    },
-    "aircraftCount": 4
   },
   {
     "id": "dsgn:4CIA",
@@ -68164,6 +67940,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N136PS",
+        "model": "PC-12/47G-47G",
+        "serial": "3136",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N394AF",
         "model": "PC-12/47G-47G",
         "serial": "3094",
@@ -68691,7 +68474,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 71
+    "aircraftCount": 72
   },
   {
     "id": "dsgn:BOOA",
@@ -70340,6 +70123,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N826WC",
+        "model": "SK-61-N",
+        "serial": "61826",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N827HG",
         "model": "SK-61-N",
         "serial": "61827",
@@ -70435,7 +70225,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 16
+    "aircraftCount": 17
   },
   {
     "id": "dsgn:XCQA",
@@ -75390,28 +75180,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "registration match",
-          "date": "2026-04-22",
-          "eventType": "Accident",
-          "city": "Crystal River",
-          "state": "FL",
-          "highestInjury": "none",
-          "ntsbNumber": "ERA26LA186",
-          "url": "https://my.ntsb.gov/report?ev_id=20260424202879",
-          "aircraft": [
-            {
-              "registration": "N868SA",
-              "make": "CESSNA",
-              "model": "172M"
-            }
-          ],
-          "sourceOperator": "Crystal Aero Group",
-          "sourceDesignators": [],
-          "farPart": "091"
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 2
@@ -86993,6 +86762,13 @@
     },
     "aircraft": [
       {
+        "registration": "N848N",
+        "model": "BEECH-HAWKER-800XP",
+        "serial": "258371",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N710HR",
         "model": "HAWKER-800XP-800XP",
         "serial": "258390",
@@ -87037,7 +86813,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:IF1A",
@@ -94084,6 +93860,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N645DC",
+        "model": "G-IV-450",
+        "serial": "4351",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N776BT",
         "model": "G-IV-450",
         "serial": "4170",
@@ -94417,7 +94200,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 146
+    "aircraftCount": 147
   },
   {
     "id": "dsgn:1XOA",
@@ -99299,6 +99082,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N627FX",
+        "model": "EMB-550",
+        "serial": "55020285",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N37EC",
         "model": "G-IV",
         "serial": "1226",
@@ -99607,6 +99397,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N12NU",
+        "model": "G-VI-G650ER",
+        "serial": "6326",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N361CZ",
         "model": "G-VI-G650ER",
         "serial": "6109",
@@ -99708,6 +99505,13 @@
         "registration": "N678FX",
         "model": "G-VI-G650ER",
         "serial": "6255",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N681FX",
+        "model": "G-VI-G650ER",
+        "serial": "6059",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -99826,7 +99630,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 335
+    "aircraftCount": 338
   },
   {
     "id": "dsgn:X0IA",
@@ -101304,13 +101108,6 @@
     },
     "aircraft": [
       {
-        "registration": "N63CJ",
-        "model": "CE-525-525B",
-        "serial": "525B0064",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N318GL",
         "model": "CE-550-550",
         "serial": "550-1060",
@@ -101390,7 +101187,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 7
+    "aircraftCount": 6
   },
   {
     "id": "dsgn:F33A",
@@ -115870,13 +115667,6 @@
         "serial": "525C-0263",
         "cfr": "135",
         "source": "part135-list"
-      },
-      {
-        "registration": "N818LL",
-        "model": "CIRRUS-SF50",
-        "serial": "0274",
-        "cfr": "135",
-        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -115900,7 +115690,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:5WZA",
@@ -130372,7 +130162,7 @@
     "aircraft": [
       {
         "registration": "N553LB",
-        "model": "SR-22T",
+        "model": "SR-22",
         "serial": "4242",
         "cfr": "135",
         "source": "part135-list"
@@ -134267,6 +134057,13 @@
         "serial": "28-7305071",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N15406",
+        "model": "PA-28-180",
+        "serial": "28-7305071",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -134302,7 +134099,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:JAIA",
@@ -136230,6 +136027,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N615NE",
+        "model": "CE-525-525C",
+        "serial": "525C-0503",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N621NE",
         "model": "CE-525-525C",
         "serial": "525C-0496",
@@ -136316,7 +136120,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 12
+    "aircraftCount": 13
   },
   {
     "id": "dsgn:JOZA",
@@ -136904,51 +136708,9 @@
         "source": "part135-list"
       },
       {
-        "registration": "N264VR",
-        "model": "CE-560-560XL",
-        "serial": "560-5264",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N286VR",
-        "model": "CE-560-560XL",
-        "serial": "560-5286",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N296VR",
-        "model": "CE-560-560XL",
-        "serial": "560-5296",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N603TX",
         "model": "CE-560-560XL",
         "serial": "560-5338",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N620TX",
-        "model": "CE-560-560XL",
-        "serial": "560-5299",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N643TX",
-        "model": "CE-560-560XL",
-        "serial": "560-5295",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N655TX",
-        "model": "CE-560-560XL",
-        "serial": "560-5251",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -137123,7 +136885,7 @@
         }
       ]
     },
-    "aircraftCount": 84
+    "aircraftCount": 78
   },
   {
     "id": "dsgn:9JXA",
@@ -141346,26 +141108,6 @@
     },
     "safety": {
       "ntsb": [
-        {
-          "match": "name match - verify",
-          "date": "2024-12-18",
-          "eventType": "Accident",
-          "city": "Honolulu",
-          "state": "HI",
-          "highestInjury": "fatal",
-          "ntsbNumber": "ANC25FA010",
-          "url": "https://my.ntsb.gov/report?ev_id=20241218199437",
-          "aircraft": [
-            {
-              "registration": "N689KA",
-              "make": "CESSNA",
-              "model": "208B"
-            }
-          ],
-          "sourceOperator": "Kamaka Air, LLC",
-          "sourceDesignators": [],
-          "farPart": "091"
-        },
         {
           "match": "registration match",
           "date": "2023-01-24",
@@ -156408,13 +156150,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N12155",
-        "model": "CE-208-B",
-        "serial": "208B0562",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N145WA",
         "model": "CE-208-B",
         "serial": "208B1145",
@@ -156693,7 +156428,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 20
+    "aircraftCount": 19
   },
   {
     "id": "dsgn:MLCA",
@@ -160670,25 +160405,6 @@
     "safety": {
       "ntsb": [
         {
-          "match": "registration match",
-          "date": "2026-11-13",
-          "eventType": "Accident",
-          "city": "Lone Wolf",
-          "state": "OK",
-          "highestInjury": "serious",
-          "ntsbNumber": "CEN27LA044",
-          "url": "https://my.ntsb.gov/report?ev_id=20261113204174",
-          "aircraft": [
-            {
-              "registration": "N408UT",
-              "make": "BELL HELICOPTER TEXTRON CANADA",
-              "model": "407"
-            }
-          ],
-          "sourceOperator": "MED-TRANS CORP",
-          "sourceDesignators": []
-        },
-        {
           "match": "certificate match",
           "date": "2025-03-10",
           "eventType": "Accident",
@@ -163996,6 +163712,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N47NG",
+        "model": "PC-12-47E",
+        "serial": "1103",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N910VU",
         "model": "PC-12-47E",
         "serial": "1157",
@@ -164218,7 +163941,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 185
+    "aircraftCount": 186
   },
   {
     "id": "dsgn:6MJA",
@@ -169518,6 +169241,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N907FX",
+        "model": "ATR-42-320",
+        "serial": "286",
+        "cfr": "121/135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N701FX",
         "model": "CE-208-B",
         "serial": "0420",
@@ -169943,7 +169673,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 52
+    "aircraftCount": 53
   },
   {
     "id": "dsgn:MNIA",
@@ -178869,6 +178599,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N181US",
+        "model": "G-IV",
+        "serial": "1181",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N457UT",
         "model": "LR-60-60",
         "serial": "7",
@@ -178913,7 +178650,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 3
   },
   {
     "id": "dsgn:1NJA",
@@ -183916,27 +183653,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "name match - verify",
-          "date": "2026-11-07",
-          "eventType": "Accident",
-          "city": "Orting",
-          "state": "WA",
-          "highestInjury": "serious",
-          "ntsbNumber": "WPR27LA038",
-          "url": "https://my.ntsb.gov/report?ev_id=20261109204152",
-          "aircraft": [
-            {
-              "registration": "N69NW",
-              "make": "MCDONNELL DOUGLAS HELICOPTER",
-              "model": "369E"
-            }
-          ],
-          "sourceOperator": "NORTHWEST HELICOPTERS LLC",
-          "sourceDesignators": []
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 4
@@ -198133,6 +197850,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N80TL",
+        "model": "CIRRUS-SF50",
+        "serial": "454",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N895WT",
         "model": "CIRRUS-SF50",
         "serial": "405",
@@ -198168,7 +197892,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 5
+    "aircraftCount": 6
   },
   {
     "id": "dsgn:EHSA",
@@ -199288,20 +199012,6 @@
     },
     "aircraft": [
       {
-        "registration": "N214WT",
-        "model": "CE-750",
-        "serial": "750-0032",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N265AV",
-        "model": "CE-750",
-        "serial": "750-0256",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N910DP",
         "model": "CE-750",
         "serial": "750-0239",
@@ -199367,7 +199077,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 6
+    "aircraftCount": 4
   },
   {
     "id": "dsgn:2RPA",
@@ -200995,13 +200705,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N30GD",
-        "model": "GA-IV-IV",
-        "serial": "1228",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N400FJ",
         "model": "GA-IV-IV",
         "serial": "1494",
@@ -201109,7 +200812,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 16
+    "aircraftCount": 15
   },
   {
     "id": "dsgn:P91A",
@@ -207475,30 +207178,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "certificate match",
-          "date": "2026-11-03",
-          "eventType": "Accident",
-          "city": "Opa-locka",
-          "state": "FL",
-          "highestInjury": "none",
-          "ntsbNumber": "ERA27LA032",
-          "url": "https://my.ntsb.gov/report?ev_id=20261103204111",
-          "aircraft": [
-            {
-              "registration": "N102FT",
-              "make": "GULFSTREAM AEROSPACE",
-              "model": "GV-SP (G550)"
-            }
-          ],
-          "sourceOperator": "RELIANCE JETS CORP",
-          "sourceDesignators": [
-            "RJCA"
-          ],
-          "farPart": "091"
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 4
@@ -232241,6 +231921,133 @@
     "aircraftCount": 1
   },
   {
+    "id": "dsgn:X42A",
+    "presence": "both",
+    "match": "designator",
+    "legalName": {
+      "value": "Strategic Jet Charter, LLC",
+      "source": "part135-list"
+    },
+    "airOperatorName": {
+      "value": "STRATEGIC JET CHARTER, LLC",
+      "source": "air-operator"
+    },
+    "designator": {
+      "value": "X42A",
+      "source": "both"
+    },
+    "certificateNumber": {
+      "value": "X42A211L",
+      "source": "air-operator"
+    },
+    "issueDate": {
+      "value": "2005-04-20",
+      "source": "air-operator"
+    },
+    "address": {
+      "value": "43W522 ROUTE 30",
+      "source": "air-operator"
+    },
+    "city": {
+      "value": "SUGAR GROVE",
+      "source": "air-operator"
+    },
+    "state": {
+      "value": "IL",
+      "source": "air-operator"
+    },
+    "postalCode": {
+      "value": "60554",
+      "source": "air-operator"
+    },
+    "fsdo": {
+      "value": [
+        "GL03"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnList": {
+      "value": [
+        "135"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnSearch": {
+      "value": [
+        "135"
+      ],
+      "source": "air-operator"
+    },
+    "aircraft": [
+      {
+        "registration": "N108PH",
+        "model": "DASSAULT-FALCON-900B",
+        "serial": "87",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N314SJ",
+        "model": "DASSAULT-FALCON-900B",
+        "serial": "115",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N636SJ",
+        "model": "DASSAULT-FALCON-900B",
+        "serial": "104",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N670JD",
+        "model": "DASSAULT-FALCON-900B",
+        "serial": "45",
+        "cfr": "135",
+        "source": "part135-list"
+      }
+    ],
+    "conflicts": [],
+    "ceo": {
+      "value": "MITERA, MICHAEL",
+      "source": "air-operator"
+    },
+    "chiefPilot": {
+      "value": "SHOW, ROBERT",
+      "source": "air-operator"
+    },
+    "directorOfMaintenance": {
+      "value": "OWEN, JASON",
+      "source": "air-operator"
+    },
+    "directorOfOperations": {
+      "value": "STROMATT, JEFF",
+      "source": "air-operator"
+    },
+    "country": {
+      "value": "US",
+      "source": "air-operator"
+    },
+    "staff": {
+      "value": {
+        "picCaptains": "5",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "8",
+        "repairmen": "0",
+        "totalEmployees": "30"
+      },
+      "source": "air-operator"
+    },
+    "safety": {
+      "ntsb": [],
+      "enforcement": []
+    },
+    "aircraftCount": 4
+  },
+  {
     "id": "dsgn:SLAA",
     "presence": "both",
     "match": "designator",
@@ -234450,13 +234257,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N228L",
-        "model": "BD-100-1A10",
-        "serial": "20194",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N313DS",
         "model": "BD-100-1A10",
         "serial": "20183",
@@ -234618,13 +234418,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N944GL",
-        "model": "BD-700-1A10",
-        "serial": "9443",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N142RM",
         "model": "BD-700-1A11",
         "serial": "60022",
@@ -234733,13 +234526,6 @@
         "registration": "N283DM",
         "model": "CL-600-2B16 (CL-604)",
         "serial": "6102",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N372G",
-        "model": "CL-600-2B16 (CL-604)",
-        "serial": "5867",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -235178,6 +234964,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N317LL",
+        "model": "G-VI-G650ER",
+        "serial": "6537",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N3ED",
         "model": "G-VI-G650ER",
         "serial": "6523",
@@ -235481,7 +235274,7 @@
         }
       ]
     },
-    "aircraftCount": 143
+    "aircraftCount": 141
   },
   {
     "id": "dsgn:SSHA",
@@ -242243,13 +242036,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N702LV",
-        "model": "CL600 2B16-605",
-        "serial": "5875",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N465RD",
         "model": "DASSAULT-FALCON-2000EX EASy",
         "serial": "420",
@@ -242309,6 +242095,13 @@
         "registration": "N715VM",
         "model": "GVII-G600",
         "serial": "73078",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N550TS",
+        "model": "GV-SP (G550)",
+        "serial": "5147",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -242444,23 +242237,30 @@
     },
     "aircraft": [
       {
+        "registration": "N70MZ",
+        "model": "CE-525-525",
+        "serial": "525-1172",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N448RL",
         "model": "DASSAULT FALCON 6X",
-        "serial": "34",
+        "serial": "034",
         "cfr": "135",
         "source": "part135-list"
       },
       {
         "registration": "N176CG",
         "model": "DASSAULT-FALCON-2000EX EASy",
-        "serial": "92",
+        "serial": "092",
         "cfr": "135",
         "source": "part135-list"
       },
       {
         "registration": "N215FH",
         "model": "DASSAULT-FALCON-2000EX EASy",
-        "serial": "30",
+        "serial": "030",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -242558,7 +242358,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 11
+    "aircraftCount": 12
   },
   {
     "id": "dsgn:T4BA",
@@ -244673,6 +244473,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N919PK",
+        "model": "PC-12-47E",
+        "serial": "1095",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N928PG",
         "model": "PC-12-47E",
         "serial": "2058",
@@ -244724,7 +244531,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 34
+    "aircraftCount": 35
   },
   {
     "id": "dsgn:I9WA",
@@ -245553,26 +245360,6 @@
     },
     "safety": {
       "ntsb": [
-        {
-          "match": "registration match",
-          "date": "2026-10-05",
-          "eventType": "Accident",
-          "city": "New Harmony",
-          "state": "OH",
-          "highestInjury": "none",
-          "ntsbNumber": "ERA27LA016",
-          "url": "https://my.ntsb.gov/report?ev_id=20261020204037",
-          "aircraft": [
-            {
-              "registration": "N630MW",
-              "make": "PIPER",
-              "model": "PA-31T2"
-            }
-          ],
-          "sourceOperator": "",
-          "sourceDesignators": [],
-          "farPart": "091"
-        },
         {
           "match": "certificate match",
           "date": "2011-11-29",
@@ -247314,6 +247101,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N621SA",
+        "model": "CL-600-2B19",
+        "serial": "7987",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N703SA",
         "model": "CL-600-2B19",
         "serial": "7730",
@@ -247437,7 +247231,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 25
+    "aircraftCount": 26
   },
   {
     "id": "dsgn:MKHA",
@@ -255579,6 +255373,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N836SF",
+        "model": "BHT-407-407",
+        "serial": "53588",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N920SF",
         "model": "BHT-407-407",
         "serial": "53293",
@@ -255740,7 +255541,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 27
+    "aircraftCount": 28
   },
   {
     "id": "dsgn:4JJA",
@@ -259840,6 +259641,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N5843",
+        "model": "BHT-206-L3",
+        "serial": "51467",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N131WM",
         "model": "BHT-206-L4",
         "serial": "52311",
@@ -260041,7 +259849,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 19
+    "aircraftCount": 20
   },
   {
     "id": "dsgn:VQMA",

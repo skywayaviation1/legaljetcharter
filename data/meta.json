@@ -1,24 +1,24 @@
 {
-  "lastChecked": "2026-12-01T02:14:24Z",
+  "lastChecked": "2026-12-02T10:56:27Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1822,
-  "aircraftCount": 11517,
+  "aircraftCount": 11522,
   "part135": {
     "sourcePage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
     "fileUrl": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-    "fileDate": "2026-11-24",
-    "lastModified": "Tue, 24 Nov 2026 14:16:42 GMT",
-    "contentHash": "0e0af44a323f05bd2bb888c9c4ad283361183cab8f3ea7c439ee6fa38624b651",
-    "byteLength": 552319,
+    "fileDate": "2026-12-01",
+    "lastModified": "Tue, 01 Dec 2026 14:27:57 GMT",
+    "contentHash": "905b6beae905b825eae10f149412b7d1a81329eea4a8992b6df5955ec9ee62c9",
+    "byteLength": 552756,
     "fingerprint": {
       "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-      "lastModified": "Tue, 24 Nov 2026 14:16:42 GMT",
-      "contentLength": "552319",
+      "lastModified": "Tue, 01 Dec 2026 14:27:57 GMT",
+      "contentLength": "552756",
       "etag": ""
     },
     "operatorCount": 1794,
-    "aircraftCount": 11517,
+    "aircraftCount": 11522,
     "columns": [
       "CFR",
       "CHDO",
@@ -33,7 +33,7 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-01T02:16:03Z",
+    "extractedAt": "2026-12-02T10:58:05Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "250448cdf2c37d91727a347af97d9db21dd4453c595e2bf1bac9ccd1a8271367",
@@ -43,9 +43,9 @@
     "inBoth": 1787,
     "onlyPart135List": 7,
     "onlyAirOperator": 28,
-    "conflictCount": 2,
+    "conflictCount": 1,
     "conflictFields": {
-      "legalName": 2
+      "legalName": 1
     },
     "ambiguousCount": 0
   },
@@ -53,48 +53,20 @@
     "ntsb": {
       "sourceUrl": "https://data.ntsb.gov/avdata/",
       "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=avall.zip",
-      "fileDate": "2026-11-01",
-      "fileSize": "97140358",
-      "contentHash": "c1a447835b41104737f8c3fcf6b2bbaa4b6a00f506fe7668b528d3b3a2f78bbc",
-      "aircraftRows": 932,
-      "eventCount": 1139,
-      "updates": [
-        {
-          "name": "up08NOV.zip",
-          "fileDate": "2026-11-08",
-          "fileSize": "534267",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up08NOV.zip",
-          "rows": 64,
-          "part135Rows": 2,
-          "contentHash": "71f14f3f73f0c8252fd32143b059853a62af505f461f66491a7532b8a931772c"
-        },
-        {
-          "name": "up15NOV.zip",
-          "fileDate": "2026-11-15",
-          "fileSize": "532255",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up15NOV.zip",
-          "rows": 74,
-          "part135Rows": 2,
-          "contentHash": "be0ed093d1d0c349dd9d8a1e1817439589f465760ff2a62cb700e459bacb52e0"
-        },
-        {
-          "name": "up22NOV.zip",
-          "fileDate": "2026-11-22",
-          "fileSize": "651677",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up22NOV.zip",
-          "rows": 98,
-          "part135Rows": 2,
-          "contentHash": "1363efad4e5f2236c7c6105a36b127466cef420efd91020e0ae6016e70168051"
-        }
-      ],
-      "updatesThrough": "2026-11-22",
-      "investigationPages": 1,
+      "fileDate": "2026-12-01",
+      "fileSize": "97442775",
+      "contentHash": "a081a3005de281bb8e260be4b1be31435918ed2853d322b5a455995c23345103",
+      "aircraftRows": 933,
+      "eventCount": 924,
+      "updates": [],
+      "updatesThrough": "2026-12-01",
+      "investigationPages": 0,
       "investigationSource": "https://www.ntsb.gov/investigations/",
-      "matchedEvents": 616,
-      "certificateMatches": 348,
-      "registrationMatches": 87,
-      "nameMatches": 181,
-      "unmatched": 517,
+      "matchedEvents": 606,
+      "certificateMatches": 347,
+      "registrationMatches": 82,
+      "nameMatches": 177,
+      "unmatched": 312,
       "ambiguous": 5
     },
     "enforcement": {
@@ -199,11 +171,11 @@
           "reason": "application/pdf"
         }
       ],
-      "matchedRows": 124,
-      "nameMatches": 124,
-      "unmatched": 69,
+      "matchedRows": 123,
+      "nameMatches": 123,
+      "unmatched": 70,
       "ambiguous": 2
     }
   },
-  "datasetHash": "e7077d7dce20d5c1f84fc38d1f9908dcdd0c6ccc48f6a7cdf46f29d6719266c4"
+  "datasetHash": "796c6c26707f7dd96d27e88c4701dbd7435f06c4fc39f15973f3fb93060f24cd"
 }
