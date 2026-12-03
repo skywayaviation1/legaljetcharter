@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-02T10:56:27Z",
+  "lastChecked": "2026-12-03T15:05:47Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1822,
@@ -33,7 +33,7 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-02T10:58:05Z",
+    "extractedAt": "2026-12-03T15:07:18Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "250448cdf2c37d91727a347af97d9db21dd4453c595e2bf1bac9ccd1a8271367",
