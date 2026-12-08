@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-08T02:05:54Z",
+  "lastChecked": "2026-12-08T23:35:54Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1822,
@@ -33,7 +33,7 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-08T02:07:26Z",
+    "extractedAt": "2026-12-08T23:37:25Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "6ac2a5ac845951813d9361cd706b3fd751ccb62d2b288f9b2ef3dd9ec7a88720",
@@ -57,16 +57,26 @@
       "fileSize": "97442775",
       "contentHash": "a081a3005de281bb8e260be4b1be31435918ed2853d322b5a455995c23345103",
       "aircraftRows": 933,
-      "eventCount": 924,
-      "updates": [],
-      "updatesThrough": "2026-12-01",
+      "eventCount": 1049,
+      "updates": [
+        {
+          "name": "up08DEC.zip",
+          "fileDate": "2026-12-08",
+          "fileSize": "544532",
+          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up08DEC.zip",
+          "rows": 127,
+          "part135Rows": 5,
+          "contentHash": "996431274c75054d9a0da0d8277bce4425ab05c00a22399a3cfa9bd02c5e31c7"
+        }
+      ],
+      "updatesThrough": "2026-12-08",
       "investigationPages": 0,
       "investigationSource": "https://www.ntsb.gov/investigations/",
-      "matchedEvents": 606,
-      "certificateMatches": 347,
-      "registrationMatches": 82,
-      "nameMatches": 177,
-      "unmatched": 312,
+      "matchedEvents": 613,
+      "certificateMatches": 350,
+      "registrationMatches": 84,
+      "nameMatches": 179,
+      "unmatched": 430,
       "ambiguous": 5
     },
     "enforcement": {
@@ -177,5 +187,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "5792aaa672e94131d796dcb7f1dde14db4b1150bef0bbcdd299bb36e26b026a6"
+  "datasetHash": "b6e99fe007ea4ad3701442f1b5a0455f9791e0c8d8d78fe8d3741b1f3836cfb5"
 }

@@ -11520,6 +11520,26 @@
           "farPart": "135"
         },
         {
+          "match": "name match - verify",
+          "date": "2024-10-07",
+          "eventType": "Accident",
+          "city": "Owenton",
+          "state": "KY",
+          "highestInjury": "fatal",
+          "ntsbNumber": "ERA25FA005",
+          "url": "https://my.ntsb.gov/report?ev_id=20241008195271",
+          "aircraft": [
+            {
+              "registration": "N230AE",
+              "make": "BELL",
+              "model": "206"
+            }
+          ],
+          "sourceOperator": "AIR EVAC EMS, Inc.",
+          "sourceDesignators": [],
+          "farPart": "135"
+        },
+        {
           "match": "certificate match",
           "date": "2024-01-21",
           "eventType": "Accident",
@@ -36644,7 +36664,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "name match - verify",
+          "date": "2026-11-01",
+          "eventType": "Accident",
+          "city": "Greenacres",
+          "state": "FL",
+          "highestInjury": "fatal",
+          "ntsbNumber": "ERA27MA026",
+          "url": "https://my.ntsb.gov/report?ev_id=20261101204095",
+          "aircraft": [
+            {
+              "registration": "N722BD",
+              "make": "LEARJET INC",
+              "model": "60"
+            }
+          ],
+          "sourceOperator": "Aurora Aviation",
+          "sourceDesignators": [],
+          "farPart": "135"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 7
@@ -99657,6 +99698,26 @@
       "ntsb": [
         {
           "match": "registration match",
+          "date": "2026-10-24",
+          "eventType": "Accident",
+          "city": "Rome",
+          "state": "OF",
+          "highestInjury": "none",
+          "ntsbNumber": "GAA27WA019",
+          "url": "https://my.ntsb.gov/report?ev_id=20261028204083",
+          "aircraft": [
+            {
+              "registration": "N103FX",
+              "make": "GULFSTREAM AEROSPACE CORP",
+              "model": "GVIII-G700"
+            }
+          ],
+          "sourceOperator": "",
+          "sourceDesignators": [],
+          "farPart": "135"
+        },
+        {
+          "match": "registration match",
           "date": "2022-12-24",
           "eventType": "Accident",
           "city": "Miami",
@@ -138365,7 +138426,30 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "certificate match",
+          "date": "2026-10-19",
+          "eventType": "Accident",
+          "city": "Tavares",
+          "state": "FL",
+          "highestInjury": "none",
+          "ntsbNumber": "ERA27LA019",
+          "url": "https://my.ntsb.gov/report?ev_id=20261022204052",
+          "aircraft": [
+            {
+              "registration": "N900JB",
+              "make": "CESSNA",
+              "model": "A185"
+            }
+          ],
+          "sourceOperator": "PUMPKIN EATER LLC DBA Jones Brothers & company Air and Seaplane Adventur",
+          "sourceDesignators": [
+            "6JBA"
+          ],
+          "farPart": "091"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 2
@@ -140284,7 +140368,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "registration match",
+          "date": "2026-07-12",
+          "eventType": "Incident",
+          "city": "Santa Lucia",
+          "state": "OF",
+          "highestInjury": "none",
+          "ntsbNumber": "GAA26WA254",
+          "url": "https://my.ntsb.gov/report?ev_id=20260716203412",
+          "aircraft": [
+            {
+              "registration": "N564BR",
+              "make": "British Aerospace",
+              "model": "HS-125-700"
+            }
+          ],
+          "sourceOperator": "",
+          "sourceDesignators": [],
+          "farPart": "NUSN"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 1
@@ -160420,6 +160525,28 @@
     },
     "safety": {
       "ntsb": [
+        {
+          "match": "certificate match",
+          "date": "2026-11-13",
+          "eventType": "Accident",
+          "city": "Lone Wolf",
+          "state": "OK",
+          "highestInjury": "serious",
+          "ntsbNumber": "CEN27LA044",
+          "url": "https://my.ntsb.gov/report?ev_id=20261113204174",
+          "aircraft": [
+            {
+              "registration": "N408UT",
+              "make": "BELL HELICOPTER TEXTRON CANADA",
+              "model": "407"
+            }
+          ],
+          "sourceOperator": "MED-TRANS CORP",
+          "sourceDesignators": [
+            "M3XA"
+          ],
+          "farPart": "135"
+        },
         {
           "match": "certificate match",
           "date": "2025-03-10",
@@ -198832,7 +198959,35 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "certificate match",
+          "date": "2026-10-29",
+          "eventType": "Accident",
+          "city": "McMinnville",
+          "state": "OR",
+          "highestInjury": "fatal",
+          "ntsbNumber": "WPR27FA025A",
+          "url": "https://my.ntsb.gov/report?ev_id=20261029204089",
+          "aircraft": [
+            {
+              "registration": "N501HL",
+              "make": "ROBINSON HELICOPTER",
+              "model": "R22 BETA"
+            },
+            {
+              "registration": "N704RH",
+              "make": "AIRBUS HELICOPTERS INC",
+              "model": "AS350B3"
+            }
+          ],
+          "sourceOperator": "AAROW AIRCRAFT LEASING LLC, Precision, LLC DBA Jerry Trimble Helicopters",
+          "sourceDesignators": [
+            "NKVA"
+          ],
+          "farPart": "091"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 11
