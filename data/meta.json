@@ -1,24 +1,24 @@
 {
-  "lastChecked": "2026-12-06T20:35:37Z",
+  "lastChecked": "2026-12-08T02:05:54Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1822,
-  "aircraftCount": 11522,
+  "aircraftCount": 11510,
   "part135": {
     "sourcePage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
     "fileUrl": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-    "fileDate": "2026-12-01",
-    "lastModified": "Tue, 01 Dec 2026 14:27:57 GMT",
-    "contentHash": "905b6beae905b825eae10f149412b7d1a81329eea4a8992b6df5955ec9ee62c9",
-    "byteLength": 552756,
+    "fileDate": "2026-12-07",
+    "lastModified": "Mon, 07 Dec 2026 19:35:24 GMT",
+    "contentHash": "ad01ee1a49df1e57ea3c56d9c3da66cf5c39f8222de237740140518bda675da5",
+    "byteLength": 548744,
     "fingerprint": {
       "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-      "lastModified": "Tue, 01 Dec 2026 14:27:57 GMT",
-      "contentLength": "552756",
+      "lastModified": "Mon, 07 Dec 2026 19:35:24 GMT",
+      "contentLength": "548744",
       "etag": ""
     },
     "operatorCount": 1794,
-    "aircraftCount": 11522,
+    "aircraftCount": 11510,
     "columns": [
       "CFR",
       "CHDO",
@@ -33,10 +33,10 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-06T20:37:13Z",
+    "extractedAt": "2026-12-08T02:07:26Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
-    "contentHash": "250448cdf2c37d91727a347af97d9db21dd4453c595e2bf1bac9ccd1a8271367",
+    "contentHash": "6ac2a5ac845951813d9361cd706b3fd751ccb62d2b288f9b2ef3dd9ec7a88720",
     "operatorCount": 1815
   },
   "reconciliation": {
@@ -177,5 +177,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "796c6c26707f7dd96d27e88c4701dbd7435f06c4fc39f15973f3fb93060f24cd"
+  "datasetHash": "5792aaa672e94131d796dcb7f1dde14db4b1150bef0bbcdd299bb36e26b026a6"
 }

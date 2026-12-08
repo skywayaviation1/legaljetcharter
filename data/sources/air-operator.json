@@ -3,10 +3,10 @@
   "downloadUrl": "https://explore.dot.gov/t/FAA/views/AVInfo_AirOperators/Download.csv",
   "updatedLabel": "",
   "partFilter": "135",
-  "extractedAt": "2026-12-01T02:16:03Z",
+  "extractedAt": "2026-12-08T02:07:26Z",
   "method": "chrome-session-csv-by-letter",
   "operatorCount": 1815,
-  "contentHash": "250448cdf2c37d91727a347af97d9db21dd4453c595e2bf1bac9ccd1a8271367",
+  "contentHash": "6ac2a5ac845951813d9361cd706b3fd751ccb62d2b288f9b2ef3dd9ec7a88720",
   "operators": [
     {
       "name": "ACME PEST CONTROL, LLC",
@@ -1135,7 +1135,7 @@
       "designator": "Y4KA",
       "certificateNumber": "Y4KA082M",
       "issueDate": "2008-05-14",
-      "address": "295 AVIATION PARKWAY",
+      "address": "295 AVIATION PKWY, STE 111",
       "city": "BRUNSWICK",
       "state": "GA",
       "postalCode": "31525",
@@ -1259,6 +1259,39 @@
         "certificatedMechanics": "1",
         "repairmen": "0",
         "totalEmployees": "4"
+      },
+      "extra": {}
+    },
+    {
+      "name": "APPALACHIAN AIR CHARTER",
+      "designator": "AP0A",
+      "certificateNumber": "AP0A690T",
+      "issueDate": "2026-01-28",
+      "address": "330 AIRPORT ROAD",
+      "city": "PIKEVILLE",
+      "state": "KY",
+      "postalCode": "41501",
+      "country": "US",
+      "phone": "2054512224",
+      "ceo": "",
+      "chiefPilot": "",
+      "directorOfMaintenance": "",
+      "directorOfOperations": "",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "1",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "1",
+        "repairmen": "0",
+        "totalEmployees": "1"
       },
       "extra": {}
     },
@@ -1527,39 +1560,6 @@
       "extra": {}
     },
     {
-      "name": "ADVANTAGE FLIGHT SOLUTIONS LLC",
-      "designator": "V2FA",
-      "certificateNumber": "V2FA328L",
-      "issueDate": "2005-05-04",
-      "address": "476 HOWARD CLEMMONS RD.",
-      "city": "GRANBURY",
-      "state": "TX",
-      "postalCode": "76048",
-      "country": "US",
-      "phone": "",
-      "ceo": "",
-      "chiefPilot": "",
-      "directorOfMaintenance": "",
-      "directorOfOperations": "",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "3",
-        "inspectors": "0",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "1",
-        "certificatedMechanics": "1",
-        "repairmen": "0",
-        "totalEmployees": "7"
-      },
-      "extra": {}
-    },
-    {
       "name": "AIRQUEST AVIATION, LP",
       "designator": "Q3EA",
       "certificateNumber": "Q3EA924K",
@@ -1589,6 +1589,39 @@
         "certificatedMechanics": "8",
         "repairmen": "0",
         "totalEmployees": "12"
+      },
+      "extra": {}
+    },
+    {
+      "name": "ADVANTAGE FLIGHT SOLUTIONS LLC",
+      "designator": "V2FA",
+      "certificateNumber": "V2FA328L",
+      "issueDate": "2005-05-04",
+      "address": "490 HOWARD CLEMMONS RD.",
+      "city": "GRANBURY",
+      "state": "TX",
+      "postalCode": "76048",
+      "country": "US",
+      "phone": "",
+      "ceo": "",
+      "chiefPilot": "",
+      "directorOfMaintenance": "",
+      "directorOfOperations": "",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "3",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "1",
+        "certificatedMechanics": "1",
+        "repairmen": "0",
+        "totalEmployees": "7"
       },
       "extra": {}
     },
@@ -1860,7 +1893,7 @@
       "name": "AIR CHARTER EXPRESS, INC.",
       "designator": "X31A",
       "certificateNumber": "X31A319I",
-      "issueDate": "1998-07-24",
+      "issueDate": "1998-07-23",
       "address": "552 PERIMETER ROAD, SUITE A-1",
       "city": "GREENVILLE",
       "state": "SC",
@@ -1879,13 +1912,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "5",
+        "picCaptains": "1",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "6"
+        "totalEmployees": "3"
       },
       "extra": {}
     },
@@ -2579,39 +2612,6 @@
         "certificatedMechanics": "1",
         "repairmen": "0",
         "totalEmployees": "1"
-      },
-      "extra": {}
-    },
-    {
-      "name": "AIRA AVIATION LLC",
-      "designator": "1R4A",
-      "certificateNumber": "1R4A994O",
-      "issueDate": "2019-03-19",
-      "address": "1044 DURANT DRIVE",
-      "city": "HOWELL",
-      "state": "MI",
-      "postalCode": "48843",
-      "country": "US",
-      "phone": "5179404147",
-      "ceo": "TATE, MARK AUSTIN",
-      "chiefPilot": "ACIEGO, SARAH",
-      "directorOfMaintenance": "KAPP, HUNTER J",
-      "directorOfOperations": "POWERS, JOHN D.",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "2",
-        "inspectors": "0",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "3",
-        "repairmen": "0",
-        "totalEmployees": "3"
       },
       "extra": {}
     },
@@ -4266,6 +4266,39 @@
       "extra": {}
     },
     {
+      "name": "AIRA AVIATION LLC",
+      "designator": "1R4A",
+      "certificateNumber": "1R4A994O",
+      "issueDate": "2019-03-19",
+      "address": "2667 W CADMUS RD.",
+      "city": "ADRIAN",
+      "state": "MI",
+      "postalCode": "49221",
+      "country": "US",
+      "phone": "9402108992",
+      "ceo": "TATE, MARK AUSTIN",
+      "chiefPilot": "ACIEGO, SARAH",
+      "directorOfMaintenance": "KAPP, HUNTER J",
+      "directorOfOperations": "ACIEGO, SARAH .",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "2",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "1",
+        "repairmen": "0",
+        "totalEmployees": "3"
+      },
+      "extra": {}
+    },
+    {
       "name": "AIRWEST HELICOPTERS L L C",
       "designator": "XW9A",
       "certificateNumber": "XW9A695Y",
@@ -5193,7 +5226,7 @@
       "name": "AIR GATO ENTERPRISES, INC.",
       "designator": "J72A",
       "certificateNumber": "J72A436L",
-      "issueDate": "2006-02-23",
+      "issueDate": "2006-02-22",
       "address": "4311 GENERAL HOWARD DRIVE",
       "city": "CLEARWATER",
       "state": "FL",
@@ -5245,13 +5278,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "6",
+        "picCaptains": "8",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "2",
         "repairmen": "0",
-        "totalEmployees": "20"
+        "totalEmployees": "22"
       },
       "extra": {}
     },
@@ -6151,7 +6184,7 @@
       "designator": "EZ9A",
       "certificateNumber": "EZ9A096I",
       "issueDate": "1998-07-08",
-      "address": "7306 W. MARKET STREET",
+      "address": "7300 W. MARKET STREET",
       "city": "GREENSBORO",
       "state": "NC",
       "postalCode": "27409",
@@ -6223,10 +6256,10 @@
       "postalCode": "75209",
       "country": "US",
       "phone": "",
-      "ceo": "SHORT, MICHAEL D.",
-      "chiefPilot": "PETERSON, DANIEL EARL",
-      "directorOfMaintenance": "TALARCZYK, ALEXANDER",
-      "directorOfOperations": "BAKER, JOE D",
+      "ceo": "",
+      "chiefPilot": "",
+      "directorOfMaintenance": "",
+      "directorOfOperations": "",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -6388,7 +6421,7 @@
       "postalCode": "77061",
       "country": "US",
       "phone": "8325636083",
-      "ceo": "SKELLY, MICHAEL",
+      "ceo": "",
       "chiefPilot": "",
       "directorOfMaintenance": "",
       "directorOfOperations": "",
@@ -6884,9 +6917,9 @@
       "country": "US",
       "phone": "3059705455",
       "ceo": "ROCHE, JOSE LUIS",
-      "chiefPilot": "ARISTIZABAL, JUAN",
+      "chiefPilot": "ARISTIZABAL ZAPATA, JUAN ESTEBAN",
       "directorOfMaintenance": "PIERRE, EDWIN KESTER",
-      "directorOfOperations": "ROCHE, JOSE",
+      "directorOfOperations": "ROCHE, JOSE LUIS",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -7701,7 +7734,7 @@
       "name": "ATLANTA AIR CHARTER, INC.",
       "designator": "V6HA",
       "certificateNumber": "V6HA567K",
-      "issueDate": "2005-01-10",
+      "issueDate": "2005-01-09",
       "address": "ATLANTA AIR CHARTER, LLC, 1723 MCCOLLUM PARKWAY, BLDG 200",
       "city": "KENNESAW",
       "state": "GA",
@@ -8347,11 +8380,11 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "15",
+        "picCaptains": "14",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "7",
+        "certificatedMechanics": "8",
         "repairmen": "0",
         "totalEmployees": "21"
       },
@@ -9051,39 +9084,6 @@
       "extra": {}
     },
     {
-      "name": "BRIM EQUIPMENT LEASING, LLC",
-      "designator": "BV0A",
-      "certificateNumber": "BV0A222I",
-      "issueDate": "1998-05-11",
-      "address": "445 DEAD INDIAN MEMORIAL ROAD",
-      "city": "ASHLAND",
-      "state": "OR",
-      "postalCode": "97520",
-      "country": "US",
-      "phone": "",
-      "ceo": "",
-      "chiefPilot": "",
-      "directorOfMaintenance": "",
-      "directorOfOperations": "",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "11",
-        "inspectors": "1",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "8",
-        "repairmen": "0",
-        "totalEmployees": "23"
-      },
-      "extra": {}
-    },
-    {
       "name": "BRISTOW LLC",
       "designator": "U0GA",
       "certificateNumber": "U0GA290L",
@@ -9245,6 +9245,39 @@
         "certificatedMechanics": "0",
         "repairmen": "0",
         "totalEmployees": "0"
+      },
+      "extra": {}
+    },
+    {
+      "name": "BRIM EQUIPMENT LEASING, LLC",
+      "designator": "BV0A",
+      "certificateNumber": "BV0A222I",
+      "issueDate": "1998-05-11",
+      "address": "1250 SE FLIGHTLINE DR.",
+      "city": "WARRENTON",
+      "state": "OR",
+      "postalCode": "97146",
+      "country": "US",
+      "phone": "",
+      "ceo": "",
+      "chiefPilot": "",
+      "directorOfMaintenance": "",
+      "directorOfOperations": "",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "11",
+        "inspectors": "1",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "8",
+        "repairmen": "0",
+        "totalEmployees": "23"
       },
       "extra": {}
     },
@@ -9417,7 +9450,7 @@
       "name": "BLATTI AVIATION, LLC",
       "designator": "BQOA",
       "certificateNumber": "BQOA432T",
-      "issueDate": "1991-04-08",
+      "issueDate": "1991-04-07",
       "address": "1630 AVIATION DRIVE",
       "city": "WEST LAFAYETTE",
       "state": "IN",
@@ -10077,7 +10110,7 @@
       "name": "BIMINI BAY AIR LEASING LLC",
       "designator": "BBLA",
       "certificateNumber": "BBLA370Q",
-      "issueDate": "2021-03-05",
+      "issueDate": "2021-03-04",
       "address": "3952 MERLIN DR. SUITE D",
       "city": "KISSIMMEE",
       "state": "FL",
@@ -12637,13 +12670,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "7",
+        "picCaptains": "5",
         "inspectors": "1",
         "designatedInspectors": "1",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "20"
+        "totalEmployees": "12"
       },
       "extra": {}
     },
@@ -12750,7 +12783,7 @@
       "name": "CRITICAL CARE AIR, LLC",
       "designator": "1T7A",
       "certificateNumber": "1T7A124Q",
-      "issueDate": "2019-05-30",
+      "issueDate": "2019-05-29",
       "address": "570 BRISCOE BLVD",
       "city": "LAWRENCEVILLE",
       "state": "GA",
@@ -12908,6 +12941,39 @@
         "certificatedMechanics": "125",
         "repairmen": "1",
         "totalEmployees": "870"
+      },
+      "extra": {}
+    },
+    {
+      "name": "CATEGORY LLC",
+      "designator": "CTXA",
+      "certificateNumber": "CTXA680Q",
+      "issueDate": "2022-06-17",
+      "address": "814 CLYDE JONES ROAD, SUITE A-211",
+      "city": "SARASOTA",
+      "state": "FL",
+      "postalCode": "34243",
+      "country": "US",
+      "phone": "4077611112",
+      "ceo": "MOLNAR, RUDOLF",
+      "chiefPilot": "DIAZ, JHONNY",
+      "directorOfMaintenance": "MOLNAR, RUDOLF",
+      "directorOfOperations": "MOLNAR, RUDOLF",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "1",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "0",
+        "repairmen": "0",
+        "totalEmployees": "1"
       },
       "extra": {}
     },
@@ -14826,39 +14892,6 @@
       "extra": {}
     },
     {
-      "name": "CATEGORY LLC",
-      "designator": "CTXA",
-      "certificateNumber": "CTXA680Q",
-      "issueDate": "2022-06-17",
-      "address": "5701 MAIN STREET",
-      "city": "NEW PORT RICHEY",
-      "state": "FL",
-      "postalCode": "34652",
-      "country": "US",
-      "phone": "4077611112",
-      "ceo": "MOLNAR, RUDOLF",
-      "chiefPilot": "DIAZ, JHONNY",
-      "directorOfMaintenance": "MOLNAR, RUDOLF",
-      "directorOfOperations": "MOLNAR, RUDOLF",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "1",
-        "inspectors": "0",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "0",
-        "repairmen": "0",
-        "totalEmployees": "1"
-      },
-      "extra": {}
-    },
-    {
       "name": "CLEMSON AIR CHARTER LLC",
       "designator": "CATA",
       "certificateNumber": "CATA533Q",
@@ -15364,7 +15397,7 @@
       "postalCode": "91406",
       "country": "US",
       "phone": "8554635999",
-      "ceo": "BOSS, MARK N",
+      "ceo": "RAFFINI, JAMES",
       "chiefPilot": "FERRELL, BRYAN E",
       "directorOfMaintenance": "MALVAEZ, JAVIER",
       "directorOfOperations": "BOSS, MARK N",
@@ -18063,7 +18096,7 @@
       "name": "DAVINCI JETS LLC",
       "designator": "6JPA",
       "certificateNumber": "6JPA022M",
-      "issueDate": "2008-07-06",
+      "issueDate": "2008-07-05",
       "address": "5207 MORRIS FIELD DRIVE",
       "city": "CHARLOTTE",
       "state": "NC",
@@ -18083,12 +18116,12 @@
       "aircraft": [],
       "staff": {
         "picCaptains": "14",
-        "inspectors": "0",
+        "inspectors": "4",
         "designatedInspectors": "4",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "8",
+        "certificatedMechanics": "4",
         "repairmen": "0",
-        "totalEmployees": "48"
+        "totalEmployees": "38"
       },
       "extra": {}
     },
@@ -18532,10 +18565,10 @@
       "postalCode": "23237",
       "country": "US",
       "phone": "",
-      "ceo": "MAXFIELD, RYAN",
-      "chiefPilot": "SAVEDGE, ANSELM RANDOLPH",
-      "directorOfMaintenance": "LOSE, DANIEL",
-      "directorOfOperations": "WRIGHT, GREGORY",
+      "ceo": "",
+      "chiefPilot": "",
+      "directorOfMaintenance": "",
+      "directorOfOperations": "",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -19677,6 +19710,39 @@
       "extra": {}
     },
     {
+      "name": "EXTRAORDINAIR JETS, LLC",
+      "designator": "EAJA",
+      "certificateNumber": "EAJA775Q",
+      "issueDate": "2023-07-10",
+      "address": "2131 AIRPORT DRIVE",
+      "city": "GREEN BAY",
+      "state": "WI",
+      "postalCode": "54313",
+      "country": "US",
+      "phone": "",
+      "ceo": "VARDA, BRUCE J",
+      "chiefPilot": "ZASTROW, KIRK LEANDER",
+      "directorOfMaintenance": "KUBICK, CHAD",
+      "directorOfOperations": "",
+      "fsdo": "",
+      "status": "",
+      "cfrs": [
+        "135"
+      ],
+      "dbas": [],
+      "aircraft": [],
+      "staff": {
+        "picCaptains": "3",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "0",
+        "repairmen": "0",
+        "totalEmployees": "8"
+      },
+      "extra": {}
+    },
+    {
       "name": "EXECUTIVE FLITEWAYS, INC.",
       "designator": "AOQA",
       "certificateNumber": "AOQA201C",
@@ -19706,39 +19772,6 @@
         "certificatedMechanics": "14",
         "repairmen": "0",
         "totalEmployees": "40"
-      },
-      "extra": {}
-    },
-    {
-      "name": "EXTRAORDINAIR JETS, LLC",
-      "designator": "EAJA",
-      "certificateNumber": "EAJA775Q",
-      "issueDate": "2023-07-10",
-      "address": "2301 WOODWARD AVENUE, SUITE D",
-      "city": "KINGSFORD",
-      "state": "MI",
-      "postalCode": "49802",
-      "country": "US",
-      "phone": "",
-      "ceo": "VARDA, BRUCE J",
-      "chiefPilot": "",
-      "directorOfMaintenance": "KUBICK, CHAD",
-      "directorOfOperations": "",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "3",
-        "inspectors": "0",
-        "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "0",
-        "repairmen": "0",
-        "totalEmployees": "8"
       },
       "extra": {}
     },
@@ -19832,10 +19865,10 @@
       "aircraft": [],
       "staff": {
         "picCaptains": "9",
-        "inspectors": "1",
+        "inspectors": "2",
         "designatedInspectors": "0",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "1",
+        "nonCertificatedMechanics": "1",
+        "certificatedMechanics": "3",
         "repairmen": "0",
         "totalEmployees": "25"
       },
@@ -20439,7 +20472,7 @@
       "name": "EAST SHORE AVIATION LLC",
       "designator": "3ESA",
       "certificateNumber": "3ESA434M",
-      "issueDate": "2010-11-19",
+      "issueDate": "2010-11-18",
       "address": "5965 CORE RD STE 614, NORTH CHARLESTON, SC 29406",
       "city": "NORTH CHARLESTON",
       "state": "SC",
@@ -20458,7 +20491,7 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "0",
+        "picCaptains": "1",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -20538,7 +20571,7 @@
       "name": "EXECUTIVE AERO CHARTER MANAGEMENT, LLC",
       "designator": "J1AA",
       "certificateNumber": "J1AA789L",
-      "issueDate": "2009-12-03",
+      "issueDate": "2009-12-01",
       "address": "6390 TURNER DRIVE, HANGAR 1",
       "city": "INDIANAPOLIS",
       "state": "IN",
@@ -21463,7 +21496,7 @@
       "name": "FLAGLER COUNTY EMERGENCY SERVICES",
       "designator": "F89A",
       "certificateNumber": "F89A953K",
-      "issueDate": "2004-02-04",
+      "issueDate": "2004-02-03",
       "address": "170 AVIATION DRIVE, FLAGLER COUNTY AIRPORT",
       "city": "PALM COAST",
       "state": "FL",
@@ -21661,7 +21694,7 @@
       "name": "FLYUSA, INC.",
       "designator": "Z3OA",
       "certificateNumber": "Z3OA055M",
-      "issueDate": "2008-01-08",
+      "issueDate": "2008-01-07",
       "address": "380 PARK PLACE BLVD, SUITE 150",
       "city": "CLEARWATER",
       "state": "FL",
@@ -21793,7 +21826,7 @@
       "name": "FLY ALLIANCE, INC.",
       "designator": "3GJA",
       "certificateNumber": "3GJA878N",
-      "issueDate": "2014-12-15",
+      "issueDate": "2014-12-14",
       "address": "637 PALM DRIVE, SUITE 101",
       "city": "OCOEE",
       "state": "FL",
@@ -21812,13 +21845,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "60",
+        "picCaptains": "15",
         "inspectors": "0",
         "designatedInspectors": "6",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "6",
         "repairmen": "0",
-        "totalEmployees": "160"
+        "totalEmployees": "60"
       },
       "extra": {}
     },
@@ -23377,7 +23410,7 @@
       "name": "FEDAIR LLC",
       "designator": "4DXA",
       "certificateNumber": "4DXA150Q",
-      "issueDate": "2018-12-13",
+      "issueDate": "2018-12-11",
       "address": "INDY SOUTH GREENWOOD AIRPORT, 897 AIRPORT PKWY",
       "city": "GREENWOOD",
       "state": "IN",
@@ -24434,7 +24467,7 @@
       "designator": "G1IA",
       "certificateNumber": "G1IA720A",
       "issueDate": "2003-04-18",
-      "address": "2200 WEST COURT ROAD",
+      "address": "2200 WESTCOURT ROAD",
       "city": "DENTON",
       "state": "TX",
       "postalCode": "76207",
@@ -26050,7 +26083,7 @@
       "name": "HOUSTON AIR INC",
       "designator": "H3AA",
       "certificateNumber": "H3AA668W",
-      "issueDate": "1994-05-19",
+      "issueDate": "1994-05-18",
       "address": "794 GASTON DAY SCHOOL RD.",
       "city": "GASTONIA",
       "state": "NC",
@@ -27147,7 +27180,7 @@
       "country": "US",
       "phone": "",
       "ceo": "OUTKA, WADE R.",
-      "chiefPilot": "OUTKA, WADE R.",
+      "chiefPilot": "OUTKA, WADE",
       "directorOfMaintenance": "HILLESTAD, DARRELL",
       "directorOfOperations": "",
       "fsdo": "",
@@ -27403,7 +27436,7 @@
       "name": "HELIMOTION, LLC",
       "designator": "H4TA",
       "certificateNumber": "H4TA516K",
-      "issueDate": "2023-02-28",
+      "issueDate": "2023-02-27",
       "address": "6017 LEESBURG ROAD",
       "city": "FORT WAYNE",
       "state": "IN",
@@ -27807,9 +27840,9 @@
       "country": "US",
       "phone": "",
       "ceo": "GONZALEZ, JORGE",
-      "chiefPilot": "MORETZ, SEAN",
+      "chiefPilot": "DUFFIN, DANIEL B.",
       "directorOfMaintenance": "PAGE, JOSH",
-      "directorOfOperations": "SOUSA, ALFRED V.",
+      "directorOfOperations": "GALLAGHER, KEVIN",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -30788,13 +30821,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "20",
+        "picCaptains": "49",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "6",
+        "certificatedMechanics": "17",
         "repairmen": "0",
-        "totalEmployees": "78"
+        "totalEmployees": "165"
       },
       "extra": {}
     },
@@ -31439,7 +31472,7 @@
       "ceo": "OBERING, JEFFREY LEE",
       "chiefPilot": "OBERING, JEFFREY L",
       "directorOfMaintenance": "DELGADO, JUAN MANUEL",
-      "directorOfOperations": "SELIUTIN, TIMUR",
+      "directorOfOperations": "GRIGORIAN, ZOHRAB",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -32297,7 +32330,7 @@
       "ceo": "KELLER, MATTHEW CHARLES",
       "chiefPilot": "KELLER, MATTHEW C.",
       "directorOfMaintenance": "",
-      "directorOfOperations": "",
+      "directorOfOperations": "KELLER, MATTHEW",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -32890,8 +32923,8 @@
       "postalCode": "98816",
       "country": "US",
       "phone": "5092014195",
-      "ceo": "LERMA, PAUL J",
-      "chiefPilot": "LERMA, PAUL J",
+      "ceo": "",
+      "chiefPilot": "",
       "directorOfMaintenance": "",
       "directorOfOperations": "",
       "fsdo": "",
@@ -34170,7 +34203,7 @@
       "name": "L. J. ASSOCIATES, INC.",
       "designator": "ZESA",
       "certificateNumber": "ZESA360J",
-      "issueDate": "1987-10-12",
+      "issueDate": "1987-10-11",
       "address": "ARNOLD PALMER REGIONAL AIRPORT, 125 AVIATION LANE SUITE 112",
       "city": "LATROBE",
       "state": "PA",
@@ -34343,7 +34376,7 @@
       "country": "US",
       "phone": "6789892395",
       "ceo": "WHEELER, TROY E.",
-      "chiefPilot": "FITZPATRICK, HORACE MICHAEL",
+      "chiefPilot": "FINGER, JAMES EDWARD",
       "directorOfMaintenance": "KYST, PAUL BECK",
       "directorOfOperations": "WHEELER, TROY E JR.",
       "fsdo": "",
@@ -38594,7 +38627,7 @@
       "name": "NEW ENGLAND LIFE FLIGHT INC",
       "designator": "6BMA",
       "certificateNumber": "6BMA610N",
-      "issueDate": "2017-02-22",
+      "issueDate": "2017-02-21",
       "address": "150 HANSCOM DRIVE",
       "city": "BEDFORD",
       "state": "MA",
@@ -38617,7 +38650,7 @@
         "inspectors": "2",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "11",
+        "certificatedMechanics": "12",
         "repairmen": "0",
         "totalEmployees": "35"
       },
@@ -39009,13 +39042,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "14",
+        "picCaptains": "17",
         "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "47"
+        "totalEmployees": "49"
       },
       "extra": {}
     },
@@ -39650,7 +39683,7 @@
       "name": "NETJETS AVIATION, INC.",
       "designator": "DXTA",
       "certificateNumber": "DXTA401D",
-      "issueDate": "1978-11-16",
+      "issueDate": "1978-11-13",
       "address": "4111 BRIDGEWAY AVENUE",
       "city": "COLUMBUS",
       "state": "OH",
@@ -41103,7 +41136,7 @@
       "designator": "O3SC",
       "certificateNumber": "O3SC288Y",
       "issueDate": "1998-07-21",
-      "address": "21245 OBERG ROAD",
+      "address": "20334 BIRCHWOOD SPUR RD",
       "city": "CHUGIAK",
       "state": "AK",
       "postalCode": "99567",
@@ -42233,7 +42266,7 @@
       "phone": "",
       "ceo": "GIBB, DEAN",
       "chiefPilot": "SCHIRBOCK, BRIAN MICHAEL",
-      "directorOfMaintenance": "PETROSSIAN, MICHAEL JOHN",
+      "directorOfMaintenance": "FELKER, JOEL",
       "directorOfOperations": "FORTE, JAIME",
       "fsdo": "",
       "status": "",
@@ -44346,7 +44379,7 @@
       "ceo": "GOURDIE, ROSS",
       "chiefPilot": "DESANTIS, DOMINIC A.",
       "directorOfMaintenance": "KAMMERER, BRAD MARK",
-      "directorOfOperations": "BRENTZEL, JAY",
+      "directorOfOperations": "BRENTZEL, JAY EUGENE",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -47042,7 +47075,7 @@
       "name": "SKY LLC",
       "designator": "74MA",
       "certificateNumber": "74MA562O",
-      "issueDate": "2017-11-28",
+      "issueDate": "2017-11-25",
       "address": "67 TOWER ROAD",
       "city": "WEST HARRISON",
       "state": "NY",
@@ -47061,7 +47094,7 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "4",
+        "picCaptains": "1",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -47075,7 +47108,7 @@
       "name": "STRATOS AVIATION LLC",
       "designator": "SLAA",
       "certificateNumber": "SLAA649Q",
-      "issueDate": "2022-06-15",
+      "issueDate": "2022-06-14",
       "address": "100 TOWER DRIVE. UNIT 11",
       "city": "GREENVILLE",
       "state": "SC",
@@ -47085,7 +47118,7 @@
       "ceo": "PARTAFYLLAS, DIMITRI",
       "chiefPilot": "PARTAFYLLAS, DIMITRI",
       "directorOfMaintenance": "CROPSEY, MATTHEW",
-      "directorOfOperations": "",
+      "directorOfOperations": "PARTAFYLLAS, DIMITRI",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -47283,7 +47316,7 @@
       "ceo": "WARGO, KEVIN",
       "chiefPilot": "",
       "directorOfMaintenance": "MCCOOL, SCOTT W.",
-      "directorOfOperations": "PIPPIN, MARK",
+      "directorOfOperations": "HODGES, JOHN",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -50332,9 +50365,9 @@
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "10",
+        "certificatedMechanics": "15",
         "repairmen": "0",
-        "totalEmployees": "25"
+        "totalEmployees": "20"
       },
       "extra": {}
     },
@@ -51307,9 +51340,9 @@
       "country": "US",
       "phone": "",
       "ceo": "JACKOWSKI, STEPHEN P.",
-      "chiefPilot": "",
-      "directorOfMaintenance": "",
-      "directorOfOperations": "",
+      "chiefPilot": "GLEISSNER, DENNIS JOHN",
+      "directorOfMaintenance": "JACKOWSKI, STEPHEN PAUL",
+      "directorOfOperations": "ROSSI, WALTER A",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -53023,7 +53056,7 @@
       "country": "US",
       "phone": "",
       "ceo": "GALLAGHER, JESSE L.",
-      "chiefPilot": "HODGMAN, NATHANIEL S",
+      "chiefPilot": "SIERRA, JOEL",
       "directorOfMaintenance": "CLARK, AARON",
       "directorOfOperations": "GALLAGHER, JESSE L.",
       "fsdo": "",
@@ -54806,9 +54839,9 @@
       "country": "US",
       "phone": "",
       "ceo": "WOOD, JEFF",
-      "chiefPilot": "CREAN, TIMOTHY",
+      "chiefPilot": "CREAN, TIMOTHY MICHAEL",
       "directorOfMaintenance": "SCHER, ERIC",
-      "directorOfOperations": "CREAN, TIMOTHY",
+      "directorOfOperations": "CREAN, TIMOTHY MICHAEL",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -56952,9 +56985,9 @@
       "country": "US",
       "phone": "",
       "ceo": "WIGGINS, AMY",
-      "chiefPilot": "HOLLADAY, LEONARD RAY",
+      "chiefPilot": "",
       "directorOfMaintenance": "GLASGOW, PHILLIP",
-      "directorOfOperations": "GOLEMBIEWSKI, BRENT",
+      "directorOfOperations": "",
       "fsdo": "",
       "status": "",
       "cfrs": [
@@ -57571,7 +57604,7 @@
       "name": "WINYAH AIR, LLC",
       "designator": "3ATA",
       "certificateNumber": "3ATA991L",
-      "issueDate": "2008-06-05",
+      "issueDate": "2008-06-04",
       "address": "129 AIRPORT ROAD",
       "city": "GEORGETOWN",
       "state": "SC",
@@ -57590,7 +57623,7 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "1",
+        "picCaptains": "2",
         "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -57821,13 +57854,13 @@
       "dbas": [],
       "aircraft": [],
       "staff": {
-        "picCaptains": "13",
+        "picCaptains": "7",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "2",
+        "certificatedMechanics": "4",
         "repairmen": "0",
-        "totalEmployees": "30"
+        "totalEmployees": "20"
       },
       "extra": {}
     },
@@ -58026,39 +58059,6 @@
         "certificatedMechanics": "2",
         "repairmen": "0",
         "totalEmployees": "35"
-      },
-      "extra": {}
-    },
-    {
-      "name": "WRIGHT AERO INC",
-      "designator": "BDEA",
-      "certificateNumber": "BDEA389C",
-      "issueDate": "1982-10-15",
-      "address": "1542 45TH AVE SE",
-      "city": "ST. CLOUD",
-      "state": "MN",
-      "postalCode": "56304",
-      "country": "US",
-      "phone": "",
-      "ceo": "MAVENCAMP, WILLIAM A. JR",
-      "chiefPilot": "MAVENCAMP, WILLIAM A. JR.",
-      "directorOfMaintenance": "RUMOHR, JORDAN",
-      "directorOfOperations": "ULRICK, KEITH",
-      "fsdo": "",
-      "status": "",
-      "cfrs": [
-        "135"
-      ],
-      "dbas": [],
-      "aircraft": [],
-      "staff": {
-        "picCaptains": "3",
-        "inspectors": "0",
-        "designatedInspectors": "3",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "2",
-        "repairmen": "0",
-        "totalEmployees": "9"
       },
       "extra": {}
     },
