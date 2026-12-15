@@ -1485,7 +1485,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "BRANDT, GRAY",
+      "value": "BOOTHBY, STEPHEN",
       "source": "air-operator"
     },
     "country": {
@@ -1841,7 +1841,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "16233 VANOWEN STREET, HANGAR #1",
+      "value": "7141 VALJEAN AVE., SUITE 101",
       "source": "air-operator"
     },
     "city": {
@@ -4718,7 +4718,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "2008 PALOMAR RD, SUITE 209",
+      "value": "2006 PALOMAR AIRPORT RD, SUITE 216",
       "source": "air-operator"
     },
     "city": {
@@ -7537,22 +7537,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "HECHT, LARRY",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "GARCIA, NICOLAS WOLFE",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "GODWIN, MICHAEL",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "HECHT, LARRY CHRISTOPHER",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -11831,7 +11815,7 @@
       "source": "part135-list"
     },
     "airOperatorName": {
-      "value": "AIR EXCURSIONS, LLC",
+      "value": "SEAPORT AIRLINES, LLC",
       "source": "air-operator"
     },
     "designator": {
@@ -11847,7 +11831,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "AIR EXCURSIONS, LLC, 8907 YANDUKIN DRIVE",
+      "value": "SEAPORT AIRLINES, LLC, 8907 YANDUKIN DRIVE",
       "source": "air-operator"
     },
     "city": {
@@ -11917,7 +11901,14 @@
         "source": "part135-list"
       }
     ],
-    "conflicts": [],
+    "conflicts": [
+      {
+        "field": "legalName",
+        "designator": "YAXA",
+        "part135List": "Air Excursions, LLC",
+        "airOperator": "SEAPORT AIRLINES, LLC"
+      }
+    ],
     "ceo": {
       "value": "CRAFORD, KENT",
       "source": "air-operator"
@@ -12379,15 +12370,15 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2006-02-22",
+      "value": "2006-02-21",
       "source": "air-operator"
     },
     "address": {
-      "value": "4311 GENERAL HOWARD DRIVE",
+      "value": "707 SHORE DRIVE EAST",
       "source": "air-operator"
     },
     "city": {
-      "value": "CLEARWATER",
+      "value": "OLDSMAR",
       "source": "air-operator"
     },
     "state": {
@@ -12395,7 +12386,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "33762",
+      "value": "34677",
       "source": "air-operator"
     },
     "fsdo": {
@@ -12462,7 +12453,7 @@
     ],
     "conflicts": [],
     "phone": {
-      "value": "907-299-28",
+      "value": "3039109194",
       "source": "air-operator"
     },
     "country": {
@@ -17872,7 +17863,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2008-05-14",
+      "value": "2008-05-13",
       "source": "air-operator"
     },
     "address": {
@@ -18565,22 +18556,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "SCHALL, DAVID R",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "MILLER, CRAIG M",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "SCHALL, DAVID R.",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "YEAGER, SHANNON JAY",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -19613,14 +19588,6 @@
       "value": "HOUSE, DALE E",
       "source": "air-operator"
     },
-    "directorOfMaintenance": {
-      "value": "BARTHRAM, NICHOLAS J",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "DIRKER, JAMES B.",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -19668,7 +19635,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "14970 NW 42ND AVE., SUITE 45-16",
+      "value": "14970 NW 42ND AVE., SUITE 45-20",
       "source": "air-operator"
     },
     "city": {
@@ -20199,7 +20166,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2009-03-10",
+      "value": "2009-03-09",
       "source": "air-operator"
     },
     "address": {
@@ -22020,7 +21987,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2004-10-21",
+      "value": "2004-10-20",
       "source": "air-operator"
     },
     "address": {
@@ -32855,7 +32822,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "3541 CHINKIAK BAY DRIVE",
+      "value": "3541 CHINIAK BAY DRIVE",
       "source": "air-operator"
     },
     "city": {
@@ -35341,7 +35308,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "NEIFACH, KEARA",
+      "value": "ATIEH, LUTE",
       "source": "air-operator"
     },
     "chiefPilot": {
@@ -35645,10 +35612,6 @@
     },
     "directorOfMaintenance": {
       "value": "ROSWELL, ROBERT",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "ANDERSON, ANDRE ANTHONIO",
       "source": "air-operator"
     },
     "phone": {
@@ -36546,7 +36509,7 @@
       "source": "air-operator"
     },
     "city": {
-      "value": "OP LOCKA",
+      "value": "OPA LOCKA",
       "source": "air-operator"
     },
     "state": {
@@ -36819,7 +36782,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2006-07-19",
+      "value": "2006-07-18",
       "source": "air-operator"
     },
     "address": {
@@ -36896,7 +36859,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "MORENO, JAIR MUNOZ",
+      "value": "BYRD, EVAN WAYNE TAYLOR",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -37063,9 +37026,9 @@
         "inspectors": "2",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "4",
+        "certificatedMechanics": "5",
         "repairmen": "0",
-        "totalEmployees": "7"
+        "totalEmployees": "12"
       },
       "source": "air-operator"
     },
@@ -39657,9 +39620,9 @@
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "0",
+        "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "1"
+        "totalEmployees": "2"
       },
       "source": "air-operator"
     },
@@ -41945,11 +41908,15 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "PORTER, GARY DANIEL",
+      "value": "SUELTENFUSS, RICHARD JR.",
+      "source": "air-operator"
+    },
+    "directorOfMaintenance": {
+      "value": "STUKENHOLTZ, WILLIAM",
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "PORTER, GARY DANIEL",
+      "value": "PORTER, GARY",
       "source": "air-operator"
     },
     "country": {
@@ -45740,7 +45707,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2026-03-17",
+      "value": "2026-08-11",
       "source": "air-operator"
     },
     "address": {
@@ -65530,7 +65497,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "BERN, JAMES",
+      "value": "DOUWES, EZEKIEL",
       "source": "air-operator"
     },
     "country": {
@@ -70244,7 +70211,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "MCDONALD, JEREMY",
+      "value": "SMITH, RICKY",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -70252,7 +70219,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "WILKERSON, JAMES P",
+      "value": "MCDONALD, JEREMY",
       "source": "air-operator"
     },
     "country": {
@@ -70693,7 +70660,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "BENALLO, JOSEPH D.",
+      "value": "VOIT, MATTHEW",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -70923,11 +70890,11 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "FEATHER, MICHAEL",
+      "value": "KELLIHER, TIA",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "KNAPP, PHILLIP J.",
+      "value": "HAND, TODD",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -73641,7 +73608,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "ZALUDEK, JOSEPH STEVEN",
+      "value": "ZALUDEK, JOSEPH STEVEN S",
       "source": "air-operator"
     },
     "country": {
@@ -75283,7 +75250,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "104 NOWLIN LANE, HANGAR 19",
+      "value": "104 NOWLIN LANE, HANGAR 4 & 5",
       "source": "air-operator"
     },
     "city": {
@@ -75375,6 +75342,10 @@
     },
     "directorOfOperations": {
       "value": "NEWMAN, ANDREW TAYLOR",
+      "source": "air-operator"
+    },
+    "phone": {
+      "value": "4232365100",
       "source": "air-operator"
     },
     "country": {
@@ -78103,7 +78074,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "1",
+        "picCaptains": "2",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -84206,7 +84177,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "5965 CORE RD STE 614, NORTH CHARLESTON, SC 29406",
+      "value": "5965 CORE RD SUITE 614",
       "source": "air-operator"
     },
     "city": {
@@ -84356,7 +84327,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "BURNS, JEREMY",
+      "value": "MCLEAN, RANDY",
       "source": "air-operator"
     },
     "country": {
@@ -87406,7 +87377,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "registration match",
+          "date": "2026-12-10",
+          "eventType": "Accident",
+          "city": "Lakeview",
+          "state": "OR",
+          "highestInjury": "none",
+          "ntsbNumber": "WPR27LA056",
+          "url": "https://my.ntsb.gov/report?ev_id=20261214204313",
+          "aircraft": [
+            {
+              "registration": "N914SK",
+              "make": "ROBINSON HELICOPTER COMPANY",
+              "model": "R44 II"
+            }
+          ],
+          "sourceOperator": "",
+          "sourceDesignators": [],
+          "farPart": "091"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 9
@@ -89216,7 +89208,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1979-11-15",
+      "value": "1979-11-14",
       "source": "air-operator"
     },
     "address": {
@@ -96432,13 +96424,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "10",
+        "picCaptains": "6",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "2",
         "repairmen": "0",
-        "totalEmployees": "18"
+        "totalEmployees": "15"
       },
       "source": "air-operator"
     },
@@ -100889,7 +100881,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1994-05-02",
+      "value": "1994-05-01",
       "source": "air-operator"
     },
     "address": {
@@ -102542,7 +102534,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "VOSS, HEATH",
+      "value": "VOSS, HEATH DAVID",
       "source": "air-operator"
     },
     "country": {
@@ -107665,7 +107657,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2001-05-22",
+      "value": "2001-05-21",
       "source": "air-operator"
     },
     "address": {
@@ -117219,13 +117211,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "12",
+        "picCaptains": "20",
         "inspectors": "4",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "34",
+        "certificatedMechanics": "35",
         "repairmen": "0",
-        "totalEmployees": "74"
+        "totalEmployees": "72"
       },
       "source": "air-operator"
     },
@@ -118945,7 +118937,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "MCDONALD, JEREMY",
+      "value": "SMITH, RICKY",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -118953,7 +118945,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "WILKERSON, JAMES P",
+      "value": "MCDONALD, JEREMY",
       "source": "air-operator"
     },
     "country": {
@@ -121393,7 +121385,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "1",
+        "picCaptains": "2",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -124100,13 +124092,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "13",
+        "picCaptains": "14",
         "inspectors": "2",
         "designatedInspectors": "4",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "4",
         "repairmen": "0",
-        "totalEmployees": "32"
+        "totalEmployees": "33"
       },
       "source": "air-operator"
     },
@@ -127514,7 +127506,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "MORREY, CHARLES A.",
+      "value": "MOREY, CHARLES A.",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -128800,15 +128792,15 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "COURSEY, JEFF MICHAEL",
+      "value": "CALDARA, VINCENT FRANK",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "MARCZYK, MICHAEL G.",
+      "value": "MARCZYK, MICHAEL GORDON",
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "PETRONE, FRANK BENEDICT III",
+      "value": "COURSEY, JEFF MICHAEL",
       "source": "air-operator"
     },
     "country": {
@@ -134080,7 +134072,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1991-06-17",
+      "value": "1991-06-16",
       "source": "air-operator"
     },
     "address": {
@@ -138109,7 +138101,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "LYKINS, MATTHEW DANIEL",
+      "value": "DRISCOLL, JON JESSE",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -143053,15 +143045,15 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "MILLER, MICHAEL A.",
+      "value": "BRANTLY, SIDNEY",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "HALCOMB, BRIAN",
+      "value": "JOHNSON, CHRIS",
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "HILL, DANIEL R.",
+      "value": "MILLER, MICHAEL A.",
       "source": "air-operator"
     },
     "country": {
@@ -145848,7 +145840,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "22",
+        "picCaptains": "23",
         "inspectors": "10",
         "designatedInspectors": "2",
         "nonCertificatedMechanics": "0",
@@ -147271,7 +147263,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "6",
+        "picCaptains": "7",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -149176,7 +149168,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "MATTA, ALEXANDER CARL",
+      "value": "THRALL, ROBERT",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -149504,6 +149496,10 @@
     "conflicts": [],
     "ceo": {
       "value": "LIBBY, MATTHEW J.",
+      "source": "air-operator"
+    },
+    "phone": {
+      "value": "2074358274",
       "source": "air-operator"
     },
     "country": {
@@ -150859,7 +150855,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "GUEST, JOHN BRADFORD",
+      "value": "GUEST, JOHN BRADFORD B.",
       "source": "air-operator"
     },
     "phone": {
@@ -150983,7 +150979,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "YANCEY, JONATHON",
+      "value": "YANCEY, JONATHAN",
       "source": "air-operator"
     },
     "country": {
@@ -153727,7 +153723,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "RENNA, BEN",
+      "value": "RENNA, BENJAMIN JAMES",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -155274,7 +155270,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "OKITA, DAVID",
+      "value": "OKITA, DAVID Y.",
       "source": "air-operator"
     },
     "country": {
@@ -164192,6 +164188,76 @@
     "aircraftCount": 1
   },
   {
+    "id": "dsgn:ZZZA",
+    "presence": "air-operator",
+    "match": "air-operator-only",
+    "legalName": {
+      "value": "MHS HELICOPTERS",
+      "source": "air-operator"
+    },
+    "airOperatorName": {
+      "value": "MHS HELICOPTERS",
+      "source": "air-operator"
+    },
+    "designator": {
+      "value": "ZZZA",
+      "source": "air-operator"
+    },
+    "certificateNumber": {
+      "value": "ZZZA381S",
+      "source": "air-operator"
+    },
+    "issueDate": {
+      "value": "2026-12-08",
+      "source": "air-operator"
+    },
+    "address": {
+      "value": "1627 W 2290 S",
+      "source": "air-operator"
+    },
+    "city": {
+      "value": "WOODS CROSS",
+      "source": "air-operator"
+    },
+    "state": {
+      "value": "UT",
+      "source": "air-operator"
+    },
+    "postalCode": {
+      "value": "94087",
+      "source": "air-operator"
+    },
+    "cfrOnSearch": {
+      "value": [
+        "135"
+      ],
+      "source": "air-operator"
+    },
+    "aircraft": [],
+    "conflicts": [],
+    "country": {
+      "value": "US",
+      "source": "air-operator"
+    },
+    "staff": {
+      "value": {
+        "picCaptains": "2",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "0",
+        "repairmen": "0",
+        "totalEmployees": "0"
+      },
+      "source": "air-operator"
+    },
+    "safety": {
+      "ntsb": [],
+      "enforcement": []
+    },
+    "aircraftCount": 0
+  },
+  {
     "id": "dsgn:MFWA",
     "presence": "both",
     "match": "designator",
@@ -167197,7 +167263,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "5225 HIGHWAY 10 WEST",
+      "value": "5225 HWY 10 WEST",
       "source": "air-operator"
     },
     "city": {
@@ -167209,7 +167275,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "59802",
+      "value": "59808",
       "source": "air-operator"
     },
     "fsdo": {
@@ -167308,9 +167374,9 @@
         "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "8",
+        "certificatedMechanics": "9",
         "repairmen": "0",
-        "totalEmployees": "28"
+        "totalEmployees": "40"
       },
       "source": "air-operator"
     },
@@ -168222,6 +168288,80 @@
         "certificatedMechanics": "0",
         "repairmen": "0",
         "totalEmployees": "2"
+      },
+      "source": "air-operator"
+    },
+    "safety": {
+      "ntsb": [],
+      "enforcement": []
+    },
+    "aircraftCount": 0
+  },
+  {
+    "id": "dsgn:MOIA",
+    "presence": "air-operator",
+    "match": "air-operator-only",
+    "legalName": {
+      "value": "MODERN AIR. INCORPORATED.",
+      "source": "air-operator"
+    },
+    "airOperatorName": {
+      "value": "MODERN AIR. INCORPORATED.",
+      "source": "air-operator"
+    },
+    "designator": {
+      "value": "MOIA",
+      "source": "air-operator"
+    },
+    "certificateNumber": {
+      "value": "MOIA166S",
+      "source": "air-operator"
+    },
+    "issueDate": {
+      "value": "2026-12-10",
+      "source": "air-operator"
+    },
+    "address": {
+      "value": "802 MCKEEVER ROAD",
+      "source": "air-operator"
+    },
+    "city": {
+      "value": "ARCOLA",
+      "source": "air-operator"
+    },
+    "state": {
+      "value": "TX",
+      "source": "air-operator"
+    },
+    "postalCode": {
+      "value": "77583",
+      "source": "air-operator"
+    },
+    "cfrOnSearch": {
+      "value": [
+        "135"
+      ],
+      "source": "air-operator"
+    },
+    "aircraft": [],
+    "conflicts": [],
+    "ceo": {
+      "value": "HAKE, ERIC",
+      "source": "air-operator"
+    },
+    "country": {
+      "value": "US",
+      "source": "air-operator"
+    },
+    "staff": {
+      "value": {
+        "picCaptains": "1",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "0",
+        "repairmen": "0",
+        "totalEmployees": "1"
       },
       "source": "air-operator"
     },
@@ -171409,7 +171549,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2014-06-30",
+      "value": "2014-06-29",
       "source": "air-operator"
     },
     "address": {
@@ -171858,18 +171998,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "ADKINS, ROBERT",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "ALLEN, JARRELL",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "GREGORY, RICK",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -172721,7 +172849,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1978-11-13",
+      "value": "1978-11-08",
       "source": "air-operator"
     },
     "address": {
@@ -185469,7 +185597,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "23452 CULHANE CIRCLE",
+      "value": "23452 WEST CULHANE CIRCLE",
       "source": "air-operator"
     },
     "city": {
@@ -185481,7 +185609,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "99654",
+      "value": "99623",
       "source": "air-operator"
     },
     "fsdo": {
@@ -186699,7 +186827,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "HUMBLE, DARRIN",
+      "value": "WHITE, ISAAC D",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -188320,7 +188448,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "CHAFFIN, JUSTIN",
+      "value": "TILLEMANS, KENDAL",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -195899,7 +196027,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "PERAKES, DANIEL PAUL",
+      "value": "LAUREANO, ALEX",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -198670,7 +198798,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "registration match",
+          "date": "2026-01-12",
+          "eventType": "Accident",
+          "city": "Anchorage",
+          "state": "AK",
+          "highestInjury": "none",
+          "ntsbNumber": "ANC26LA009",
+          "url": "https://my.ntsb.gov/report?ev_id=20260112202287",
+          "aircraft": [
+            {
+              "registration": "N669CW",
+              "make": "PIPER",
+              "model": "PA-31-310"
+            }
+          ],
+          "sourceOperator": "",
+          "sourceDesignators": [],
+          "farPart": "091"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 3
@@ -200260,7 +200409,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2001-05-22",
+      "value": "2001-05-21",
       "source": "air-operator"
     },
     "address": {
@@ -200635,13 +200784,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "44",
+        "picCaptains": "58",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "14",
         "repairmen": "0",
-        "totalEmployees": "172"
+        "totalEmployees": "183"
       },
       "source": "air-operator"
     },
@@ -204803,7 +204952,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "8208 S. INTERPORT BLVD.",
+      "value": "7755 S. PEORIA ST. SUITE 5B",
       "source": "air-operator"
     },
     "city": {
@@ -204854,7 +205003,7 @@
     ],
     "conflicts": [],
     "phone": {
-      "value": "8446794300",
+      "value": "8016800508",
       "source": "air-operator"
     },
     "country": {
@@ -208864,7 +209013,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "ROUSSEAU, CHASE A.",
+      "value": "ROUSSEAU, CHASE A",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -213128,6 +213277,26 @@
     },
     "safety": {
       "ntsb": [
+        {
+          "match": "registration match",
+          "date": "2026-11-29",
+          "eventType": "Accident",
+          "city": "Bethel",
+          "state": "AK",
+          "highestInjury": "fatal",
+          "ntsbNumber": "ANC27FA006",
+          "url": "https://my.ntsb.gov/report?ev_id=20261129204240",
+          "aircraft": [
+            {
+              "registration": "N73789",
+              "make": "CESSNA",
+              "model": "T207A"
+            }
+          ],
+          "sourceOperator": "RYAN AIR INC",
+          "sourceDesignators": [],
+          "farPart": "135"
+        },
         {
           "match": "name match - verify",
           "date": "2012-05-03",
@@ -218310,7 +218479,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2015-11-24",
+      "value": "2015-11-23",
       "source": "air-operator"
     },
     "address": {
@@ -220587,7 +220756,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2003-10-07",
+      "value": "2003-10-06",
       "source": "air-operator"
     },
     "address": {
@@ -220768,7 +220937,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "HEAD, CORY",
+      "value": "HEAD, COREY D.",
       "source": "air-operator"
     },
     "chiefPilot": {
@@ -221250,7 +221419,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2017-06-26",
+      "value": "2017-06-25",
       "source": "air-operator"
     },
     "address": {
@@ -225387,7 +225556,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2007-10-04",
+      "value": "2007-10-03",
       "source": "air-operator"
     },
     "address": {
@@ -231305,7 +231474,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "SANTOS, JORDAN A.",
+      "value": "OPEN, POSITION",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -242060,7 +242229,7 @@
       "source": "part135-list"
     },
     "airOperatorName": {
-      "value": "THRIVE AVIATION",
+      "value": "CORPORATE FLIGHT INTERNATIONAL LLC",
       "source": "air-operator"
     },
     "designator": {
@@ -242293,7 +242462,14 @@
         "source": "part135-list"
       }
     ],
-    "conflicts": [],
+    "conflicts": [
+      {
+        "field": "legalName",
+        "designator": "KBAA",
+        "part135List": "Thrive Aviation",
+        "airOperator": "CORPORATE FLIGHT INTERNATIONAL LLC"
+      }
+    ],
     "ceo": {
       "value": "EDENFIELD, CURTIS",
       "source": "air-operator"
@@ -245142,7 +245318,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1996-02-15",
+      "value": "1996-02-14",
       "source": "air-operator"
     },
     "address": {
@@ -245423,19 +245599,19 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "4011 FIFTH STREET, SUITE 605",
+      "value": "3501 HANGAR DRIVE",
       "source": "air-operator"
     },
     "city": {
-      "value": "KISSIMMEE",
+      "value": "VANDALIA",
       "source": "air-operator"
     },
     "state": {
-      "value": "FL",
+      "value": "OH",
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "34741",
+      "value": "45377",
       "source": "air-operator"
     },
     "fsdo": {
@@ -245501,6 +245677,10 @@
       }
     ],
     "conflicts": [],
+    "phone": {
+      "value": "8888237630",
+      "source": "air-operator"
+    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -247754,6 +247934,14 @@
       "value": "RUST, COREY",
       "source": "air-operator"
     },
+    "chiefPilot": {
+      "value": "HOWELL, WILLIAM J",
+      "source": "air-operator"
+    },
+    "directorOfOperations": {
+      "value": "HOWELL, WILLIAM J",
+      "source": "air-operator"
+    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -248428,6 +248616,10 @@
     "conflicts": [],
     "ceo": {
       "value": "CERAVOLO, ROBERT DAVID",
+      "source": "air-operator"
+    },
+    "chiefPilot": {
+      "value": "DUNLOP, MARCUS D",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -249453,7 +249645,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2012-06-04",
+      "value": "2012-06-03",
       "source": "air-operator"
     },
     "address": {
@@ -257632,11 +257824,11 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "398C SOUTH RAMONA ROAD",
+      "value": "6054 LINCOLN HIGHWAY",
       "source": "air-operator"
     },
     "city": {
-      "value": "LEBANON",
+      "value": "THOMASVILLE",
       "source": "air-operator"
     },
     "state": {
@@ -257644,7 +257836,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "17042",
+      "value": "17364",
       "source": "air-operator"
     },
     "fsdo": {
