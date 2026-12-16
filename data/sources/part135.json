@@ -9,8 +9,8 @@
     "Serial No."
   ],
   "unmappedColumns": [],
-  "operatorCount": 1794,
-  "aircraftCount": 11510,
+  "operatorCount": 1795,
+  "aircraftCount": 11519,
   "operators": [
     {
       "designator": "10FA",
@@ -215,12 +215,6 @@
         "EA13"
       ],
       "aircraft": [
-        {
-          "registration": "N9642F",
-          "model": "CE-208-208",
-          "serial": "20800110",
-          "cfr": "135"
-        },
         {
           "registration": "N1258B",
           "model": "CE-208-B",
@@ -848,12 +842,6 @@
           "registration": "N305GP",
           "model": "GIV-X",
           "serial": "4106",
-          "cfr": "135"
-        },
-        {
-          "registration": "N145JS",
-          "model": "RA-390-390",
-          "serial": "RB-119",
           "cfr": "135"
         }
       ]
@@ -3759,6 +3747,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N1607L",
+          "model": "CIRRUS-SF50",
+          "serial": "0456",
+          "cfr": "135"
+        },
+        {
           "registration": "N167LR",
           "model": "CIRRUS-SF50",
           "serial": "0667",
@@ -4402,12 +4396,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N34SJ",
-          "model": "CE-525B-525B",
-          "serial": "525B-0197",
-          "cfr": "135"
-        },
-        {
           "registration": "N377PL",
           "model": "CE-525B-525B",
           "serial": "525B-0312",
@@ -4441,12 +4429,6 @@
           "registration": "N60NF",
           "model": "EMB-505-505",
           "serial": "50500381",
-          "cfr": "135"
-        },
-        {
-          "registration": "N66M",
-          "model": "EMB-505-505",
-          "serial": "50500412",
           "cfr": "135"
         },
         {
@@ -9340,12 +9322,6 @@
           "model": "PC-12-47E",
           "serial": "2267",
           "cfr": "135"
-        },
-        {
-          "registration": "N254PV",
-          "model": "PC-24",
-          "serial": "316",
-          "cfr": "135"
         }
       ]
     },
@@ -11045,12 +11021,6 @@
       ],
       "aircraft": [
         {
-          "registration": "N228MH",
-          "model": "CE-501-551",
-          "serial": "551-0050",
-          "cfr": "135"
-        },
-        {
           "registration": "N600TB",
           "model": "CE-550-550",
           "serial": "550-0154",
@@ -11595,18 +11565,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N222BD",
-          "model": "CE-750-750",
-          "serial": "750-0112",
-          "cfr": "135"
-        },
-        {
-          "registration": "N26BH",
-          "model": "CE-750-750",
-          "serial": "750-0136",
-          "cfr": "135"
-        },
-        {
           "registration": "N348CF",
           "model": "CE-750-750",
           "serial": "750-0160",
@@ -11616,18 +11574,6 @@
           "registration": "N474ME",
           "model": "CE-750-750",
           "serial": "750-0155",
-          "cfr": "135"
-        },
-        {
-          "registration": "N610WU",
-          "model": "CE-750-750",
-          "serial": "750--0054",
-          "cfr": "135"
-        },
-        {
-          "registration": "N612EM",
-          "model": "CE-750-750",
-          "serial": "750-0100",
           "cfr": "135"
         },
         {
@@ -11658,12 +11604,6 @@
           "registration": "N707VV",
           "model": "G-IV",
           "serial": "1342",
-          "cfr": "135"
-        },
-        {
-          "registration": "N800BH",
-          "model": "G-IV",
-          "serial": "1407",
           "cfr": "135"
         },
         {
@@ -11716,9 +11656,9 @@
       ],
       "aircraft": [
         {
-          "registration": "PENDING",
+          "registration": "N646RB",
           "model": "SR-22T",
-          "serial": "Pending",
+          "serial": "11398",
           "cfr": "135"
         }
       ]
@@ -14166,7 +14106,7 @@
           "cfr": "135"
         },
         {
-          "registration": "N332DX",
+          "registration": "N60KG",
           "model": "GVII-G600",
           "serial": "73037",
           "cfr": "135"
@@ -15078,6 +15018,12 @@
           "model": "AS-350-B3",
           "serial": "3797",
           "cfr": "135"
+        },
+        {
+          "registration": "N142JB",
+          "model": "DHC-3-3",
+          "serial": "74",
+          "cfr": "135"
         }
       ]
     },
@@ -15211,6 +15157,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N168DB",
+          "model": "BD-100-1A10",
+          "serial": "20211",
+          "cfr": "135"
+        },
+        {
           "registration": "N186DB",
           "model": "BD-100-1A10",
           "serial": "20342",
@@ -15289,12 +15241,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N541FX",
-          "model": "BD-100-1A10",
-          "serial": "20211",
-          "cfr": "135"
-        },
-        {
           "registration": "N542FX",
           "model": "BD-100-1A10",
           "serial": "20217",
@@ -15322,6 +15268,12 @@
           "registration": "N90FX",
           "model": "BD-700-1A10",
           "serial": "9017",
+          "cfr": "135"
+        },
+        {
+          "registration": "N988GG",
+          "model": "BD-700-1A10",
+          "serial": "9009",
           "cfr": "135"
         },
         {
@@ -18989,6 +18941,12 @@
           "model": "CE-525-525A",
           "serial": "525A-0174",
           "cfr": "135"
+        },
+        {
+          "registration": "N34SJ",
+          "model": "CE-525B-525B",
+          "serial": "525B-0197",
+          "cfr": "135"
         }
       ]
     },
@@ -21006,15 +20964,21 @@
           "cfr": "135"
         },
         {
+          "registration": "N313BK",
+          "model": "BD-700-1A10",
+          "serial": "9108",
+          "cfr": "135"
+        },
+        {
           "registration": "N678MM",
           "model": "BE-200-B200",
           "serial": "BB-908",
           "cfr": "135"
         },
         {
-          "registration": "N530TM",
-          "model": "BE-400-A",
-          "serial": "RK289",
+          "registration": "N930DS",
+          "model": "BE-300-300",
+          "serial": "FL-252",
           "cfr": "135"
         },
         {
@@ -21048,15 +21012,15 @@
           "cfr": "135"
         },
         {
-          "registration": "N158SK",
-          "model": "CE-560-560XLS",
-          "serial": "560XL-6267",
-          "cfr": "135"
-        },
-        {
           "registration": "N529LL",
           "model": "CE-560-560XLS",
           "serial": "560XL-5557",
+          "cfr": "135"
+        },
+        {
+          "registration": "N723JG",
+          "model": "CE-560-560XLS+",
+          "serial": "560XL-6069",
           "cfr": "135"
         },
         {
@@ -21078,15 +21042,15 @@
           "cfr": "135"
         },
         {
-          "registration": "N978X",
+          "registration": "N979DR",
           "model": "DASSAULT-FALCON-2000EX",
           "serial": "008",
           "cfr": "135"
         },
         {
-          "registration": "N178PT",
-          "model": "GA-IV-IV",
-          "serial": "1204",
+          "registration": "N588KD",
+          "model": "EMB-545",
+          "serial": "55010014",
           "cfr": "135"
         },
         {
@@ -21105,12 +21069,6 @@
           "registration": "N488B",
           "model": "HS-125-400A",
           "serial": "RK-427",
-          "cfr": "135"
-        },
-        {
-          "registration": "N979DR",
-          "model": "LR-45-45",
-          "serial": "158",
           "cfr": "135"
         },
         {
@@ -21167,6 +21125,12 @@
           "registration": "N750EA",
           "model": "CE-750-750",
           "serial": "750-0188",
+          "cfr": "135"
+        },
+        {
+          "registration": "N977AF",
+          "model": "CE-750-750",
+          "serial": "0125",
           "cfr": "135"
         },
         {
@@ -21237,7 +21201,7 @@
         },
         {
           "registration": "N808MC",
-          "model": "HS-125-850XP",
+          "model": "HAWKER-800XP-800XP",
           "serial": "258614",
           "cfr": "135"
         },
@@ -21498,12 +21462,6 @@
           "registration": "N378SF",
           "model": "BE-200-200",
           "serial": "BB-378",
-          "cfr": "135"
-        },
-        {
-          "registration": "N928K",
-          "model": "BE-200-200",
-          "serial": "BB-1608",
           "cfr": "135"
         },
         {
@@ -22109,12 +22067,6 @@
           "registration": "N772MC",
           "model": "GVII-G500",
           "serial": "72145",
-          "cfr": "135"
-        },
-        {
-          "registration": "N93EW",
-          "model": "LR-60-60",
-          "serial": "402",
           "cfr": "135"
         }
       ]
@@ -22927,6 +22879,12 @@
           "registration": "N426NS",
           "model": "CE-525B-525B",
           "serial": "525B-0457",
+          "cfr": "135"
+        },
+        {
+          "registration": "N44SH",
+          "model": "CE-680-680",
+          "serial": "680-0023",
           "cfr": "135"
         },
         {
@@ -24739,7 +24697,7 @@
         "135"
       ],
       "chdos": [
-        "EA39"
+        "SO63"
       ],
       "aircraft": [
         {
@@ -27395,6 +27353,12 @@
           "model": "PA-46-350P",
           "serial": "4636676",
           "cfr": "135"
+        },
+        {
+          "registration": "N335WH",
+          "model": "PC-12-45",
+          "serial": "335",
+          "cfr": "135"
         }
       ]
     },
@@ -27652,6 +27616,18 @@
           "registration": "N71TG",
           "model": "E1000",
           "serial": "K025",
+          "cfr": "135"
+        },
+        {
+          "registration": "N801TN",
+          "model": "E1000",
+          "serial": "K139",
+          "cfr": "135"
+        },
+        {
+          "registration": "N995AX",
+          "model": "E1000",
+          "serial": "K095",
           "cfr": "135"
         },
         {
@@ -28871,9 +28847,9 @@
       ],
       "aircraft": [
         {
-          "registration": "N509RP",
-          "model": "CE-500-S550",
-          "serial": "S550-030",
+          "registration": "N391DT",
+          "model": "CE-550-550",
+          "serial": "550-620",
           "cfr": "135"
         }
       ]
@@ -30043,12 +30019,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N470QS",
-          "model": "G-IV-450",
-          "serial": "4084",
-          "cfr": "135"
-        },
-        {
           "registration": "N479SC",
           "model": "G-IV-450",
           "serial": "4057",
@@ -30187,12 +30157,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N21EH",
-          "model": "G-V-SP",
-          "serial": "5141",
-          "cfr": "135"
-        },
-        {
           "registration": "N239MJ",
           "model": "G-V-SP",
           "serial": "5095",
@@ -30232,6 +30196,12 @@
           "registration": "N561SK",
           "model": "G-V-SP",
           "serial": "5529",
+          "cfr": "135"
+        },
+        {
+          "registration": "N57BK",
+          "model": "G-V-SP",
+          "serial": "5141",
           "cfr": "135"
         },
         {
@@ -31390,21 +31360,27 @@
       ],
       "aircraft": [
         {
+          "registration": "N843RB",
+          "model": "CE-208-B",
+          "serial": "208B5173",
+          "cfr": "135"
+        },
+        {
           "registration": "N22RA",
           "model": "CIRRUS-SF50",
-          "serial": "270",
+          "serial": "0270",
           "cfr": "135"
         },
         {
           "registration": "N255M",
           "model": "CIRRUS-SF50",
-          "serial": "219",
+          "serial": "0219",
           "cfr": "135"
         },
         {
           "registration": "N418RS",
           "model": "CIRRUS-SF50",
-          "serial": "64",
+          "serial": "0064",
           "cfr": "135"
         },
         {
@@ -31417,12 +31393,6 @@
           "registration": "N1681T",
           "model": "SR-22",
           "serial": "4081",
-          "cfr": "135"
-        },
-        {
-          "registration": "N253JS",
-          "model": "SR-22",
-          "serial": "4566",
           "cfr": "135"
         },
         {
@@ -31453,12 +31423,6 @@
           "registration": "N864X",
           "model": "SR-22T",
           "serial": "10523",
-          "cfr": "135"
-        },
-        {
-          "registration": "N928LT",
-          "model": "SR-22T",
-          "serial": "8879",
           "cfr": "135"
         }
       ]
@@ -33950,12 +33914,6 @@
           "registration": "N589QS",
           "model": "CE-560-560XLS",
           "serial": "560-5810",
-          "cfr": "135"
-        },
-        {
-          "registration": "N590QS",
-          "model": "CE-560-560XLS",
-          "serial": "560-5738",
           "cfr": "135"
         },
         {
@@ -37549,7 +37507,7 @@
           "cfr": "135"
         },
         {
-          "registration": "N300ZZ",
+          "registration": "N310AS",
           "model": "EMB-505-505",
           "serial": "50500663",
           "cfr": "135"
@@ -37852,27 +37810,21 @@
           "cfr": "135"
         },
         {
-          "registration": "N468JJ",
-          "model": "G-200",
-          "serial": "123",
-          "cfr": "135"
-        },
-        {
           "registration": "N924JE",
           "model": "GVII-G500",
           "serial": "72024",
           "cfr": "135"
         },
         {
-          "registration": "N63YM",
-          "model": "HAWKER-800XP-800XP",
-          "serial": "258636",
+          "registration": "N526EM",
+          "model": "G-V-SP",
+          "serial": "5537",
           "cfr": "135"
         },
         {
-          "registration": "N359BC",
-          "model": "HAWKER-850XP",
-          "serial": "258812",
+          "registration": "N63YM",
+          "model": "HAWKER-800XP-800XP",
+          "serial": "258636",
           "cfr": "135"
         },
         {
@@ -40332,9 +40284,9 @@
       ],
       "aircraft": [
         {
-          "registration": "N726HA",
-          "model": "CE-500-550",
-          "serial": "550-206",
+          "registration": "N127ZA",
+          "model": "CE-550-B",
+          "serial": "550-1032",
           "cfr": "135"
         }
       ]
@@ -47345,6 +47297,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N650MT",
+          "model": "GA-VI-VI",
+          "serial": "6030",
+          "cfr": "135"
+        },
+        {
           "registration": "N650NR",
           "model": "GA-VI-VI",
           "serial": "6019",
@@ -47618,12 +47576,6 @@
           "registration": "N695GK",
           "model": "GA-695-A",
           "serial": "96032",
-          "cfr": "135"
-        },
-        {
-          "registration": "N520GK",
-          "model": "MD-500-N",
-          "serial": "LN097",
           "cfr": "135"
         }
       ]
@@ -49867,6 +49819,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N725MH",
+          "model": "MBB-BK117-C2",
+          "serial": "9283",
+          "cfr": "135"
+        },
+        {
           "registration": "N770WS",
           "model": "MBB-BK117-C2",
           "serial": "9607",
@@ -49948,12 +49906,6 @@
           "registration": "N925EC",
           "model": "MBB-BK117-C2",
           "serial": "9882",
-          "cfr": "135"
-        },
-        {
-          "registration": "N957MF",
-          "model": "MBB-BK117-C2",
-          "serial": "9283",
           "cfr": "135"
         },
         {
@@ -54921,12 +54873,6 @@
       ],
       "aircraft": [
         {
-          "registration": "N76YT",
-          "model": "CE-525-525",
-          "serial": "525-0687",
-          "cfr": "135"
-        },
-        {
           "registration": "N987GG",
           "model": "CL-600-2B16",
           "serial": "5737",
@@ -56234,6 +56180,18 @@
           "cfr": "135"
         },
         {
+          "registration": "N285FX",
+          "model": "EMB-545",
+          "serial": "55010220",
+          "cfr": "135"
+        },
+        {
+          "registration": "N286FX",
+          "model": "EMB-545",
+          "serial": "55010222",
+          "cfr": "135"
+        },
+        {
           "registration": "N316FX",
           "model": "EMB-545",
           "serial": "55010154",
@@ -56777,6 +56735,12 @@
           "registration": "N624FX",
           "model": "EMB-550",
           "serial": "55020280",
+          "cfr": "135"
+        },
+        {
+          "registration": "N625FX",
+          "model": "EMB-550",
+          "serial": "55020284",
           "cfr": "135"
         },
         {
@@ -57379,6 +57343,18 @@
           "cfr": "135"
         },
         {
+          "registration": "N706AF",
+          "model": "CE-550-550",
+          "serial": "550-1012",
+          "cfr": "135"
+        },
+        {
+          "registration": "N16BG",
+          "model": "CE-560-560XL",
+          "serial": "560-5300",
+          "cfr": "135"
+        },
+        {
           "registration": "N2022K",
           "model": "CE-560-560XL",
           "serial": "560-5260",
@@ -57406,6 +57382,12 @@
           "registration": "N824PM",
           "model": "CE-560-560XLS",
           "serial": "560-5535",
+          "cfr": "135"
+        },
+        {
+          "registration": "N689CM",
+          "model": "CE-680A",
+          "serial": "680A-0089",
           "cfr": "135"
         },
         {
@@ -59956,12 +59938,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N448CJ",
-          "model": "CE-525-525C",
-          "serial": "525C0163",
-          "cfr": "135"
-        },
-        {
           "registration": "N1625",
           "model": "G-IV",
           "serial": "1358",
@@ -60142,6 +60118,12 @@
           "registration": "N624GJ",
           "model": "G-IV",
           "serial": "1267",
+          "cfr": "135"
+        },
+        {
+          "registration": "N544PS",
+          "model": "HS-125-800XP",
+          "serial": "258491",
           "cfr": "135"
         }
       ]
@@ -60580,7 +60562,7 @@
     },
     {
       "designator": "KBAA",
-      "name": "Thrive Aviation",
+      "name": "Corporate Flight International LLC",
       "nameVariants": [],
       "cfrs": [
         "135"
@@ -62359,6 +62341,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N1HS",
+          "model": "CE-750-750",
+          "serial": "750-0275",
+          "cfr": "135"
+        },
+        {
           "registration": "N750NG",
           "model": "CE-750-750",
           "serial": "750-0200",
@@ -62963,12 +62951,6 @@
           "registration": "N551MM",
           "model": "G-500",
           "serial": "72184",
-          "cfr": "135"
-        },
-        {
-          "registration": "N2461H",
-          "model": "G-IV-X",
-          "serial": "4088",
           "cfr": "135"
         },
         {
@@ -63595,12 +63577,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N331BR",
-          "model": "CE-560-560",
-          "serial": "560-0530",
-          "cfr": "135"
-        },
-        {
           "registration": "N480RL",
           "model": "CE-560-560",
           "serial": "560-109",
@@ -64133,12 +64109,6 @@
           "registration": "N407UT",
           "model": "BHT-407-407",
           "serial": "53036",
-          "cfr": "135"
-        },
-        {
-          "registration": "N408UT",
-          "model": "BHT-407-407",
-          "serial": "53808",
           "cfr": "135"
         },
         {
@@ -66331,6 +66301,25 @@
       ]
     },
     {
+      "designator": "MOIA",
+      "name": "MODERN AIR. INCORPORATED.",
+      "nameVariants": [],
+      "cfrs": [
+        "135"
+      ],
+      "chdos": [
+        "SW09"
+      ],
+      "aircraft": [
+        {
+          "registration": "N741KF",
+          "model": "SR-22T",
+          "serial": "1169",
+          "cfr": "135"
+        }
+      ]
+    },
+    {
       "designator": "MOMA",
       "name": "MORCOM AVIATION SERVICES, INC",
       "nameVariants": [],
@@ -66428,6 +66417,42 @@
       ],
       "aircraft": [
         {
+          "registration": "FA3A4RTXWR",
+          "model": "3.8.3",
+          "serial": "2218C038301022400",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3A4RXRYK",
+          "model": "3.8.3",
+          "serial": "2218C038301022500",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3A4T7K9Y",
+          "model": "3.8.3",
+          "serial": "2218C038301023200",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3A4TH3K9",
+          "model": "3.8.3",
+          "serial": "2218C038301026100",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3A4TTFX7",
+          "model": "3.8.3",
+          "serial": "2218C038301027600",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3A4W4YAH",
+          "model": "3.8.3",
+          "serial": "2218C038301027900",
+          "cfr": "135"
+        },
+        {
           "registration": "FA3NEKE9C3",
           "model": "3.8.3",
           "serial": "2218C038301019600",
@@ -66458,9 +66483,33 @@
           "cfr": "135"
         },
         {
+          "registration": "FA3NEL3739",
+          "model": "3.8.3",
+          "serial": "2218C038301023000",
+          "cfr": "135"
+        },
+        {
           "registration": "FA3NEL4Y73",
           "model": "3.8.3",
           "serial": "2218C038301023300",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3NEL9TAR",
+          "model": "3.8.3",
+          "serial": "2218C038301023400",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3NELCNEK",
+          "model": "3.8.3",
+          "serial": "2218C038301023500",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3NELKELX",
+          "model": "3.8.3",
+          "serial": "2218C038301023700",
           "cfr": "135"
         },
         {
@@ -66473,6 +66522,12 @@
           "registration": "FA3NELRWW9",
           "model": "3.8.3",
           "serial": "2218C038301024000",
+          "cfr": "135"
+        },
+        {
+          "registration": "FA3NELWPYX",
+          "model": "3.8.3",
+          "serial": "2218C038301024100",
           "cfr": "135"
         },
         {
@@ -66509,12 +66564,6 @@
           "registration": "FA3NEMNKTT",
           "model": "3.8.3",
           "serial": "2218C038301025500",
-          "cfr": "135"
-        },
-        {
-          "registration": "N525E",
-          "model": "CE-525-525",
-          "serial": "525-0853",
           "cfr": "135"
         },
         {
@@ -67926,6 +67975,12 @@
           "registration": "N230AS",
           "model": "PA-31-325",
           "serial": "31-8012062",
+          "cfr": "135"
+        },
+        {
+          "registration": "N70FL",
+          "model": "PA-31-350",
+          "serial": "31-7952030",
           "cfr": "135"
         }
       ]
@@ -69748,6 +69803,12 @@
           "registration": "N64LM",
           "model": "BE-58-58",
           "serial": "TH-1749",
+          "cfr": "135"
+        },
+        {
+          "registration": "N354PS",
+          "model": "EMB-505-505",
+          "serial": "50500967",
           "cfr": "135"
         },
         {
@@ -73887,6 +73948,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N99AM",
+          "model": "BHT-407-407",
+          "serial": "56494",
+          "cfr": "135"
+        },
+        {
           "registration": "N99YJ",
           "model": "BHT-407-407",
           "serial": "54738",
@@ -74733,18 +74800,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N908AC",
-          "model": "ECD-EC135-T2",
-          "serial": "0412",
-          "cfr": "135"
-        },
-        {
-          "registration": "N912EF",
-          "model": "ECD-EC135-T2",
-          "serial": "0421",
-          "cfr": "135"
-        },
-        {
           "registration": "N914TH",
           "model": "ECD-EC135-T2",
           "serial": "0440",
@@ -74823,9 +74878,21 @@
           "cfr": "135"
         },
         {
+          "registration": "N908AC",
+          "model": "ECD-EC135-T2+",
+          "serial": "0412",
+          "cfr": "135"
+        },
+        {
           "registration": "N911UG",
           "model": "ECD-EC135-T2+",
           "serial": "0416",
+          "cfr": "135"
+        },
+        {
+          "registration": "N912EF",
+          "model": "ECD-EC135-T2+",
+          "serial": "0421",
           "cfr": "135"
         },
         {
@@ -79185,12 +79252,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N327CT",
-          "model": "CE-207-A",
-          "serial": "20700535",
-          "cfr": "135"
-        },
-        {
           "registration": "N5277J",
           "model": "CE-207-A",
           "serial": "20700772",
@@ -79266,18 +79327,6 @@
           "registration": "N907TR",
           "model": "DHC-2-MKI",
           "serial": "1476",
-          "cfr": "135"
-        },
-        {
-          "registration": "N16SC",
-          "model": "PA-31-31",
-          "serial": "31-639",
-          "cfr": "135"
-        },
-        {
-          "registration": "N4112D",
-          "model": "PA-31-350/T1020",
-          "serial": "31-8353004",
           "cfr": "135"
         },
         {
@@ -81578,6 +81627,12 @@
           "cfr": "135"
         },
         {
+          "registration": "N361VJ",
+          "model": "BD-100-1A10",
+          "serial": "21146",
+          "cfr": "135"
+        },
+        {
           "registration": "N362JE",
           "model": "BD-100-1A10",
           "serial": "20249",
@@ -83109,6 +83164,12 @@
           "registration": "N180NG",
           "model": "PC-12-47E",
           "serial": "1800",
+          "cfr": "135"
+        },
+        {
+          "registration": "N401LX",
+          "model": "PC-12-47E",
+          "serial": "1254",
           "cfr": "135"
         },
         {
@@ -85460,12 +85521,6 @@
           "cfr": "135"
         },
         {
-          "registration": "N217PT",
-          "model": "DASSAULT-FALCON-50",
-          "serial": "163",
-          "cfr": "135"
-        },
-        {
           "registration": "N550JP",
           "model": "DASSAULT-FALCON-50",
           "serial": "240",
@@ -85497,7 +85552,7 @@
         },
         {
           "registration": "N285XP",
-          "model": "HS-125-850XP",
+          "model": "HS-125-800XP",
           "serial": "258285",
           "cfr": "135"
         },
@@ -85879,6 +85934,12 @@
       ],
       "aircraft": [
         {
+          "registration": "N911KD",
+          "model": "Kodiak-100-100",
+          "serial": "100",
+          "cfr": "135"
+        },
+        {
           "registration": "N911KQ",
           "model": "Kodiak-100-100",
           "serial": "9",
@@ -85894,6 +85955,12 @@
           "registration": "N40LJ",
           "model": "LR-31-A",
           "serial": "153",
+          "cfr": "135"
+        },
+        {
+          "registration": "N45LJ",
+          "model": "LR-31-A",
+          "serial": "150",
           "cfr": "135"
         },
         {
@@ -86396,6 +86463,12 @@
         "SO15"
       ],
       "aircraft": [
+        {
+          "registration": "N427RR",
+          "model": "CE-650-650",
+          "serial": "650-0178",
+          "cfr": "135"
+        },
         {
           "registration": "N77HF",
           "model": "CE-650-650",
@@ -88712,6 +88785,12 @@
           "model": "BELL-206-L4",
           "serial": "52251",
           "cfr": "135"
+        },
+        {
+          "registration": "N515",
+          "model": "BHT-212-212",
+          "serial": "30759",
+          "cfr": "135"
         }
       ]
     },
@@ -89501,7 +89580,7 @@
     },
     {
       "designator": "YAXA",
-      "name": "Air Excursions, LLC",
+      "name": "Seaport Airlines, LLC",
       "nameVariants": [],
       "cfrs": [
         "135"
@@ -90148,12 +90227,6 @@
           "registration": "N858CV",
           "model": "CL-600-2B16 (CL-604)",
           "serial": "5772",
-          "cfr": "135"
-        },
-        {
-          "registration": "N86NP",
-          "model": "CL-600-2B16 (CL-604)",
-          "serial": "5874",
           "cfr": "135"
         },
         {
@@ -90970,12 +91043,6 @@
           "registration": "N70VM",
           "model": "CE-525B",
           "serial": "525B-0526",
-          "cfr": "135"
-        },
-        {
-          "registration": "N469DN",
-          "model": "CE-560-ULTRA",
-          "serial": "560-0469",
           "cfr": "135"
         },
         {
@@ -92361,14 +92428,14 @@
   ],
   "sourcePage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "fileUrl": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-  "fileDate": "2026-12-07",
-  "lastModified": "Mon, 07 Dec 2026 19:35:24 GMT",
+  "fileDate": "2026-12-15",
+  "lastModified": "Tue, 15 Dec 2026 14:24:30 GMT",
   "fingerprint": {
     "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-    "lastModified": "Mon, 07 Dec 2026 19:35:24 GMT",
-    "contentLength": "548744",
-    "etag": ""
+    "lastModified": "Tue, 15 Dec 2026 14:24:30 GMT",
+    "contentLength": "552692",
+    "etag": "\"626ccb2b0916b3bdcb2543f04f0196511b08b002939910bca53baa2e5d9a33ef\""
   },
-  "contentHash": "ad01ee1a49df1e57ea3c56d9c3da66cf5c39f8222de237740140518bda675da5",
-  "byteLength": 548744
+  "contentHash": "0ededc60b4207b8ab2dd4a722c0d56e8396b203cf7fc04f2fa3474d80d705df3",
+  "byteLength": 552692
 }
