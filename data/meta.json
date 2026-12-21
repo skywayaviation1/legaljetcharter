@@ -1,24 +1,24 @@
 {
-  "lastChecked": "2026-12-20T17:21:29Z",
+  "lastChecked": "2026-12-21T21:06:14Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
-  "operatorCount": 1824,
-  "aircraftCount": 11519,
+  "operatorCount": 1825,
+  "aircraftCount": 11518,
   "part135": {
     "sourcePage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
     "fileUrl": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-    "fileDate": "2026-12-15",
-    "lastModified": "Tue, 15 Dec 2026 14:24:30 GMT",
-    "contentHash": "0ededc60b4207b8ab2dd4a722c0d56e8396b203cf7fc04f2fa3474d80d705df3",
-    "byteLength": 552692,
+    "fileDate": "2026-12-21",
+    "lastModified": "Mon, 21 Dec 2026 18:24:44 GMT",
+    "contentHash": "fd99bc6d64a43b8d5e52664349f7072c71d1419c9d547bb861c9a1a73cab9e3b",
+    "byteLength": 552183,
     "fingerprint": {
       "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-      "lastModified": "Tue, 15 Dec 2026 14:24:30 GMT",
-      "contentLength": "552692",
-      "etag": "\"626ccb2b0916b3bdcb2543f04f0196511b08b002939910bca53baa2e5d9a33ef\""
+      "lastModified": "Mon, 21 Dec 2026 18:24:44 GMT",
+      "contentLength": "552183",
+      "etag": "\"b838c1fa8b6074ab7f0f5972929ff220d9a414b088d3cdf2726f79f394922b17\""
     },
     "operatorCount": 1795,
-    "aircraftCount": 11519,
+    "aircraftCount": 11518,
     "columns": [
       "CFR",
       "CHDO",
@@ -33,16 +33,16 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-20T17:22:57Z",
+    "extractedAt": "2026-12-21T21:07:46Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
-    "contentHash": "58063300d267434865d6e80db06e8b6cbe7bb3d566ebf669631856aba6002451",
-    "operatorCount": 1817
+    "contentHash": "c961bfdea2088c3258f96f86e66a1d304d46cb7fdd72cbdcabf77349af328163",
+    "operatorCount": 1818
   },
   "reconciliation": {
     "inBoth": 1788,
     "onlyPart135List": 7,
-    "onlyAirOperator": 29,
+    "onlyAirOperator": 30,
     "conflictCount": 1,
     "conflictFields": {
       "legalName": 1
@@ -83,8 +83,8 @@
       "investigationSource": "https://www.ntsb.gov/investigations/",
       "matchedEvents": 615,
       "certificateMatches": 350,
-      "registrationMatches": 86,
-      "nameMatches": 179,
+      "registrationMatches": 85,
+      "nameMatches": 180,
       "unmatched": 492,
       "ambiguous": 5
     },
@@ -196,5 +196,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "df61e90a00c2a0db4a394a840a74480e0929773f9e197f2b621d8a3ee71126cd"
+  "datasetHash": "85e758974504f3710b7ea7dbdc3746eb5d1f886587f9b117878b23dabe471891"
 }

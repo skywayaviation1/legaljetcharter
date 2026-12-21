@@ -4272,11 +4272,11 @@
   },
   {
     "id": "dsgn:AWDA",
-    "presence": "air-operator",
-    "match": "air-operator-only",
+    "presence": "both",
+    "match": "designator",
     "legalName": {
-      "value": "ADVENTURE AIR LLC",
-      "source": "air-operator"
+      "value": "Adventure Air LLC",
+      "source": "part135-list"
     },
     "airOperatorName": {
       "value": "ADVENTURE AIR LLC",
@@ -4284,7 +4284,7 @@
     },
     "designator": {
       "value": "AWDA",
-      "source": "air-operator"
+      "source": "both"
     },
     "certificateNumber": {
       "value": "AWDA108K",
@@ -4310,13 +4310,33 @@
       "value": "85340",
       "source": "air-operator"
     },
+    "fsdo": {
+      "value": [
+        "NM07"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnList": {
+      "value": [
+        "135"
+      ],
+      "source": "part135-list"
+    },
     "cfrOnSearch": {
       "value": [
         "135"
       ],
       "source": "air-operator"
     },
-    "aircraft": [],
+    "aircraft": [
+      {
+        "registration": "N75ES",
+        "model": "CE-510-510",
+        "serial": "510-0024",
+        "cfr": "135",
+        "source": "part135-list"
+      }
+    ],
     "conflicts": [],
     "ceo": {
       "value": "CHARLES, NICHOLAS",
@@ -4346,7 +4366,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 0
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:GFKA",
@@ -11202,13 +11222,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N742AE",
-        "model": "BHT-407-407",
-        "serial": "56350",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N773AE",
         "model": "BHT-407-407",
         "serial": "56440",
@@ -11804,7 +11817,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 189
+    "aircraftCount": 188
   },
   {
     "id": "dsgn:CSSA",
@@ -12001,7 +12014,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "ALLEN, CHRIS",
+      "value": "ALLEN, CHRIS STARK",
       "source": "air-operator"
     },
     "chiefPilot": {
@@ -12009,7 +12022,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "BETTENCOURT, DAVID",
+      "value": "BETTENCOURT, DAVID ANTHONY",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -12944,7 +12957,7 @@
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "1",
-        "certificatedMechanics": "3",
+        "certificatedMechanics": "2",
         "repairmen": "0",
         "totalEmployees": "20"
       },
@@ -13753,13 +13766,6 @@
         "registration": "N407HC",
         "model": "BHT-407-407",
         "serial": "54911",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N407LN",
-        "model": "BHT-407-407",
-        "serial": "53181",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -14709,6 +14715,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N956AL",
+        "model": "EC135-T3",
+        "serial": "2344",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N102HN",
         "model": "ECD-EC135-P1",
         "serial": "0159",
@@ -15094,13 +15107,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N104VU",
-        "model": "ECD-EC135-T2+",
-        "serial": "0704",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N105VU",
         "model": "ECD-EC135-T2+",
         "serial": "0724",
@@ -15167,6 +15173,13 @@
         "registration": "N877CR",
         "model": "ECD-EC135-T2+",
         "serial": "0625",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N904WC",
+        "model": "ECD-EC135-T2+",
+        "serial": "0704",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -17638,18 +17651,6 @@
       "value": "INCROCCI, KRISTIN LEE",
       "source": "air-operator"
     },
-    "chiefPilot": {
-      "value": "INCROCCI, KRISTIN L",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "INCROCCI, KRISTIN L",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "INCROCCI, KRISTIN L",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -18061,7 +18062,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "DAVIDSON COUNTY EXECUTIVE AIRPORT, 1673 AVIATION WAY, HANGER N",
+      "value": "DAVIDSON COUNTY EXECUTIVE AIRPORT, 1673 AVIATION WAY",
       "source": "air-operator"
     },
     "city": {
@@ -19415,7 +19416,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "HOUSE, DALE E",
+      "value": "BATTERSON, CAYCE",
       "source": "air-operator"
     },
     "country": {
@@ -20323,13 +20324,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N200EL",
-        "model": "G-200",
-        "serial": "092",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N603JR",
         "model": "G-550",
         "serial": "5535",
@@ -20374,7 +20368,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 14
+    "aircraftCount": 13
   },
   {
     "id": "dsgn:L41A",
@@ -21861,6 +21855,13 @@
         "serial": "560-0254",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N644SM",
+        "model": "PC-24",
+        "serial": "MSN-644",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -21884,7 +21885,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:3A1A",
@@ -26525,11 +26526,11 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "PIERCE, ROBERT J",
+      "value": "D’AMICO, SALVATORE",
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "WLUFF, ADAM",
+      "value": "STANDARD, TIMOTHY DANNER",
       "source": "air-operator"
     },
     "country": {
@@ -27936,6 +27937,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N253GL",
+        "model": "BE-1900-D",
+        "serial": "UE-253",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N257GL",
         "model": "BE-1900-D",
         "serial": "UE-257",
@@ -28216,7 +28224,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 63
+    "aircraftCount": 64
   },
   {
     "id": "dsgn:XGKA",
@@ -32045,7 +32053,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2008-04-22",
+      "value": "2008-04-21",
       "source": "air-operator"
     },
     "address": {
@@ -32121,7 +32129,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "2",
+        "picCaptains": "4",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -32478,7 +32486,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2026-01-28",
+      "value": "2026-11-30",
       "source": "air-operator"
     },
     "address": {
@@ -34937,7 +34945,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "ALTIERI, RAYMOND CARMINE",
+      "value": "PIACENTE, STEVEN MICHAEL",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -35156,7 +35164,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "NORRIS, RYAN M.",
+      "value": "WOLTERS, BRANDT",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -35164,7 +35172,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "WATERLAND, ANDREW C.",
+      "value": "NORRIS, RYAN M.",
       "source": "air-operator"
     },
     "country": {
@@ -39949,26 +39957,14 @@
     },
     "aircraft": [
       {
-        "registration": "N721AX",
-        "model": "BHT-412-EP",
-        "serial": "36112",
+        "registration": "N896KK",
+        "model": "BHT-407-407",
+        "serial": "54928",
         "cfr": "135",
         "source": "part135-list"
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "HARLOW, BRETT D",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "HARLOW, BRETT",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "HARLOW, BRETT D",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -39979,9 +39975,9 @@
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "0",
+        "certificatedMechanics": "2",
         "repairmen": "0",
-        "totalEmployees": "1"
+        "totalEmployees": "3"
       },
       "source": "air-operator"
     },
@@ -43662,18 +43658,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "MONTGOMERY, MARK",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "MONTGOMERY, MARK",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "MONTGOMERY, MARK L",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -48489,7 +48473,7 @@
     },
     "fsdo": {
       "value": [
-        "SO19"
+        "GL25"
       ],
       "source": "part135-list"
     },
@@ -49178,13 +49162,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N649P",
-        "model": "PC-12-45",
-        "serial": "649",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N776JT",
         "model": "PC-12-45",
         "serial": "563",
@@ -49312,7 +49289,7 @@
         }
       ]
     },
-    "aircraftCount": 12
+    "aircraftCount": 11
   },
   {
     "id": "dsgn:BRNA",
@@ -50996,13 +50973,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N290BG",
-        "model": "SK-92-A",
-        "serial": "920219",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N293BG",
         "model": "SK-92-A",
         "serial": "920221",
@@ -51112,7 +51082,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 62
+    "aircraftCount": 61
   },
   {
     "id": "dsgn:HKGA",
@@ -51916,13 +51886,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "5",
+        "picCaptains": "6",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "5"
+        "totalEmployees": "11"
       },
       "source": "air-operator"
     },
@@ -52431,13 +52401,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N302CJ",
-        "model": "CE-525-525A",
-        "serial": "525A-0302",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N586FD",
         "model": "CE-525-525A",
         "serial": "525A-0324",
@@ -52498,7 +52461,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 8
+    "aircraftCount": 7
   },
   {
     "id": "dsgn:P6KC",
@@ -56360,13 +56323,6 @@
     },
     "aircraft": [
       {
-        "registration": "N282ZZ",
-        "model": "EC135-T3",
-        "serial": "21012",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N145CC",
         "model": "MBB-BK117-D3",
         "serial": "21372",
@@ -56411,7 +56367,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:54NA",
@@ -57823,7 +57779,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "DIAZ, JHONNY",
+      "value": "MOLNAR, RUDOLF",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -61094,22 +61050,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "BASS, MICHAEL",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "MCNEILL, ZACKARY JAMES LOREN",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "BASS, MICHAEL",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "LEWIS JR., NELSON L.",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -61356,7 +61296,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1997-12-08",
+      "value": "1997-12-07",
       "source": "air-operator"
     },
     "address": {
@@ -62334,11 +62274,11 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "TERFHER, MICHAEL",
+      "value": "TERFEHR, MICHAEL",
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "TERFEHR, MICHAEL",
+      "value": "MITCHELL, DAVID WENDELL",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -63835,6 +63775,13 @@
         "serial": "73063",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N322BT",
+        "model": "LR-45-45",
+        "serial": "45-363",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -63874,7 +63821,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 15
+    "aircraftCount": 16
   },
   {
     "id": "dsgn:RTEA",
@@ -64455,64 +64402,7 @@
       ],
       "source": "air-operator"
     },
-    "aircraft": [
-      {
-        "registration": "N904KS",
-        "model": "C90-GTi",
-        "serial": "LJ-1997",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N90HG",
-        "model": "C90-GTi",
-        "serial": "LJ-2099",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N241H",
-        "model": "PC-12-45",
-        "serial": "210",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N253PC",
-        "model": "PC-12-45",
-        "serial": "253",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N775CC",
-        "model": "PC-12-47",
-        "serial": "792",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N868PE",
-        "model": "PC-12-47",
-        "serial": "868",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N207NX",
-        "model": "PC-12-47E",
-        "serial": "1207",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N315NG",
-        "model": "PC-12-47E",
-        "serial": "1315",
-        "cfr": "135",
-        "source": "part135-list"
-      }
-    ],
+    "aircraft": [],
     "conflicts": [],
     "ceo": {
       "value": "HORNUNG, ADAM",
@@ -64550,7 +64440,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 8
+    "aircraftCount": 0
   },
   {
     "id": "dsgn:GJOA",
@@ -64941,6 +64831,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N34681",
+        "model": "BD-700-1A10",
+        "serial": "9634",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N620SY",
         "model": "BD-700-1A10",
         "serial": "9759",
@@ -65039,13 +64936,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N280BD",
-        "model": "DASSAULT-FALCON-50",
-        "serial": "332",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N16HA",
         "model": "DASSAULT-FALCON-7X",
         "serial": "132",
@@ -65102,23 +64992,9 @@
         "source": "part135-list"
       },
       {
-        "registration": "N21112",
-        "model": "GA-IV-X",
-        "serial": "4282",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N173NY",
         "model": "GA-V-SP",
         "serial": "5149",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N35GR",
-        "model": "GA-V-SP",
-        "serial": "5183",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -65168,13 +65044,6 @@
         "registration": "N131YF",
         "model": "GVII-G500",
         "serial": "72120",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N13G",
-        "model": "GVII-G600",
-        "serial": "73065",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -65265,7 +65134,7 @@
         }
       ]
     },
-    "aircraftCount": 41
+    "aircraftCount": 38
   },
   {
     "id": "dsgn:CBVA",
@@ -68753,13 +68622,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "6",
+        "picCaptains": "12",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "2",
+        "certificatedMechanics": "3",
         "repairmen": "0",
-        "totalEmployees": "20"
+        "totalEmployees": "50"
       },
       "source": "air-operator"
     },
@@ -69125,9 +68994,16 @@
     },
     "aircraft": [
       {
-        "registration": "N668MM",
-        "model": "AS-350-B2",
-        "serial": "2580",
+        "registration": "N717CD",
+        "model": "AS-350-B3",
+        "serial": "8505",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N13WD",
+        "model": "HU-369-HS",
+        "serial": "150685S",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -69138,7 +69014,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "LAIRD, BRANDON M",
+      "value": "CRAWFORD, FORREST",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -69165,7 +69041,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:PD4A",
@@ -70514,7 +70390,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "HENDRICKS, TIMOTHY",
+      "value": "THORESON, TY",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -81779,7 +81655,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "3482 AIRFIELD DRIVE WEST",
+      "value": "4575 AIRPORT PERIMETER EAST",
       "source": "air-operator"
     },
     "city": {
@@ -81828,6 +81704,10 @@
     },
     "chiefPilot": {
       "value": "HIBBARD, JEFFREY",
+      "source": "air-operator"
+    },
+    "phone": {
+      "value": "8639403450",
       "source": "air-operator"
     },
     "country": {
@@ -82843,13 +82723,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "20",
+        "picCaptains": "26",
         "inspectors": "3",
         "designatedInspectors": "2",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "8",
+        "certificatedMechanics": "7",
         "repairmen": "0",
-        "totalEmployees": "41"
+        "totalEmployees": "43"
       },
       "source": "air-operator"
     },
@@ -83662,13 +83542,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N460EM",
-        "model": "BE-90-C90A",
-        "serial": "LJ-1593",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N495Y",
         "model": "BE-90-C90A",
         "serial": "LJ-1707",
@@ -83784,7 +83657,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 14
+    "aircraftCount": 13
   },
   {
     "id": "dsgn:E4HA",
@@ -87039,13 +86912,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N6A",
-        "model": "EMB-505-505",
-        "serial": "50500403",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N7DR",
         "model": "EMB-505-505",
         "serial": "50500323",
@@ -87118,7 +86984,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 7
+    "aircraftCount": 6
   },
   {
     "id": "dsgn:1EMA",
@@ -87416,16 +87282,16 @@
     },
     "aircraft": [
       {
-        "registration": "N3869F",
+        "registration": "N8PQ",
         "model": "AC-690-A",
-        "serial": "11141",
+        "serial": "11243",
         "cfr": "135",
         "source": "part135-list"
       },
       {
-        "registration": "N8PQ",
-        "model": "AC-690-A",
-        "serial": "11243",
+        "registration": "N6431S",
+        "model": "BE-300-300",
+        "serial": "FL-717",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -89960,7 +89826,7 @@
         "source": "part135-list"
       },
       {
-        "registration": "N283B",
+        "registration": "N389JS",
         "model": "BD-100-1A10",
         "serial": "20252",
         "cfr": "135",
@@ -90310,13 +90176,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N851JS",
-        "model": "CE-560-560XL",
-        "serial": "560-5111",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N853JS",
         "model": "CE-560-560XL",
         "serial": "560-5352",
@@ -90524,7 +90383,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 74
+    "aircraftCount": 73
   },
   {
     "id": "dsgn:X1AA",
@@ -91298,7 +91157,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "1",
+        "picCaptains": "0",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
@@ -91603,7 +91462,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "VALENCIA, IVAN",
+      "value": "LITTLEFIELD, ANDREW",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -91821,11 +91680,11 @@
   },
   {
     "id": "dsgn:EV6A",
-    "presence": "both",
-    "match": "designator",
+    "presence": "air-operator",
+    "match": "air-operator-only",
     "legalName": {
-      "value": "Executive Aircraft Services, Inc.",
-      "source": "part135-list"
+      "value": "EXECUTIVE AIRCRAFT SERVICES, INC.",
+      "source": "air-operator"
     },
     "airOperatorName": {
       "value": "EXECUTIVE AIRCRAFT SERVICES, INC.",
@@ -91833,7 +91692,7 @@
     },
     "designator": {
       "value": "EV6A",
-      "source": "both"
+      "source": "air-operator"
     },
     "certificateNumber": {
       "value": "EV6A775H",
@@ -91859,33 +91718,13 @@
       "value": "85260",
       "source": "air-operator"
     },
-    "fsdo": {
-      "value": [
-        "WP07"
-      ],
-      "source": "part135-list"
-    },
-    "cfrOnList": {
-      "value": [
-        "135"
-      ],
-      "source": "part135-list"
-    },
     "cfrOnSearch": {
       "value": [
         "135"
       ],
       "source": "air-operator"
     },
-    "aircraft": [
-      {
-        "registration": "N512BP",
-        "model": "CIRRUS-SF50",
-        "serial": "694",
-        "cfr": "135",
-        "source": "part135-list"
-      }
-    ],
+    "aircraft": [],
     "conflicts": [],
     "ceo": {
       "value": "JOHNSON, GORDON S",
@@ -91919,7 +91758,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 0
   },
   {
     "id": "dsgn:E2HA",
@@ -92909,9 +92748,16 @@
         "source": "part135-list"
       },
       {
+        "registration": "N716NS",
+        "model": "CE-525B-525B",
+        "serial": "525B-0110",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N521BU",
         "model": "CE-680-680",
-        "serial": "330",
+        "serial": "0330",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -93037,7 +92883,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 15
+    "aircraftCount": 16
   },
   {
     "id": "dsgn:9XHA",
@@ -99320,6 +99166,20 @@
         "source": "part135-list"
       },
       {
+        "registration": "N628FX",
+        "model": "EMB-550",
+        "serial": "55020286",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N629FX",
+        "model": "EMB-550",
+        "serial": "55020288",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N37EC",
         "model": "G-IV",
         "serial": "1226",
@@ -99881,7 +99741,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 342
+    "aircraftCount": 344
   },
   {
     "id": "dsgn:X0IA",
@@ -102277,9 +102137,9 @@
     },
     "aircraft": [
       {
-        "registration": "N83WG",
-        "model": "BD-700-1A10",
-        "serial": "9030",
+        "registration": "N47HF",
+        "model": "CE-560-560XL",
+        "serial": "560-5347",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -102305,27 +102165,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N280P",
-        "model": "CE-680-680A",
-        "serial": "680A-059",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N518KB",
-        "model": "CE-680-680A",
-        "serial": "680A-067",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N129NS",
-        "model": "G-IV",
-        "serial": "1281",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N181PR",
         "model": "G-IV",
         "serial": "1280",
@@ -102343,20 +102182,6 @@
         "registration": "N444QC",
         "model": "G-IV",
         "serial": "1411",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N455WG",
-        "model": "G-IV",
-        "serial": "1205",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N53WG",
-        "model": "G-IV",
-        "serial": "1505",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -102389,13 +102214,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N310EJ",
-        "model": "HS-125-800XP",
-        "serial": "258767",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N989CL",
         "model": "HS-125-800XP",
         "serial": "258535",
@@ -102424,7 +102242,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 18
+    "aircraftCount": 12
   },
   {
     "id": "dsgn:A3WC",
@@ -102636,6 +102454,13 @@
     },
     "aircraft": [
       {
+        "registration": "N981RH",
+        "model": "BELL-206-B3",
+        "serial": "4659",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N13QB",
         "model": "BHT-206-B",
         "serial": "4583",
@@ -102646,13 +102471,6 @@
         "registration": "N13FQ",
         "model": "BHT-407-407",
         "serial": "S4731",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N13FV",
-        "model": "BHT-407-407",
-        "serial": "54672",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -102723,7 +102541,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2022-05-16",
+      "value": "2022-05-15",
       "source": "air-operator"
     },
     "address": {
@@ -103764,13 +103582,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N850MA",
-        "model": "CE-560-ULTRA",
-        "serial": "560-0514",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N286CX",
         "model": "DASALT-FALCON-2000",
         "serial": "102",
@@ -103850,7 +103661,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 10
+    "aircraftCount": 9
   },
   {
     "id": "dsgn:9FXA",
@@ -107444,13 +107255,6 @@
     },
     "aircraft": [
       {
-        "registration": "N393JW",
-        "model": "BE-200-200",
-        "serial": "BB-292",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N969MA",
         "model": "BE-200-200",
         "serial": "BB-849",
@@ -107475,6 +107279,13 @@
         "registration": "N90JX",
         "model": "BE-90-C90GT",
         "serial": "LJ-1845",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N772SB",
+        "model": "CE-550-550",
+        "serial": "550-0498",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -107515,7 +107326,7 @@
     "safety": {
       "ntsb": [
         {
-          "match": "registration match",
+          "match": "name match - verify",
           "date": "2026-09-08",
           "eventType": "Accident",
           "city": "Roswell",
@@ -108071,7 +107882,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1998-03-20",
+      "value": "1998-03-19",
       "source": "air-operator"
     },
     "address": {
@@ -110464,6 +110275,13 @@
     },
     "aircraft": [
       {
+        "registration": "N226SL",
+        "model": "G-V",
+        "serial": "628",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N767CW",
         "model": "G-V",
         "serial": "520",
@@ -110504,7 +110322,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:OBRA",
@@ -112056,7 +111874,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "MCMILLAN, JEFFREY ANGUS",
+      "value": "ELMORE, MICHAEL SCOTT",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -113630,6 +113448,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N460EM",
+        "model": "BE-90-C90A",
+        "serial": "Lj-1593",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N597P",
         "model": "BE-90-C90A",
         "serial": "LJ-1597",
@@ -114001,7 +113826,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 67
+    "aircraftCount": 68
   },
   {
     "id": "dsgn:GH4A",
@@ -114453,7 +114278,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "BONILLA, PETER JR",
+      "value": "SAUT, GEORGE JR",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -120545,12 +120370,12 @@
     "staff": {
       "value": {
         "picCaptains": "1",
-        "inspectors": "0",
+        "inspectors": "1",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "2",
+        "certificatedMechanics": "1",
         "repairmen": "0",
-        "totalEmployees": "4"
+        "totalEmployees": "3"
       },
       "source": "air-operator"
     },
@@ -124502,22 +124327,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "AGOSTINO, JOSE",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "VILLAVERDE, FELIX J.",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "GOMEZ, ALEJANDRO",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "HUGHES, JAMES R",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -127121,6 +126930,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N904KS",
+        "model": "BE-90-C90GTi",
+        "serial": "LJ-1997",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N307KH",
         "model": "BHT-407-407",
         "serial": "53172",
@@ -127401,9 +127217,44 @@
         "source": "part135-list"
       },
       {
+        "registration": "N241H",
+        "model": "PC-12-45",
+        "serial": "210",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N361HC",
         "model": "PC-12-45",
         "serial": "368",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N775CC",
+        "model": "PC-12-47",
+        "serial": "792",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N868PE",
+        "model": "PC-12-47",
+        "serial": "868",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N207NX",
+        "model": "PC-12-47E",
+        "serial": "1207",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N315NG",
+        "model": "PC-12-47E",
+        "serial": "1315",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -127472,7 +127323,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 55
+    "aircraftCount": 61
   },
   {
     "id": "dsgn:EONA",
@@ -128881,22 +128732,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "MARCZYK, MICHAEL",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "CALDARA, VINCENT FRANK",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "MARCZYK, MICHAEL GORDON",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "COURSEY, JEFF MICHAEL",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -131121,6 +130956,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N222DU",
+        "model": "PA-23-250",
+        "serial": "27-7305046",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N40267",
         "model": "PA-23-250",
         "serial": "27-7305080",
@@ -131179,7 +131021,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 4
+    "aircraftCount": 5
   },
   {
     "id": "dsgn:ISHA",
@@ -132812,6 +132654,13 @@
         "serial": "TH983",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N441UC",
+        "model": "CE-441-441",
+        "serial": "441-0344",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -132847,7 +132696,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:7JTA",
@@ -134389,6 +134238,13 @@
         "serial": "359",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N341HB",
+        "model": "LR-45-45",
+        "serial": "341",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -134428,7 +134284,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 7
+    "aircraftCount": 8
   },
   {
     "id": "dsgn:KKVA",
@@ -135228,6 +135084,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N421LT",
+        "model": "CE-560-560XL",
+        "serial": "560-5370",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N212CE",
         "model": "CE-560-560XLS",
         "serial": "560-5639",
@@ -135382,13 +135245,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N777UT",
-        "model": "CE-680",
-        "serial": "680-0048",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N936JS",
         "model": "CE-680",
         "serial": "680-0165",
@@ -135469,13 +135325,6 @@
         "registration": "N408BF",
         "model": "CL-600-2B16",
         "serial": "5561",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N530BD",
-        "model": "CL-600-2B16",
-        "serial": "5352",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -135746,7 +135595,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 83
+    "aircraftCount": 82
   },
   {
     "id": "dsgn:ZP7A",
@@ -137692,6 +137541,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N931A",
+        "model": "BD-100-1A10",
+        "serial": "21133",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N499GS",
         "model": "LR-45-40",
         "serial": "45-2014",
@@ -137702,13 +137558,6 @@
         "registration": "N450FC",
         "model": "LR-45-45",
         "serial": "45-416",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N45JH",
-        "model": "LR-45-45",
-        "serial": "45-397",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -140915,13 +140764,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N229CK",
-        "model": "AMD-20-D",
-        "serial": "229",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N100AS",
         "model": "AMD-20-F5",
         "serial": "274",
@@ -141020,13 +140862,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N325NW",
-        "model": "LR-35-A",
-        "serial": "325",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N352CK",
         "model": "LR-35-A",
         "serial": "313",
@@ -141062,13 +140897,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N73CK",
-        "model": "LR-35-A",
-        "serial": "092",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N824CK",
         "model": "LR-35-A",
         "serial": "35-124",
@@ -141100,6 +140928,13 @@
         "registration": "N273LP",
         "model": "LR-45-45",
         "serial": "185",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N450KV",
+        "model": "LR-45-45",
+        "serial": "098",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -141176,7 +141011,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 36
+    "aircraftCount": 34
   },
   {
     "id": "dsgn:K2AA",
@@ -147586,6 +147421,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N76YT",
+        "model": "CE-525-525",
+        "serial": "525-0687",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N207BG",
         "model": "CE-525A-525A",
         "serial": "525A-0326",
@@ -147700,7 +147542,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 15
+    "aircraftCount": 16
   },
   {
     "id": "dsgn:LHLA",
@@ -152896,22 +152738,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "STANDARD JR, TIMOTHY D.",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "GILLIS, JONATHAN SCOTT",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "D'AMICO, SALVATORE",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "STANDARD , TIMOTHY D JR",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -153538,6 +153364,13 @@
         "serial": "258404",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N917FF",
+        "model": "HAWKER-900XP-900XP",
+        "serial": "HA-0038",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -153577,7 +153410,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 15
+    "aircraftCount": 16
   },
   {
     "id": "dsgn:MQAA",
@@ -154239,7 +154072,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2000-09-20",
+      "value": "2000-09-18",
       "source": "air-operator"
     },
     "address": {
@@ -154278,13 +154111,6 @@
     },
     "aircraft": [
       {
-        "registration": "N611MR",
-        "model": "CE-560-560XLS",
-        "serial": "560-5514",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N817TV",
         "model": "CE-680",
         "serial": "680-0213",
@@ -154293,22 +154119,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "WAGUESPACK, RYAN",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "SUAREZ, JONATHAN",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "AGUIRRE, ANTHONY",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "HAMILTON, BENJAMIN",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -154329,7 +154139,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:T0KC",
@@ -154446,7 +154256,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2024-12-18",
+      "value": "2024-12-17",
       "source": "air-operator"
     },
     "address": {
@@ -155777,11 +155587,11 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "GASTON, WILLIAM",
+      "value": "GASTON, WILLIAM REEVES JR.",
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "JOHNSON, STEPHEN",
+      "value": "JOHNSON, STEPHEN MARK",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -155789,7 +155599,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "TAYLOR, THOMAS",
+      "value": "TAYLOR, THOMAS JOSEPH",
       "source": "air-operator"
     },
     "country": {
@@ -156532,7 +156342,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "SANDERS, WILLIAM D",
+      "value": "SANDERS, WILLIAM DARRELL",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -156718,7 +156528,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2025-07-02",
+      "value": "2025-07-01",
       "source": "air-operator"
     },
     "address": {
@@ -158001,13 +157811,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "27",
+        "picCaptains": "28",
         "inspectors": "0",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "10",
+        "certificatedMechanics": "11",
         "repairmen": "0",
-        "totalEmployees": "41"
+        "totalEmployees": "40"
       },
       "source": "air-operator"
     },
@@ -161984,7 +161794,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "N/A, N/A",
+      "value": "GREER, JOSH D.",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -162610,7 +162420,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2013-02-22",
+      "value": "2013-02-21",
       "source": "air-operator"
     },
     "address": {
@@ -164399,6 +164209,22 @@
     },
     "aircraft": [],
     "conflicts": [],
+    "ceo": {
+      "value": "MALMROSE, ZANE",
+      "source": "air-operator"
+    },
+    "chiefPilot": {
+      "value": "SCHMUTZ, DUANE",
+      "source": "air-operator"
+    },
+    "directorOfMaintenance": {
+      "value": "LONGHURST, ANDREW",
+      "source": "air-operator"
+    },
+    "directorOfOperations": {
+      "value": "SCHMUTZ, DUANE",
+      "source": "air-operator"
+    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -164755,6 +164581,96 @@
       "enforcement": []
     },
     "aircraftCount": 2
+  },
+  {
+    "id": "dsgn:JMCA",
+    "presence": "both",
+    "match": "designator",
+    "legalName": {
+      "value": "MID ATLANTIC CHARTERS LLC",
+      "source": "part135-list"
+    },
+    "airOperatorName": {
+      "value": "MID ATLANTIC CHARTERS LLC",
+      "source": "air-operator"
+    },
+    "designator": {
+      "value": "JMCA",
+      "source": "both"
+    },
+    "certificateNumber": {
+      "value": "JMCA291T",
+      "source": "air-operator"
+    },
+    "issueDate": {
+      "value": "2025-06-03",
+      "source": "air-operator"
+    },
+    "address": {
+      "value": "1 AARONSON DRIVE, BUILDING 7019",
+      "source": "air-operator"
+    },
+    "city": {
+      "value": "GLEN BURNIE",
+      "source": "air-operator"
+    },
+    "state": {
+      "value": "MD",
+      "source": "air-operator"
+    },
+    "postalCode": {
+      "value": "21061",
+      "source": "air-operator"
+    },
+    "fsdo": {
+      "value": [
+        "EA07"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnList": {
+      "value": [
+        "135"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnSearch": {
+      "value": [
+        "135"
+      ],
+      "source": "air-operator"
+    },
+    "aircraft": [
+      {
+        "registration": "N15KA",
+        "model": "BE-200-200",
+        "serial": "BB-457",
+        "cfr": "135",
+        "source": "part135-list"
+      }
+    ],
+    "conflicts": [],
+    "country": {
+      "value": "US",
+      "source": "air-operator"
+    },
+    "staff": {
+      "value": {
+        "picCaptains": "1",
+        "inspectors": "0",
+        "designatedInspectors": "0",
+        "nonCertificatedMechanics": "0",
+        "certificatedMechanics": "0",
+        "repairmen": "0",
+        "totalEmployees": "0"
+      },
+      "source": "air-operator"
+    },
+    "safety": {
+      "ntsb": [],
+      "enforcement": []
+    },
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:J81A",
@@ -167640,6 +167556,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N444BM",
+        "model": "BD-700-1A11",
+        "serial": "9241",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N933ML",
         "model": "BD-700-1A11",
         "serial": "9504",
@@ -167768,7 +167691,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 14
+    "aircraftCount": 15
   },
   {
     "id": "dsgn:Y4FA",
@@ -170207,10 +170130,6 @@
       "value": "THOMPSON, JAMES R.",
       "source": "air-operator"
     },
-    "chiefPilot": {
-      "value": "SCHMIDT, ERIK",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -172629,7 +172548,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "1995-11-17",
+      "value": "1995-11-16",
       "source": "air-operator"
     },
     "address": {
@@ -180511,7 +180430,7 @@
     },
     "fsdo": {
       "value": [
-        "EA27"
+        "EA03"
       ],
       "source": "part135-list"
     },
@@ -180919,7 +180838,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "WIEBER, JEFF S",
+      "value": "WIEBER, JEFFREY S",
       "source": "air-operator"
     },
     "phone": {
@@ -184620,6 +184539,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N8365Q",
+        "model": "R-44-44",
+        "serial": "423",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N748RH",
         "model": "R-66-66",
         "serial": "1508",
@@ -184641,7 +184567,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "BATTJES, NICOLE LEE L",
+      "value": "BATTJES, NICOLE LEE",
       "source": "air-operator"
     },
     "country": {
@@ -184707,7 +184633,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 11
+    "aircraftCount": 12
   },
   {
     "id": "dsgn:6JXA",
@@ -185275,13 +185201,6 @@
     },
     "aircraft": [
       {
-        "registration": "N44KA",
-        "model": "BE-200-B200",
-        "serial": "BB-1711",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N525DU",
         "model": "CE-525-525",
         "serial": "525-0205",
@@ -185303,7 +185222,7 @@
         "source": "part135-list"
       },
       {
-        "registration": "N525TK",
+        "registration": "N813NT",
         "model": "CE-525-525B",
         "serial": "525B-0286",
         "cfr": "135",
@@ -185347,7 +185266,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 5
+    "aircraftCount": 4
   },
   {
     "id": "dsgn:OIBA",
@@ -191415,7 +191334,7 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "THOMAS, JAMIE",
+      "value": "THOMAS, JAMIE RYAN",
       "source": "air-operator"
     },
     "chiefPilot": {
@@ -191427,7 +191346,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "THOMAS, JAMIE",
+      "value": "THOMAS, JAMIE RYAN",
       "source": "air-operator"
     },
     "country": {
@@ -191585,7 +191504,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "FRYE, JAMES W.",
+      "value": "LANDERS, ADAM K",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -196096,13 +196015,6 @@
     },
     "aircraft": [
       {
-        "registration": "N300RL",
-        "model": "BD-100-1A10",
-        "serial": "20090",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N797CS",
         "model": "BD-100-1A10",
         "serial": "20197",
@@ -196214,7 +196126,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 11
+    "aircraftCount": 10
   },
   {
     "id": "dsgn:8HPA",
@@ -199519,7 +199431,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "KAMMERER, BRAD MARK",
+      "value": "GOURDIE, ROSS",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -200828,6 +200740,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N156PG",
+        "model": "EMB-505-505",
+        "serial": "50500488",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N95CU",
         "model": "EMB-545",
         "serial": "55010156",
@@ -200982,7 +200901,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 29
+    "aircraftCount": 30
   },
   {
     "id": "dsgn:I93A",
@@ -202457,7 +202376,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2006-04-24",
+      "value": "2006-04-23",
       "source": "air-operator"
     },
     "address": {
@@ -204762,13 +204681,13 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "-4",
+        "picCaptains": "15",
         "inspectors": "17",
         "designatedInspectors": "9",
-        "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "19",
+        "nonCertificatedMechanics": "1",
+        "certificatedMechanics": "23",
         "repairmen": "0",
-        "totalEmployees": "72"
+        "totalEmployees": "75"
       },
       "source": "air-operator"
     },
@@ -213805,7 +213724,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "CURTIS, BRYCE",
+      "value": "MCCORMACK, MATTHEW",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -214200,13 +214119,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N305SA",
-        "model": "BE-300-300",
-        "serial": "FA-111",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N357LP",
         "model": "BE-300-B300",
         "serial": "FL-68",
@@ -214297,7 +214209,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 11
+    "aircraftCount": 10
   },
   {
     "id": "dsgn:SR9A",
@@ -217909,11 +217821,11 @@
   },
   {
     "id": "dsgn:D4HA",
-    "presence": "both",
-    "match": "designator",
+    "presence": "air-operator",
+    "match": "air-operator-only",
     "legalName": {
-      "value": "Sentinel Aviation, LLC",
-      "source": "part135-list"
+      "value": "SENTINEL AVIATION, LLC",
+      "source": "air-operator"
     },
     "airOperatorName": {
       "value": "SENTINEL AVIATION, LLC",
@@ -217921,7 +217833,7 @@
     },
     "designator": {
       "value": "D4HA",
-      "source": "both"
+      "source": "air-operator"
     },
     "certificateNumber": {
       "value": "D4HA519K",
@@ -217947,33 +217859,13 @@
       "value": "06810",
       "source": "air-operator"
     },
-    "fsdo": {
-      "value": [
-        "EA63"
-      ],
-      "source": "part135-list"
-    },
-    "cfrOnList": {
-      "value": [
-        "135"
-      ],
-      "source": "part135-list"
-    },
     "cfrOnSearch": {
       "value": [
         "135"
       ],
       "source": "air-operator"
     },
-    "aircraft": [
-      {
-        "registration": "N718SC",
-        "model": "R-44-44",
-        "serial": "853",
-        "cfr": "135",
-        "source": "part135-list"
-      }
-    ],
+    "aircraft": [],
     "conflicts": [],
     "ceo": {
       "value": "GRAUER, CHRISTOPHER",
@@ -218003,7 +217895,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 0
   },
   {
     "id": "dsgn:S4EA",
@@ -221556,6 +221448,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N452TM",
+        "model": "BE-400-A",
+        "serial": "RK-577",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N477TM",
         "model": "BE-400-A",
         "serial": "RK-519",
@@ -221610,7 +221509,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 5
+    "aircraftCount": 6
   },
   {
     "id": "dsgn:AAWA",
@@ -221783,6 +221682,13 @@
         "serial": "550-0154",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N607JY",
+        "model": "CE-550-550",
+        "serial": "550-0223",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -221826,7 +221732,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:5KEA",
@@ -222502,7 +222408,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2013-06-28",
+      "value": "2013-06-27",
       "source": "air-operator"
     },
     "address": {
@@ -223683,22 +223589,6 @@
       }
     ],
     "conflicts": [],
-    "ceo": {
-      "value": "TAYLOR, ZACHARY J.",
-      "source": "air-operator"
-    },
-    "chiefPilot": {
-      "value": "REED, JAMES E",
-      "source": "air-operator"
-    },
-    "directorOfMaintenance": {
-      "value": "TARBOX, KEVIN",
-      "source": "air-operator"
-    },
-    "directorOfOperations": {
-      "value": "TAYLOR, ZACHARY J",
-      "source": "air-operator"
-    },
     "country": {
       "value": "US",
       "source": "air-operator"
@@ -227299,7 +227189,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "MUNICIPAL AIRPORT, 850 AIRPORT ROAD",
+      "value": "ZANESVILLE MUNICIPAL AIRPORT, 850 AIRPORT ROAD",
       "source": "air-operator"
     },
     "city": {
@@ -227375,11 +227265,11 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "DOWNING, JOHN A.",
+      "value": "DOWNING, DAVID J.",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "DRUMMOND, MARTIN L.",
+      "value": "DOWNING, DANIEL D.",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -228175,7 +228065,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "PANEPINTO, LYLE L.",
+      "value": "CHARVET, LACEY",
       "source": "air-operator"
     },
     "country": {
@@ -229134,7 +229024,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "THORNTON, JOHN",
+      "value": "SMITH, CHRIS",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -229152,7 +229042,7 @@
     "staff": {
       "value": {
         "picCaptains": "4",
-        "inspectors": "0",
+        "inspectors": "3",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "3",
         "certificatedMechanics": "2",
@@ -229967,16 +229857,16 @@
     },
     "aircraft": [
       {
-        "registration": "N350LY",
+        "registration": "N176HC",
         "model": "BD-100-1A10",
-        "serial": "20820",
+        "serial": "20141",
         "cfr": "135",
         "source": "part135-list"
       },
       {
-        "registration": "N511FC",
+        "registration": "N350LY",
         "model": "BD-100-1A10",
-        "serial": "20141",
+        "serial": "20820",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -230309,11 +230199,11 @@
     ],
     "conflicts": [],
     "ceo": {
-      "value": "WILLIARD, RANDY LUKE",
+      "value": "AWAD, MICHAEL",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "LEBLANC, AUTHUR JOSEPH",
+      "value": "-, -",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -231478,6 +231368,13 @@
     },
     "aircraft": [
       {
+        "registration": "N545S",
+        "model": "CE-680",
+        "serial": "680-545",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N5379F",
         "model": "DASSAULT-FALCON-2000",
         "serial": "203",
@@ -231557,7 +231454,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 6
+    "aircraftCount": 7
   },
   {
     "id": "dsgn:SBBA",
@@ -233625,7 +233522,7 @@
         "inspectors": "3",
         "designatedInspectors": "0",
         "nonCertificatedMechanics": "0",
-        "certificatedMechanics": "6",
+        "certificatedMechanics": "9",
         "repairmen": "0",
         "totalEmployees": "170"
       },
@@ -233977,13 +233874,6 @@
         "serial": "5205",
         "cfr": "135",
         "source": "part135-list"
-      },
-      {
-        "registration": "N226SL",
-        "model": "GA-V-V",
-        "serial": "628",
-        "cfr": "135",
-        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -234037,7 +233927,7 @@
         }
       ]
     },
-    "aircraftCount": 6
+    "aircraftCount": 5
   },
   {
     "id": "dsgn:ZBJA",
@@ -234884,6 +234774,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N290RR",
+        "model": "BD-100-1A10",
+        "serial": "21031",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N313DS",
         "model": "BD-100-1A10",
         "serial": "20183",
@@ -234915,13 +234812,6 @@
         "registration": "N717JJ",
         "model": "BD-100-1A10",
         "serial": "20152",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N92581",
-        "model": "BD-100-1A10",
-        "serial": "21031",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -235097,6 +234987,13 @@
         "registration": "N750PB",
         "model": "BD-700-2A12",
         "serial": "70150",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N818BA",
+        "model": "BD-700-2A12",
+        "serial": "70018",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -235363,6 +235260,13 @@
         "registration": "N9273",
         "model": "DASSAULT-FALCON-2000LX",
         "serial": "317",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N280BD",
+        "model": "DASSAULT-FALCON-50EX",
+        "serial": "332",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -235752,6 +235656,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N35GR",
+        "model": "G-V-SP",
+        "serial": "5183",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N415B",
         "model": "G-V-SP",
         "serial": "5312",
@@ -235908,7 +235819,7 @@
         }
       ]
     },
-    "aircraftCount": 142
+    "aircraftCount": 145
   },
   {
     "id": "dsgn:SSHA",
@@ -236068,7 +235979,7 @@
       "source": "air-operator"
     },
     "address": {
-      "value": "6705 NW 36TH ST, SUITE 425",
+      "value": "3373 NW 97TH AVE, UNIT 10",
       "source": "air-operator"
     },
     "city": {
@@ -236080,7 +235991,7 @@
       "source": "air-operator"
     },
     "postalCode": {
-      "value": "33166",
+      "value": "33172",
       "source": "air-operator"
     },
     "fsdo": {
@@ -240737,7 +240648,7 @@
     },
     "staff": {
       "value": {
-        "picCaptains": "11",
+        "picCaptains": "12",
         "inspectors": "1",
         "designatedInspectors": "3",
         "nonCertificatedMechanics": "0",
@@ -242769,13 +242680,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N421LT",
-        "model": "CE-560-560XL",
-        "serial": "560-5370",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N817EG",
         "model": "CE-560-560XL",
         "serial": "560-5215",
@@ -242808,7 +242712,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 3
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:TBDA",
@@ -244675,6 +244579,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N26XM",
+        "model": "PC-12-47E",
+        "serial": "2312",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N28NX",
         "model": "PC-12-47E",
         "serial": "2228",
@@ -244850,7 +244761,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "MEYER, MARIA",
+      "value": "FLEISHMAN, MARIA",
       "source": "air-operator"
     },
     "country": {
@@ -244873,7 +244784,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 35
+    "aircraftCount": 36
   },
   {
     "id": "dsgn:I9WA",
@@ -245623,7 +245534,7 @@
     },
     "fsdo": {
       "value": [
-        "SO15"
+        "GL11"
       ],
       "source": "part135-list"
     },
@@ -245996,7 +245907,7 @@
         "inspectors": "0",
         "designatedInspectors": "3",
         "nonCertificatedMechanics": "1",
-        "certificatedMechanics": "3",
+        "certificatedMechanics": "5",
         "repairmen": "0",
         "totalEmployees": "48"
       },
@@ -247447,6 +247358,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N530SA",
+        "model": "CL-600-2B19",
+        "serial": "7985",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N621SA",
         "model": "CL-600-2B19",
         "serial": "7987",
@@ -247485,6 +247403,20 @@
         "registration": "N791SA",
         "model": "CL-600-2B19",
         "serial": "7968",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N801AY",
+        "model": "CL-600-2B19",
+        "serial": "8001",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N819AY",
+        "model": "CL-600-2B19",
+        "serial": "8019",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -247550,6 +247482,13 @@
         "serial": "7075",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N878MM",
+        "model": "DASALT-FALCON-2000EXEASy",
+        "serial": "51",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -247577,7 +247516,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 26
+    "aircraftCount": 30
   },
   {
     "id": "dsgn:MKHA",
@@ -247774,9 +247713,16 @@
     },
     "aircraft": [
       {
+        "registration": "N22503",
+        "model": "CE-525-525C",
+        "serial": "525C0083",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N631TJ",
         "model": "CE-525C-525C",
-        "serial": "31",
+        "serial": "031",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -247791,13 +247737,6 @@
         "registration": "N234JK",
         "model": "EMB-550",
         "serial": "55000022",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N211TA",
-        "model": "G150",
-        "serial": "223",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -256617,7 +256556,7 @@
         "nonCertificatedMechanics": "0",
         "certificatedMechanics": "2",
         "repairmen": "0",
-        "totalEmployees": "3"
+        "totalEmployees": "2"
       },
       "source": "air-operator"
     },
@@ -260423,6 +260362,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N608RP",
+        "model": "BD-100-1A10",
+        "serial": "20372",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N88HD",
         "model": "BD-100-1A10",
         "serial": "20344",
@@ -260710,7 +260656,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 42
+    "aircraftCount": 43
   },
   {
     "id": "dsgn:R93A",
@@ -263799,7 +263745,7 @@
       "source": "air-operator"
     },
     "issueDate": {
-      "value": "2008-06-04",
+      "value": "2008-06-03",
       "source": "air-operator"
     },
     "address": {
@@ -263862,7 +263808,7 @@
       "source": "air-operator"
     },
     "directorOfMaintenance": {
-      "value": "SQUIRES, SCOTT A.",
+      "value": "OWENS, CORNELIUS",
       "source": "air-operator"
     },
     "directorOfOperations": {
@@ -266315,7 +266261,7 @@
       "source": "air-operator"
     },
     "chiefPilot": {
-      "value": "KRAMER, JASON K.",
+      "value": "KRAMER, JASON",
       "source": "air-operator"
     },
     "directorOfMaintenance": {
@@ -266323,7 +266269,7 @@
       "source": "air-operator"
     },
     "directorOfOperations": {
-      "value": "KRAMER, JASON K.",
+      "value": "KRAMER, JASON",
       "source": "air-operator"
     },
     "country": {
@@ -266535,9 +266481,9 @@
     },
     "aircraft": [
       {
-        "registration": "N988LB",
-        "model": "BHT-206-B",
-        "serial": "4217",
+        "registration": "N159CM",
+        "model": "SK-76-B",
+        "serial": "760333",
         "cfr": "135",
         "source": "part135-list"
       }
