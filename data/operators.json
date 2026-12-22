@@ -36481,7 +36481,7 @@
     "safety": {
       "ntsb": [
         {
-          "match": "name match - verify",
+          "match": "certificate match",
           "date": "2026-11-01",
           "eventType": "Accident",
           "city": "Greenacres",
@@ -36496,8 +36496,10 @@
               "model": "60"
             }
           ],
-          "sourceOperator": "Aurora Aviation",
-          "sourceDesignators": [],
+          "sourceOperator": "Aurora Aviation DBA Upper Jets",
+          "sourceDesignators": [
+            "GLRA"
+          ],
           "farPart": "135"
         }
       ],
@@ -58441,7 +58443,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "name match - verify",
+          "date": "2026-08-09",
+          "eventType": "Accident",
+          "city": "Macedonia",
+          "state": "IA",
+          "highestInjury": "minor",
+          "ntsbNumber": "ANC26LA082",
+          "url": "https://my.ntsb.gov/report?ev_id=20260811203570",
+          "aircraft": [
+            {
+              "registration": "N197HL",
+              "make": "ROBINSON HELICOPTER",
+              "model": "R44"
+            }
+          ],
+          "sourceOperator": "Cedar Ridge Aviation, LLC",
+          "sourceDesignators": [],
+          "farPart": "137"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 1
@@ -84591,7 +84614,30 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "certificate match",
+          "date": "2026-11-10",
+          "eventType": "Accident",
+          "city": "Jersey City",
+          "state": "NJ",
+          "highestInjury": "none",
+          "ntsbNumber": "ERA27LA044",
+          "url": "https://my.ntsb.gov/report?ev_id=20261116204180",
+          "aircraft": [
+            {
+              "registration": "N217MH",
+              "make": "BELL",
+              "model": "206"
+            }
+          ],
+          "sourceOperator": "East West Helicopters Inc DBA Fly Nyon",
+          "sourceDesignators": [
+            "5EWA"
+          ],
+          "farPart": "091"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 5
@@ -87379,28 +87425,7 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [
-        {
-          "match": "registration match",
-          "date": "2026-12-10",
-          "eventType": "Accident",
-          "city": "Lakeview",
-          "state": "OR",
-          "highestInjury": "none",
-          "ntsbNumber": "WPR27LA056",
-          "url": "https://my.ntsb.gov/report?ev_id=20261214204313",
-          "aircraft": [
-            {
-              "registration": "N914SK",
-              "make": "ROBINSON HELICOPTER COMPANY",
-              "model": "R44 II"
-            }
-          ],
-          "sourceOperator": "",
-          "sourceDesignators": [],
-          "farPart": "091"
-        }
-      ],
+      "ntsb": [],
       "enforcement": []
     },
     "aircraftCount": 9
@@ -181948,7 +181973,28 @@
       "source": "air-operator"
     },
     "safety": {
-      "ntsb": [],
+      "ntsb": [
+        {
+          "match": "name match - verify",
+          "date": "2025-03-19",
+          "eventType": "Accident",
+          "city": "Mountain Home Park",
+          "state": "WA",
+          "highestInjury": "fatal",
+          "ntsbNumber": "WPR25FA114",
+          "url": "https://my.ntsb.gov/report?ev_id=20250320199881",
+          "aircraft": [
+            {
+              "registration": "N23SD",
+              "make": "BELL",
+              "model": "206B II"
+            }
+          ],
+          "sourceOperator": "NORTH WIND AVIATION LLC DBA North Wind Helicopters",
+          "sourceDesignators": [],
+          "farPart": "137"
+        }
+      ],
       "enforcement": []
     },
     "aircraftCount": 3
@@ -212797,6 +212843,28 @@
     },
     "safety": {
       "ntsb": [
+        {
+          "match": "certificate match",
+          "date": "2026-07-03",
+          "eventType": "Accident",
+          "city": "Denali National Park",
+          "state": "AK",
+          "highestInjury": "none",
+          "ntsbNumber": "ANC26LA067",
+          "url": "https://my.ntsb.gov/report?ev_id=20260703203309",
+          "aircraft": [
+            {
+              "registration": "N424KT",
+              "make": "DEHAVILLAND",
+              "model": "DHC-3"
+            }
+          ],
+          "sourceOperator": "Rust's Flying Service Inc DBA K2 Aviation",
+          "sourceDesignators": [
+            "ERHA"
+          ],
+          "farPart": "091"
+        },
         {
           "match": "certificate match",
           "date": "2025-08-09",

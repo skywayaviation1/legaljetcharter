@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21T21:06:14Z",
+  "lastChecked": "2026-12-22T19:22:46Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1825,
@@ -33,7 +33,7 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-21T21:07:46Z",
+    "extractedAt": "2026-12-22T19:24:21Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "c961bfdea2088c3258f96f86e66a1d304d46cb7fdd72cbdcabf77349af328163",
@@ -57,7 +57,7 @@
       "fileSize": "97442775",
       "contentHash": "a081a3005de281bb8e260be4b1be31435918ed2853d322b5a455995c23345103",
       "aircraftRows": 933,
-      "eventCount": 1113,
+      "eventCount": 1175,
       "updates": [
         {
           "name": "up08DEC.zip",
@@ -76,16 +76,25 @@
           "rows": 70,
           "part135Rows": 1,
           "contentHash": "2905e5f77e61650da0e4753d3e9058c80171504c3422bcfe31ada44cc958e1c1"
+        },
+        {
+          "name": "up22DEC.zip",
+          "fileDate": "2026-12-22",
+          "fileSize": "570953",
+          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up22DEC.zip",
+          "rows": 75,
+          "part135Rows": 2,
+          "contentHash": "9cb2dcd4fc05aa70c45f92825e50ab2ac31a9886736b1dce152cd0568b430804"
         }
       ],
-      "updatesThrough": "2026-12-15",
+      "updatesThrough": "2026-12-22",
       "investigationPages": 0,
       "investigationSource": "https://www.ntsb.gov/investigations/",
-      "matchedEvents": 615,
-      "certificateMatches": 350,
-      "registrationMatches": 85,
-      "nameMatches": 180,
-      "unmatched": 492,
+      "matchedEvents": 618,
+      "certificateMatches": 353,
+      "registrationMatches": 84,
+      "nameMatches": 181,
+      "unmatched": 551,
       "ambiguous": 5
     },
     "enforcement": {
@@ -196,5 +205,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "85e758974504f3710b7ea7dbdc3746eb5d1f886587f9b117878b23dabe471891"
+  "datasetHash": "00a70740e927444a2a08cda13d93e14d894c8ca09e09d3a498e79207b2b231a1"
 }
