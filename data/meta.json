@@ -1,24 +1,24 @@
 {
-  "lastChecked": "2026-12-28T22:31:21Z",
+  "lastChecked": "2026-12-29T20:00:11Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1825,
-  "aircraftCount": 11518,
+  "aircraftCount": 11526,
   "part135": {
     "sourcePage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
     "fileUrl": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-    "fileDate": "2026-12-21",
-    "lastModified": "Mon, 21 Dec 2026 18:24:44 GMT",
-    "contentHash": "fd99bc6d64a43b8d5e52664349f7072c71d1419c9d547bb861c9a1a73cab9e3b",
-    "byteLength": 552183,
+    "fileDate": "2026-12-29",
+    "lastModified": "Tue, 29 Dec 2026 14:45:13 GMT",
+    "contentHash": "7b706b2f5737725f1e09bb71dcaf31afc9db4c45a30283b4d4f453d410f3bd9c",
+    "byteLength": 553145,
     "fingerprint": {
       "url": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders.xlsx",
-      "lastModified": "Mon, 21 Dec 2026 18:24:44 GMT",
-      "contentLength": "552183",
-      "etag": "\"b838c1fa8b6074ab7f0f5972929ff220d9a414b088d3cdf2726f79f394922b17\""
+      "lastModified": "Tue, 29 Dec 2026 14:45:13 GMT",
+      "contentLength": "553145",
+      "etag": "\"348ccf66f103171037cca3fe13f2f30da62fd42b35bbe4dbbe9e918995aff644\""
     },
-    "operatorCount": 1795,
-    "aircraftCount": 11518,
+    "operatorCount": 1796,
+    "aircraftCount": 11526,
     "columns": [
       "CFR",
       "CHDO",
@@ -33,16 +33,16 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-28T22:32:54Z",
+    "extractedAt": "2026-12-29T20:01:42Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "c961bfdea2088c3258f96f86e66a1d304d46cb7fdd72cbdcabf77349af328163",
     "operatorCount": 1818
   },
   "reconciliation": {
-    "inBoth": 1788,
+    "inBoth": 1789,
     "onlyPart135List": 7,
-    "onlyAirOperator": 30,
+    "onlyAirOperator": 29,
     "conflictCount": 1,
     "conflictFields": {
       "legalName": 1
@@ -205,5 +205,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "00a70740e927444a2a08cda13d93e14d894c8ca09e09d3a498e79207b2b231a1"
+  "datasetHash": "03998087c8f85b60bd83479185f2add661801a51fa4e1bdeba92fe2c357d96f7"
 }

@@ -18817,51 +18817,9 @@
         "source": "part135-list"
       },
       {
-        "registration": "N514PA",
-        "model": "HU-369-D",
-        "serial": "510981D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N556MH",
         "model": "HU-369-D",
         "serial": "570143D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N58243",
-        "model": "HU-369-D",
-        "serial": "410934D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N711KV",
-        "model": "HU-369-D",
-        "serial": "1070212D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N719KV",
-        "model": "HU-369-D",
-        "serial": "890579D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N8366F",
-        "model": "HU-369-D",
-        "serial": "270082D",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N716KV",
-        "model": "HU-369-E",
-        "serial": "0407E",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -18934,7 +18892,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 9
+    "aircraftCount": 3
   },
   {
     "id": "dsgn:PQGA",
@@ -36839,13 +36797,6 @@
     },
     "aircraft": [
       {
-        "registration": "N206SL",
-        "model": "BHT-206-L1",
-        "serial": "45245",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N49MA",
         "model": "BHT-206-L4",
         "serial": "52001",
@@ -36890,7 +36841,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:9LVA",
@@ -41415,9 +41366,23 @@
         "source": "part135-list"
       },
       {
+        "registration": "N904TX",
+        "model": "CE-750-750",
+        "serial": "750-0210",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N905UP",
         "model": "CE-750-750",
         "serial": "750-0133",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N907TX",
+        "model": "CE-750-750",
+        "serial": "750-0201",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -41564,7 +41529,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 54
+    "aircraftCount": 56
   },
   {
     "id": "dsgn:W3LC",
@@ -61217,13 +61182,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N750GM",
-        "model": "CE-750",
-        "serial": "750-0066",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N787MG",
         "model": "CE-750",
         "serial": "750-0018",
@@ -61241,6 +61199,13 @@
         "registration": "N868DM",
         "model": "CE-750",
         "serial": "750-0082",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N904PG",
+        "model": "CE-750",
+        "serial": "750-0066",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -64861,13 +64826,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N620SY",
-        "model": "BD-700-1A10",
-        "serial": "9759",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N70MJ",
         "model": "BD-700-1A10",
         "serial": "60136",
@@ -64878,13 +64836,6 @@
         "registration": "N954SP",
         "model": "BD-700-1A10",
         "serial": "9113",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N117MS",
-        "model": "BD-700-1A11",
-        "serial": "9386",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -64938,13 +64889,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N783FS",
-        "model": "DASSAULT-FALCON-2000",
-        "serial": "09",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N909MM",
         "model": "DASSAULT-FALCON-2000EX EASy",
         "serial": "38",
@@ -64955,13 +64899,6 @@
         "registration": "N95SJ",
         "model": "DASSAULT-FALCON-2000EX EASy",
         "serial": "165",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N16HA",
-        "model": "DASSAULT-FALCON-7X",
-        "serial": "132",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -65036,6 +64973,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N789LR",
+        "model": "GA-V-SP",
+        "serial": "5100",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N33LV",
         "model": "GIV-X",
         "serial": "4316",
@@ -65046,13 +64990,6 @@
         "registration": "N1759C",
         "model": "G-VI-G650ER",
         "serial": "6163",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N1AL",
-        "model": "G-VI-G650ER",
-        "serial": "6091",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -65088,13 +65025,6 @@
         "registration": "N641BW",
         "model": "GVII-G600",
         "serial": "73079",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N789LR",
-        "model": "GV-SP",
-        "serial": "5100",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -65157,7 +65087,7 @@
         }
       ]
     },
-    "aircraftCount": 38
+    "aircraftCount": 33
   },
   {
     "id": "dsgn:CBVA",
@@ -67737,6 +67667,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N141PS",
+        "model": "PC-12/47G-47G",
+        "serial": "3141",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N394AF",
         "model": "PC-12/47G-47G",
         "serial": "3094",
@@ -68225,6 +68162,13 @@
         "serial": "647",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N651AF",
+        "model": "PC-24",
+        "serial": "651",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -68264,7 +68208,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 72
+    "aircraftCount": 74
   },
   {
     "id": "dsgn:BOOA",
@@ -77966,13 +77910,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N562JL",
-        "model": "CE-560-560XL",
-        "serial": "560-5248",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N936EA",
         "model": "CE-560-560XLS",
         "serial": "560-5670",
@@ -78024,7 +77961,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 9
+    "aircraftCount": 8
   },
   {
     "id": "dsgn:DS0A",
@@ -79290,6 +79227,13 @@
         "serial": "14500831",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N801JX",
+        "model": "EMB-145-XR",
+        "serial": "145649",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -79352,7 +79296,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 60
+    "aircraftCount": 61
   },
   {
     "id": "dsgn:J95A",
@@ -85834,13 +85778,6 @@
     },
     "aircraft": [
       {
-        "registration": "N991RL",
-        "model": "G-200",
-        "serial": "148",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N88MM",
         "model": "RA-390-390",
         "serial": "RB-44",
@@ -85869,7 +85806,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:SN6C",
@@ -89921,6 +89858,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N33BK",
+        "model": "CE-525B-525B",
+        "serial": "525B0514",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N701JS",
         "model": "CE-525B-525B",
         "serial": "525B0607",
@@ -89931,6 +89875,13 @@
         "registration": "N702JS",
         "model": "CE-525B-525B",
         "serial": "525B0704",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N706JS",
+        "model": "CE-525B-525B",
+        "serial": "525B0317",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -90092,13 +90043,6 @@
         "registration": "N799JS",
         "model": "CE-525B-525B",
         "serial": "525B0649",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N95TX",
-        "model": "CE-525B-525B",
-        "serial": "525B0317",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -90316,13 +90260,6 @@
         "registration": "N890JS",
         "model": "CE-560-560XLS+",
         "serial": "560-6065",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N932JS",
-        "model": "CE-680-680",
-        "serial": "680-0135",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -91460,6 +91397,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N102JE",
+        "model": "G-IV",
+        "serial": "1385",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N226MP",
         "model": "G-IV",
         "serial": "1300",
@@ -91518,7 +91462,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 12
+    "aircraftCount": 13
   },
   {
     "id": "dsgn:CTYA",
@@ -92469,6 +92413,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N755AS",
+        "model": "BD-100-1A10",
+        "serial": "21144",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N815CX",
         "model": "BD-100-1A10",
         "serial": "20437",
@@ -92626,13 +92577,6 @@
         "registration": "N454D",
         "model": "EMB-550",
         "serial": "55020123",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N322BT",
-        "model": "LR-45-45",
-        "serial": "45-363",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -93545,6 +93489,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N399JE",
+        "model": "CESSNA-700",
+        "serial": "700-0183",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N110CP",
         "model": "CL-600-2B16",
         "serial": "6211",
@@ -94270,7 +94221,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 146
+    "aircraftCount": 147
   },
   {
     "id": "dsgn:1XOA",
@@ -99205,6 +99156,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N630FX",
+        "model": "EMB-550",
+        "serial": "55020291",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N37EC",
         "model": "G-IV",
         "serial": "1226",
@@ -99611,6 +99569,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N674FX",
+        "model": "G-VI-G650ER",
+        "serial": "6379",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N675FX",
         "model": "G-VI-G650ER",
         "serial": "6400",
@@ -99766,7 +99731,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 344
+    "aircraftCount": 346
   },
   {
     "id": "dsgn:X0IA",
@@ -102951,13 +102916,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N322BH",
-        "model": "EA-500",
-        "serial": "550-0276",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N429CC",
         "model": "EA-500",
         "serial": "000060",
@@ -103023,7 +102981,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 12
+    "aircraftCount": 11
   },
   {
     "id": "dsgn:4F1A",
@@ -108514,13 +108472,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N280PH",
-        "model": "GA-V-V",
-        "serial": "581",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N516GH",
         "model": "GA-V-V",
         "serial": "553",
@@ -108565,7 +108516,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 4
+    "aircraftCount": 3
   },
   {
     "id": "dsgn:G8LA",
@@ -125844,6 +125795,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N253AE",
+        "model": "SAAB-340-B",
+        "serial": "340B-253",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N481BC",
         "model": "SAAB-340-B",
         "serial": "340B-274",
@@ -125994,7 +125952,7 @@
         }
       ]
     },
-    "aircraftCount": 11
+    "aircraftCount": 12
   },
   {
     "id": "dsgn:4LOC",
@@ -133652,13 +133610,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N624WP",
-        "model": "CE-560-560XL",
-        "serial": "560-5174",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N957BJ",
         "model": "CE-560-560XL",
         "serial": "560-5086",
@@ -133766,7 +133717,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 16
+    "aircraftCount": 15
   },
   {
     "id": "dsgn:JAFA",
@@ -135221,6 +135172,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N372XL",
+        "model": "CE-560-560XLS+",
+        "serial": "560-6372",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N3JM",
         "model": "CE-560-560XLS+",
         "serial": "560-6184",
@@ -135620,7 +135578,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 82
+    "aircraftCount": 83
   },
   {
     "id": "dsgn:ZP7A",
@@ -136504,6 +136462,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N363VJ",
+        "model": "BD-100-1A10",
+        "serial": "21149",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N479PF",
         "model": "BD-100-1A10",
         "serial": "20255",
@@ -136794,13 +136759,6 @@
         "registration": "N132JE",
         "model": "G-IV",
         "serial": "1403",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
-        "registration": "N30JE",
-        "model": "G-IV",
-        "serial": "1517",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -150091,6 +150049,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N464LF",
+        "model": "BHT-407-407",
+        "serial": "56503",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N53DJ",
         "model": "BHT-407-407",
         "serial": "56327",
@@ -150129,6 +150094,20 @@
         "registration": "N433LF",
         "model": "BHT-429-429",
         "serial": "57484",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N840LF",
+        "model": "EC135-P2+",
+        "serial": "1114",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N850LF",
+        "model": "EC135-P3",
+        "serial": "2358",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -150345,7 +150324,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 58
+    "aircraftCount": 61
   },
   {
     "id": "dsgn:5L0A",
@@ -164188,11 +164167,11 @@
   },
   {
     "id": "dsgn:ZZZA",
-    "presence": "air-operator",
-    "match": "air-operator-only",
+    "presence": "both",
+    "match": "designator",
     "legalName": {
       "value": "MHS HELICOPTERS",
-      "source": "air-operator"
+      "source": "part135-list"
     },
     "airOperatorName": {
       "value": "MHS HELICOPTERS",
@@ -164200,7 +164179,7 @@
     },
     "designator": {
       "value": "ZZZA",
-      "source": "air-operator"
+      "source": "both"
     },
     "certificateNumber": {
       "value": "ZZZA381S",
@@ -164226,13 +164205,33 @@
       "value": "94087",
       "source": "air-operator"
     },
+    "fsdo": {
+      "value": [
+        "EA21"
+      ],
+      "source": "part135-list"
+    },
+    "cfrOnList": {
+      "value": [
+        "135"
+      ],
+      "source": "part135-list"
+    },
     "cfrOnSearch": {
       "value": [
         "135"
       ],
       "source": "air-operator"
     },
-    "aircraft": [],
+    "aircraft": [
+      {
+        "registration": "N711ZW",
+        "model": "BELL-206-B3",
+        "serial": "2691",
+        "cfr": "135",
+        "source": "part135-list"
+      }
+    ],
     "conflicts": [],
     "ceo": {
       "value": "MALMROSE, ZANE",
@@ -164270,7 +164269,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 0
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:MFWA",
@@ -168647,6 +168646,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N511BF",
+        "model": "PC-12-47E",
+        "serial": "2350",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N579WA",
         "model": "PC-12-47E",
         "serial": "1579",
@@ -168678,6 +168684,13 @@
         "registration": "N78VH",
         "model": "PC-24",
         "serial": "132",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N984VE",
+        "model": "PC-24",
+        "serial": "291",
         "cfr": "135",
         "source": "part135-list"
       }
@@ -168733,7 +168746,7 @@
         }
       ]
     },
-    "aircraftCount": 18
+    "aircraftCount": 20
   },
   {
     "id": "dsgn:GHEA",
@@ -174318,13 +174331,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N317QS",
-        "model": "CE-680-680",
-        "serial": "680-0160",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N320QS",
         "model": "CE-680-680",
         "serial": "680-0169",
@@ -177163,6 +177169,13 @@
         "registration": "N310QS",
         "model": "EMB-505-505",
         "serial": "50500147",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N311QS",
+        "model": "EMB-505-505",
+        "serial": "50500982",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -184571,6 +184584,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N7119U",
+        "model": "R-44-44",
+        "serial": "641",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N740RH",
         "model": "R-44-44",
         "serial": "2559",
@@ -184588,6 +184608,13 @@
         "registration": "N8365Q",
         "model": "R-44-44",
         "serial": "423",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N8369F",
+        "model": "R-44-44",
+        "serial": "358",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -184679,7 +184706,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 12
+    "aircraftCount": 14
   },
   {
     "id": "dsgn:6JXA",
@@ -204690,13 +204717,6 @@
         "source": "part135-list"
       },
       {
-        "registration": "N368SS",
-        "model": "DHC-6-300",
-        "serial": "368",
-        "cfr": "135",
-        "source": "part135-list"
-      },
-      {
         "registration": "N746TX",
         "model": "HS-125-800XP",
         "serial": "258746",
@@ -204764,7 +204784,7 @@
       ],
       "enforcement": []
     },
-    "aircraftCount": 15
+    "aircraftCount": 14
   },
   {
     "id": "dsgn:RALA",
@@ -205433,6 +205453,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N122GR",
+        "model": "EC135-P3",
+        "serial": "2340",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N319RX",
         "model": "EC135-P3",
         "serial": "1223",
@@ -205788,7 +205815,7 @@
         }
       ]
     },
-    "aircraftCount": 63
+    "aircraftCount": 64
   },
   {
     "id": "dsgn:IKLA",
@@ -234982,6 +235009,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N620SY",
+        "model": "BD-700-1A10",
+        "serial": "9759",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N68889",
         "model": "BD-700-1A10",
         "serial": "9568",
@@ -235090,6 +235124,13 @@
         "registration": "N212LT",
         "model": "CE-560-560XLS+",
         "serial": "560-6124",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N560N",
+        "model": "CE-560-560XLS+",
+        "serial": "560-6212",
         "cfr": "135",
         "source": "part135-list"
       },
@@ -235887,7 +235928,7 @@
         }
       ]
     },
-    "aircraftCount": 145
+    "aircraftCount": 147
   },
   {
     "id": "dsgn:SSHA",
@@ -237862,6 +237903,13 @@
         "serial": "505-00870",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N47WD",
+        "model": "PC-12-47E",
+        "serial": "1871",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -237901,7 +237949,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 1
+    "aircraftCount": 2
   },
   {
     "id": "dsgn:4SZA",
@@ -247440,6 +247488,20 @@
         "source": "part135-list"
       },
       {
+        "registration": "N633SA",
+        "model": "CL-600-2B19",
+        "serial": "7988",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
+        "registration": "N650RS",
+        "model": "CL-600-2B19",
+        "serial": "7779",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N703SA",
         "model": "CL-600-2B19",
         "serial": "7730",
@@ -247550,13 +247612,6 @@
         "serial": "7075",
         "cfr": "135",
         "source": "part135-list"
-      },
-      {
-        "registration": "N878MM",
-        "model": "DASALT-FALCON-2000EXEASy",
-        "serial": "51",
-        "cfr": "135",
-        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -247584,7 +247639,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 30
+    "aircraftCount": 31
   },
   {
     "id": "dsgn:MKHA",
@@ -251002,13 +251057,6 @@
         "serial": "27-2867",
         "cfr": "135",
         "source": "part135-list"
-      },
-      {
-        "registration": "N212MF",
-        "model": "PC-12-47E",
-        "serial": "1418",
-        "cfr": "135",
-        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -251048,7 +251096,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 2
+    "aircraftCount": 1
   },
   {
     "id": "dsgn:QOQA",
@@ -258876,6 +258924,13 @@
         "serial": "FL-135",
         "cfr": "135",
         "source": "part135-list"
+      },
+      {
+        "registration": "N826UP",
+        "model": "BE-300-B300",
+        "serial": "FL-926",
+        "cfr": "135",
+        "source": "part135-list"
       }
     ],
     "conflicts": [],
@@ -258915,7 +258970,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 11
+    "aircraftCount": 12
   },
   {
     "id": "dsgn:2WEA",
@@ -260633,6 +260688,13 @@
         "source": "part135-list"
       },
       {
+        "registration": "N66M",
+        "model": "EMB-505-505",
+        "serial": "50500412",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N670UP",
         "model": "EMB-505-505",
         "serial": "50500231",
@@ -260724,7 +260786,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 43
+    "aircraftCount": 44
   },
   {
     "id": "dsgn:R93A",
@@ -262870,6 +262932,13 @@
     },
     "aircraft": [
       {
+        "registration": "N257RY",
+        "model": "BD-100-1A10",
+        "serial": "20506",
+        "cfr": "135",
+        "source": "part135-list"
+      },
+      {
         "registration": "N377RU",
         "model": "BD-100-1A10",
         "serial": "20263",
@@ -263047,7 +263116,7 @@
       "ntsb": [],
       "enforcement": []
     },
-    "aircraftCount": 20
+    "aircraftCount": 21
   },
   {
     "id": "dsgn:6OOA",
