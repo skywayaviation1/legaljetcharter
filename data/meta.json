@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T19:53:55Z",
+  "lastChecked": "2027-01-01T19:55:06Z",
   "holdersPage": "https://www.faa.gov/about/officeorg/headquartersoffices/avs/faa-certificated-aircraft-operators-legal-part-135-holders",
   "airOperatorPage": "https://www.faa.gov/av-info/air-operator-far-search",
   "operatorCount": 1825,
@@ -33,7 +33,7 @@
   "airOperator": {
     "sourcePage": "https://www.faa.gov/av-info/air-operator-far-search",
     "updatedLabel": "",
-    "extractedAt": "2026-12-31T19:55:26Z",
+    "extractedAt": "2027-01-01T19:56:37Z",
     "method": "chrome-session-csv-by-letter",
     "partFilter": "135",
     "contentHash": "c961bfdea2088c3258f96f86e66a1d304d46cb7fdd72cbdcabf77349af328163",
@@ -53,48 +53,20 @@
     "ntsb": {
       "sourceUrl": "https://data.ntsb.gov/avdata/",
       "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=avall.zip",
-      "fileDate": "2026-12-01",
-      "fileSize": "97442775",
-      "contentHash": "a081a3005de281bb8e260be4b1be31435918ed2853d322b5a455995c23345103",
-      "aircraftRows": 933,
-      "eventCount": 1175,
-      "updates": [
-        {
-          "name": "up08DEC.zip",
-          "fileDate": "2026-12-08",
-          "fileSize": "544532",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up08DEC.zip",
-          "rows": 127,
-          "part135Rows": 5,
-          "contentHash": "996431274c75054d9a0da0d8277bce4425ab05c00a22399a3cfa9bd02c5e31c7"
-        },
-        {
-          "name": "up15DEC.zip",
-          "fileDate": "2026-12-15",
-          "fileSize": "554475",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up15DEC.zip",
-          "rows": 70,
-          "part135Rows": 1,
-          "contentHash": "2905e5f77e61650da0e4753d3e9058c80171504c3422bcfe31ada44cc958e1c1"
-        },
-        {
-          "name": "up22DEC.zip",
-          "fileDate": "2026-12-22",
-          "fileSize": "570953",
-          "downloadUrl": "https://data.ntsb.gov/avdata/FileDirectory/DownloadFile?fileID=up22DEC.zip",
-          "rows": 75,
-          "part135Rows": 2,
-          "contentHash": "9cb2dcd4fc05aa70c45f92825e50ab2ac31a9886736b1dce152cd0568b430804"
-        }
-      ],
-      "updatesThrough": "2026-12-22",
+      "fileDate": "2027-01-01",
+      "fileSize": "97550238",
+      "contentHash": "30c632d26d09279ea0bfc75326dae3605f8694a9ba032ab4b7c4e598d04741c3",
+      "aircraftRows": 939,
+      "eventCount": 930,
+      "updates": [],
+      "updatesThrough": "2027-01-01",
       "investigationPages": 0,
       "investigationSource": "https://www.ntsb.gov/investigations/",
-      "matchedEvents": 618,
-      "certificateMatches": 353,
-      "registrationMatches": 84,
-      "nameMatches": 181,
-      "unmatched": 551,
+      "matchedEvents": 611,
+      "certificateMatches": 350,
+      "registrationMatches": 82,
+      "nameMatches": 179,
+      "unmatched": 313,
       "ambiguous": 5
     },
     "enforcement": {
@@ -205,5 +177,5 @@
       "ambiguous": 2
     }
   },
-  "datasetHash": "03998087c8f85b60bd83479185f2add661801a51fa4e1bdeba92fe2c357d96f7"
+  "datasetHash": "cb72429ccb44a185c0c4c10a2f022bccc05f8d4bc5b9367acb5425ac8cf10652"
 }
